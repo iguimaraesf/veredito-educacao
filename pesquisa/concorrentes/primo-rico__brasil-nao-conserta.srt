@@ -1,0 +1,737 @@
+[00:00:00,000 --> 00:00:04,540]  Imagina você abrindo o app do banco essa semana. Você tá voltando o trabalho, você tá cansado,
+[00:00:04,540 --> 00:00:07,660]  você lembra de um dinheirinho que sobrou no fim do mês, aí você pensa em investir.
+[00:00:07,660 --> 00:00:12,660]  Você vai clicar no Tesou Direto, vai começar a olhar as opções, e aí o seu olho bate em um título chamado Tesou
+[00:00:12,660 --> 00:00:18,480]  Repetia Amais, do 32. Do lado dele tem um número. 8,32% ao ano, acima da inflação.
+[00:00:18,480 --> 00:00:22,880]  Para a maioria das pessoas, isso é só mais um número na tela, mais um percentual qualquer.
+[00:00:22,880 --> 00:00:27,280]  Só que esse número primo, esse número tá te contando uma história, uma história que pouca a gente entende.
+[00:00:27,280 --> 00:00:31,900]  É a história de um país que tá pagando nesse exato momento, o maior juro real do planeta.
+[00:00:31,900 --> 00:00:34,980]  Para quem não sabe, juro nominal é aquele que o banco te paga.
+[00:00:34,980 --> 00:00:39,300]  Juro real é o que sobra depois de descontar a inflação. É o ganho de verdade.
+[00:00:39,300 --> 00:00:47,380]  E o Brasil hoje tem o maior juro real do mundo. A gente tá com 9,68% de juro real, quase 10% de ganho acima da inflação.
+[00:00:47,380 --> 00:00:54,180]  E aí segundo lugar, vem a Rússia com 8,43%. E a Rússia que tá em guerra com a Ukraine há mais de 4 anos.
+[00:00:54,180 --> 00:00:58,980]  É um país sobre sancões econômicas do mundo inteiro, e aí depois disso será tem outro país em terceiro lugar.
+[00:00:58,980 --> 00:01:03,280]  Longe da gente que chama Turquia com 3,31%.
+[00:01:03,280 --> 00:01:06,640]  Depois tem África de Sul, com 2,88%.
+[00:01:06,640 --> 00:01:09,720]  Aí a Arabia é saudita, com 2,51%.
+[00:01:09,720 --> 00:01:13,660]  Aí México, Indonesia, China, Índia, e esses são os maiores juros reais do mundo.
+[00:01:13,660 --> 00:01:18,100]  E o Brasil ele lidera lá na frente com foga. É o equivalente a um país em guerra.
+[00:01:18,100 --> 00:01:20,620]  Mas tem um detalhe, ainda mais doloroso nessa história.
+[00:01:20,620 --> 00:01:25,060]  Na crise da Dilma, esse mesmo juro real também ficou alto com uns 2 ou 3 meses.
+[00:01:25,060 --> 00:01:30,100]  Foi uma crise que o país viveu, só que hoje esse juro tá rodando acima de 7% ao ano.
+[00:01:30,100 --> 00:01:34,560]  E várias vezes passando dos 8% desde dezembro de 2024.
+[00:01:34,560 --> 00:01:36,680]  Faz mais de 18 meses que a gente tem essas taxas.
+[00:01:36,680 --> 00:01:39,280]  Isso deveria te deixar geno inamente assustado.
+[00:01:39,280 --> 00:01:46,080]  Porque essas taxas altas significam que por essa métrica o Brasil tá vivendo uma crise mais longa do que a crise 2016.
+[00:01:46,080 --> 00:01:50,520]  E o corte acelique, que começou a cair no começo do ano, agora tá cada vez mais difícil de acontecer.
+[00:01:50,540 --> 00:01:52,960]  Nesse exato momento, a gente já sabe que a cerique caiu.
+[00:01:52,960 --> 00:01:55,400]  Mas antes da reunião do copom, o mercado tava dividido.
+[00:01:55,400 --> 00:01:58,500]  Uma parte acreditava que o banco central ainda tinha espaço pra corte.
+[00:01:58,500 --> 00:02:00,440]  E outra parte apostava na manutenção.
+[00:02:00,440 --> 00:02:05,680]  Mas que essa verdade é verdade, é que toda essa discussão ela nem é tão relevante quanto você imagina.
+[00:02:05,680 --> 00:02:10,060]  Que nem cortar a cerique em 025, nem manter a cerique onde tá, vai resolver o problema do Brasil.
+[00:02:10,060 --> 00:02:12,420]  Ninguém pode consertar o Brasil, nem mesmo a cerique.
+[00:02:12,420 --> 00:02:14,620]  E exatamente sobre isso que eu vou falar no vídeo de hoje.
+[00:02:14,620 --> 00:02:18,660]  Porque o que tá acontecendo com a economia brasileira, não é uma questão de cortar o manter a cerique.
+[00:02:18,660 --> 00:02:20,000]  E algo muito maior.
+[00:02:20,000 --> 00:02:25,320]  É algo estrutural, algo que afeto o seu dinheiro, o seu salário, os seus investimentos e a empresa que você trabalha.
+[00:02:25,320 --> 00:02:26,360]  E eu vou te explicar tudo.
+[00:02:26,360 --> 00:02:33,920]  Porque o Brasil chegou nessa situação porque ela tá ficando pior e mais importante como tudo isso vai mexer com os seus bostos nos próximos meses.
+[00:02:33,920 --> 00:02:37,560]  Mas eu também vou te mostrar uma coisa que pouquíssima gente tá enxergando agora.
+[00:02:37,560 --> 00:02:42,460]  Que justamente esse cenário de caos, onde o país parece estar sem saída, é onde está se formando.
+[00:02:42,460 --> 00:02:46,120]  Uma das maiores janelas de oportunidade da nossa história recente.
+[00:02:46,120 --> 00:02:47,680]  E quem entendeu isso, vai prosperar.
+[00:02:47,680 --> 00:02:53,380]  Mas antes de a gente continuar, deixe o like no vídeo e confere se você já é inscrito no canal.
+[00:02:53,380 --> 00:02:57,380]  Eu descobri que mais da metade das pessoas que assistem os meus vídeos não são inscritas.
+[00:02:57,380 --> 00:03:02,880]  Eu queria muito que vocês fizessem parte da comunidade de primos e primas, principalmente em momentos como esse.
+[00:03:02,880 --> 00:03:08,980]  Onde entender o que tá acontecendo no Brasil pode literalmente salvar ou multiplicar com o seu patrimônio.
+[00:03:08,980 --> 00:03:11,380]  E bom, eu dividi esse vídeo em três partes.
+[00:03:11,380 --> 00:03:15,180]  Na primeira, eu vou te explicar por que acelir que tá nesse patamar absurdo.
+[00:03:15,280 --> 00:03:18,880]  E por que ela pode não ter cortes e agressivos tão cedo?
+[00:03:18,880 --> 00:03:22,480]  Na segunda, eu vou te mostrar por que a situação do Brasil tá cada vez pior.
+[00:03:22,480 --> 00:03:24,980]  E na terceira parte, essa é a parte mais importante.
+[00:03:24,980 --> 00:03:30,280]  Eu vou te mostrar uma janela de oportunidade que tá se abrindo justamente por causa dessa crise toda.
+[00:03:30,280 --> 00:03:35,980]  Se você entender que eu vou explicar, você vai sair desse vídeo saber exatamente como se positionar para os próximos anos.
+[00:03:35,980 --> 00:03:40,380]  E para começar, eu preciso te levar 18 meses para o passado para o dezembro de 2024.
+[00:03:40,380 --> 00:03:43,180]  Naquele momento, o Brasil já tava num clima meio pesado.
+[00:03:43,180 --> 00:03:46,480]  O dólar disparou e passou dos 6 reais pela primeira vez na história.
+[00:03:46,480 --> 00:03:48,680]  E nunca um dólar tinha custado tanto no Brasil.
+[00:03:48,680 --> 00:03:54,680]  E vou ver se para derreter, fui até os 118 mil pontos, o mercado entrou em pânico e o Banco Central fez o que tinha que fazer.
+[00:03:54,680 --> 00:03:56,680]  E começou a subir a Selic com muita força.
+[00:03:56,680 --> 00:04:01,880]  Aí, subiu de 25 para 35, depois para 14 e 25, e depois para 15.
+[00:04:01,880 --> 00:04:05,980]  E só agora, com muito custo, o Banco Central decidiu começar a cortar a Selic.
+[00:04:05,980 --> 00:04:10,080]  Mas para você entender porque a Selic tá tão alta, é uma coisa importante que você precisa entender.
+[00:04:10,080 --> 00:04:13,080]  A Selic não é o vilão dessa história, ela é só o termômetro.
+[00:04:13,080 --> 00:04:16,980]  E o que ela tá medindo é uma febre que tá vindo do outro lugar.
+[00:04:16,980 --> 00:04:19,280]  E aí, deixa eu te mostrar aonde que tá vindo essa febre.
+[00:04:19,280 --> 00:04:20,480]  O primeiro fator é o dólar.
+[00:04:20,480 --> 00:04:25,480]  Por mais que o dólar tenha caído dos 6 reais para 490, mais recentemente, o dólar voltou a subir.
+[00:04:25,480 --> 00:04:28,980]  E o dólar caro entra no Brasil como um vereno silencioso.
+[00:04:28,980 --> 00:04:30,780]  Ele vai contaminando tudo aos poucos.
+[00:04:30,780 --> 00:04:34,180]  Produto importado fica mais caro, combustível, mesmo nacional.
+[00:04:34,180 --> 00:04:37,380]  Fica mais caro, porque o petróleo é cotado em dólar lá fora.
+[00:04:37,380 --> 00:04:40,780]  Equipamento eletrônico, remédio, equipamento médico.
+[00:04:40,880 --> 00:04:43,180]  Até o pão que você come de manhã fica mais caro.
+[00:04:43,180 --> 00:04:47,380]  Porque mais ou menos 55% do trigo do Brasil é importado.
+[00:04:47,380 --> 00:04:49,080]  E é que que acontece quando tudo fica mais caro.
+[00:04:49,080 --> 00:04:49,680]  Inflação.
+[00:04:49,680 --> 00:04:52,080]  E quando a inflação sobe, o banco central tem que segurar.
+[00:04:52,080 --> 00:04:53,880]  Como assim, ele deixa a Selic mais alta.
+[00:04:53,880 --> 00:04:55,180]  E esse daqui é o primeiro fator.
+[00:04:55,180 --> 00:04:57,580]  E o segundo fator é justamente a inflação fora da meta.
+[00:04:57,580 --> 00:05:00,180]  A meta de inflação no Brasil hoje é 30% ao ano.
+[00:05:00,180 --> 00:05:01,480]  E esse é o centro da meta.
+[00:05:01,480 --> 00:05:04,380]  Tem uma tolerância de 1.5 pontos para cima ou para baixo.
+[00:05:04,380 --> 00:05:07,980]  Sem inflação ficar dentro dessa banda, o banco central cumpri o trabalho dele.
+[00:05:07,980 --> 00:05:10,080]  E se passar do teto, o presente do banco central,
+[00:05:10,080 --> 00:05:14,380]  tem que escrever uma carta formal por o senado, explicando por que não consigo compreender.
+[00:05:14,380 --> 00:05:17,880]  Sabe quanto o mercado está projetando de inflação para esse ano, 26?
+[00:05:17,880 --> 00:05:19,780]  Está arrodando em 5.1%.
+[00:05:19,780 --> 00:05:20,780]  Já estou roteto.
+[00:05:20,780 --> 00:05:25,180]  E para piorar as expectativas para a 2017 e 28, todas estão subindo.
+[00:05:25,180 --> 00:05:28,180]  Em vez de convergir pros 3%, estão indo no direção contrário.
+[00:05:28,180 --> 00:05:30,480]  E esse daqui é o pesadelo de qualquer banco central.
+[00:05:30,480 --> 00:05:33,480]  Porque quando você perde a âncora da expectativa de inflação,
+[00:05:33,480 --> 00:05:34,380]  você perde o controle.
+[00:05:34,380 --> 00:05:37,780]  Imagina se eu sou um comerciante e eu espero a inflação alta, não no que vem.
+[00:05:37,780 --> 00:05:39,880]  Eu já vou aumentar meus preços hoje para me proteger.
+[00:05:39,980 --> 00:05:43,580]  Ou seja, a expectativa de inflação alta cria a própria inflação alta.
+[00:05:43,580 --> 00:05:47,080]  É uma profecia auto realizável e único remédio que o banco central tem.
+[00:05:47,080 --> 00:05:49,080]  Para quebrar expectativa, é ser daqui a alta.
+[00:05:49,080 --> 00:05:51,180]  E bem alta e por muito tempo.
+[00:05:51,180 --> 00:05:54,180]  Esse é um dos motivos do porque eles não conseguem cortar a acelique.
+[00:05:54,180 --> 00:05:56,980]  E o terceiro fator, e para piorar toda a nossa situação,
+[00:05:56,980 --> 00:05:58,780]  é que o planeta está sempre em guerra.
+[00:05:58,780 --> 00:06:01,480]  E fevereiro de 26 e saiu a estados unidos iniciaram.
+[00:06:01,480 --> 00:06:02,680]  O operação militar contra o Irã,
+[00:06:02,680 --> 00:06:04,080]  nunca aconteceu logo em seguida.
+[00:06:04,080 --> 00:06:05,780]  Foi uma alta violenta no preço petróleo.
+[00:06:05,780 --> 00:06:08,880]  O barril do petróleo, que está sendo negociado nos 60 dólares,
+[00:06:08,880 --> 00:06:11,380]  disparou para mais de 100 dólares em poucas semanas.
+[00:06:11,380 --> 00:06:13,380]  E por mais que o preço tenha auxilado muito,
+[00:06:13,380 --> 00:06:17,580]  ele nunca mais voltou de uma forma sustentada para os 60 dólares de antes.
+[00:06:17,580 --> 00:06:20,580]  O problema dessa alta é que o petróleo ele está em tudo, né?
+[00:06:20,580 --> 00:06:22,980]  Então, o petróleo faz gasolina, o petróleo faz o diesel,
+[00:06:22,980 --> 00:06:25,280]  faz o óleo de cozinha, faz fertilizante,
+[00:06:25,280 --> 00:06:26,780]  e o fertilizante faz alimento,
+[00:06:26,780 --> 00:06:29,280]  e o petróleo faz plástico, o plástico faz em balagem.
+[00:06:29,280 --> 00:06:30,780]  O petróleo vai afetar o frete,
+[00:06:30,780 --> 00:06:32,780]  afelando de contas todo o caminhão do Brasil,
+[00:06:32,780 --> 00:06:34,780]  que é madízeo para entregar o que se consome.
+[00:06:34,780 --> 00:06:36,780]  Então, quando o preço do barril dispara,
+[00:06:36,780 --> 00:06:38,480]  tudo dispara junto, a efeito cascata.
+[00:06:38,580 --> 00:06:39,880]  E aqui tem uma camada extra,
+[00:06:39,880 --> 00:06:42,480]  que dói no bolso brasileiro de um jeito muito específico.
+[00:06:42,480 --> 00:06:44,880]  O Brasil importa boa parte do fertilizante,
+[00:06:44,880 --> 00:06:45,880]  que ele usa no agronegócio,
+[00:06:45,880 --> 00:06:49,380]  e a divinha da onde que vem o principal fornecedor mundial de fertilizante
+[00:06:49,380 --> 00:06:50,580]  da região durante o médio.
+[00:06:50,580 --> 00:06:52,880]  Exatamente a região de todo esse conflito,
+[00:06:52,880 --> 00:06:54,480]  um resultado mais um fator,
+[00:06:54,480 --> 00:06:56,280]  que está empurrando a nossa inflação para cima.
+[00:06:56,280 --> 00:06:59,480]  Nos últimos dias, o governo Trump anunciou que está chegando
+[00:06:59,480 --> 00:07:00,580]  a um acordo de paz com irã,
+[00:07:00,580 --> 00:07:02,380]  e que vai reabrir o esteto de hormus em breve.
+[00:07:02,380 --> 00:07:03,480]  Isso, com certeza,
+[00:07:03,480 --> 00:07:05,780]  aliviaria essa pressão de inflação no mundo.
+[00:07:05,780 --> 00:07:08,680]  Mas a verdade é que ninguém sabe se isso, de fato, vai acontecer.
+[00:07:08,680 --> 00:07:11,780]  O próprio governo do irã disse que ainda não tomou adesão final
+[00:07:11,780 --> 00:07:13,080]  sobre acordo com os Estados Unidos.
+[00:07:13,080 --> 00:07:16,080]  E aí, isso acaba refletindo não somente no Brasil,
+[00:07:16,080 --> 00:07:17,880]  mas na inflação dos americanos também.
+[00:07:17,880 --> 00:07:21,080]  Ao mês atrás, ninguém esperava que o Federal Reserve,
+[00:07:21,080 --> 00:07:22,280]  que é o Banco Central Americano,
+[00:07:22,280 --> 00:07:23,880]  subisse o juro lá nos Estados Unidos,
+[00:07:23,880 --> 00:07:24,380]  em julho.
+[00:07:24,380 --> 00:07:25,680]  Era zero por cento de chance.
+[00:07:25,680 --> 00:07:27,580]  Hoje, uma parte relevante no mercado
+[00:07:27,580 --> 00:07:30,280]  já está projetando uma alta no jura americano mês que vem.
+[00:07:30,280 --> 00:07:32,680]  O problema é que os Estados Unidos subiram o juro,
+[00:07:32,680 --> 00:07:33,880]  o Brasil tem que subir junto,
+[00:07:33,880 --> 00:07:35,980]  ou, pelo menos, manter o nosso bem alto.
+[00:07:35,980 --> 00:07:36,480]  E por que?
+[00:07:36,480 --> 00:07:38,280]  Porque o dinheiro vai pra onde paga mais.
+[00:07:38,280 --> 00:07:40,080]  Isso tudo é só a ponta do iceberg.
+[00:07:40,080 --> 00:07:41,080]  Porque o dólar alto,
+[00:07:41,080 --> 00:07:42,580]  em inflação fora da meta,
+[00:07:42,580 --> 00:07:43,680]  são sintomas.
+[00:07:43,680 --> 00:07:45,680]  Eles não são a doença de verdade.
+[00:07:45,680 --> 00:07:47,180]  E a guerra é um fator externo
+[00:07:47,180 --> 00:07:48,380]  que o Brasil não controla
+[00:07:48,380 --> 00:07:49,880]  e que jogou gasolina numa fogueira
+[00:07:49,880 --> 00:07:51,180]  que já estava pegando fogo.
+[00:07:51,180 --> 00:07:53,080]  Só que a doença de verdade é outra.
+[00:07:53,080 --> 00:07:55,480]  E o nome dela é descontrolifiscal.
+[00:07:55,480 --> 00:07:56,980]  E aqui eu quero que você preste muita atenção.
+[00:07:56,980 --> 00:07:58,680]  Porque eu vou te mostrar números
+[00:07:58,680 --> 00:08:00,580]  que vão fazer por sua cabeça explodir.
+[00:08:00,580 --> 00:08:02,180]  Vamos começar pelo arrecadação.
+[00:08:02,180 --> 00:08:04,480]  Eu lado do dinheiro quente aos cofos públicos.
+[00:08:04,480 --> 00:08:06,780]  Em 2025, o governo federal arrecador
+[00:08:06,780 --> 00:08:09,480]  2 trilhões e 886 bilhões de reais.
+[00:08:09,480 --> 00:08:10,980]  Quase 2.9 trilhões.
+[00:08:10,980 --> 00:08:12,480]  Se ter ideia do que significa
+[00:08:12,480 --> 00:08:14,280]  é um maior valor da história
+[00:08:14,280 --> 00:08:16,180]  desde quando começou a sério histórica
+[00:08:16,180 --> 00:08:17,180]  lá em 1995.
+[00:08:17,180 --> 00:08:18,780]  É o terceiro no consecutivo
+[00:08:18,780 --> 00:08:20,080]  de recorde de arrecadação
+[00:08:20,080 --> 00:08:21,980]  e o recorde anterior de 2004
+[00:08:21,980 --> 00:08:22,980]  também já se do recorde.
+[00:08:22,980 --> 00:08:23,480]  Ou seja,
+[00:08:23,480 --> 00:08:25,580]  nunca em toda história moderna do Brasil
+[00:08:25,580 --> 00:08:26,880]  entrou tanto dinheiro
+[00:08:26,880 --> 00:08:28,880]  nos cofos do governo quanto entrou agora.
+[00:08:28,880 --> 00:08:29,580]  E bom, aqui,
+[00:08:29,580 --> 00:08:31,180]  pra dar a partir a primeira conclusão.
+[00:08:31,180 --> 00:08:33,280]  O problema do Brasil não é a falta de dinheiro.
+[00:08:33,280 --> 00:08:34,880]  E sabe por quê está entrando tanto dinheiro?
+[00:08:34,880 --> 00:08:36,780]  Por causa dos aumentos dos impostos.
+[00:08:36,780 --> 00:08:39,480]  A carga tributária total estimada pelo tesouro
+[00:08:39,480 --> 00:08:41,980]  já está em 32,4% do PIB.
+[00:08:41,980 --> 00:08:43,480]  Ou seja, de cada 100 reais
+[00:08:43,480 --> 00:08:45,780]  que o Brasil produz 32,4
+[00:08:45,780 --> 00:08:47,580]  vão pro governo em forma de imposto.
+[00:08:47,580 --> 00:08:48,880]  É quase um terço de tudo.
+[00:08:48,880 --> 00:08:50,080]  Só que em 2023,
+[00:08:50,080 --> 00:08:51,080]  era 30%.
+[00:08:51,080 --> 00:08:51,880]  Em poucos anos,
+[00:08:51,880 --> 00:08:53,080]  subiu 8%.
+[00:08:53,080 --> 00:08:54,080]  Sem falar que o Brasil
+[00:08:54,080 --> 00:08:54,880]  já era um dos países
+[00:08:54,880 --> 00:08:56,880]  que mais cobrava imposto do mundo.
+[00:08:56,880 --> 00:08:59,580]  E mesmo com esse ociano de dinheiro
+[00:08:59,680 --> 00:09:01,080]  entrando os cofos públicos
+[00:09:01,080 --> 00:09:02,680]  o governo continua gastando ainda mais.
+[00:09:02,680 --> 00:09:04,180]  A dívida pública federal
+[00:09:04,180 --> 00:09:06,180]  fechou 258 trilhões
+[00:09:06,180 --> 00:09:08,280]  e 635 bilhões de reais.
+[00:09:08,280 --> 00:09:09,280]  Então, em um único ano,
+[00:09:09,280 --> 00:09:12,080]  a dívida cresceu mais de 1,3 trilhão de reais.
+[00:09:12,080 --> 00:09:13,380]  E a dívida bruta do país
+[00:09:13,380 --> 00:09:14,180]  e, em relação ao PIB,
+[00:09:14,180 --> 00:09:16,280]  fechou em 78,7%.
+[00:09:16,280 --> 00:09:18,080]  É o maior nível em quase cinco anos.
+[00:09:18,080 --> 00:09:19,580]  O FMI já está projetando
+[00:09:19,580 --> 00:09:20,680]  que antes de 2030,
+[00:09:20,680 --> 00:09:22,480]  a gente vai passar do 100% PIB.
+[00:09:22,480 --> 00:09:24,080]  E se você não sabe o que significa,
+[00:09:24,080 --> 00:09:25,980]  quando um país passa de 100%,
+[00:09:25,980 --> 00:09:26,980]  e em relação ao PIB,
+[00:09:26,980 --> 00:09:28,780]  é o equivalente a uma pessoa
+[00:09:28,780 --> 00:09:30,780]  de ver mais do que ganha no ano inteiro.
+[00:09:30,780 --> 00:09:32,780]  Mas o número mais devastador de todos
+[00:09:32,780 --> 00:09:33,780]  é esse daqui.
+[00:09:33,780 --> 00:09:35,280]  Em 2025, o governo brasileiro
+[00:09:35,280 --> 00:09:37,280]  pagou 1 trilhão de reais
+[00:09:37,280 --> 00:09:38,580]  só em juros da dívida.
+[00:09:38,580 --> 00:09:40,480]  E eu sei que esse número parece abstrato.
+[00:09:40,480 --> 00:09:42,280]  1 trilhão é tanto dinheiro
+[00:09:42,280 --> 00:09:44,280]  que a gente não consegue nem mencionar direito.
+[00:09:44,280 --> 00:09:46,780]  Então, deixa eu humanizar isso para você.
+[00:09:46,780 --> 00:09:48,880]  1 trilhão de reais é mais que o dobro
+[00:09:48,880 --> 00:09:49,780]  de todo o orçamento
+[00:09:49,780 --> 00:09:51,280]  ou de saúde e educação do Brasil
+[00:09:51,280 --> 00:09:52,480]  somado no ano inteiro.
+[00:09:52,480 --> 00:09:54,580]  É quase 10% de toda a riqueza
+[00:09:54,580 --> 00:09:55,780]  que o Brasil produz
+[00:09:55,780 --> 00:09:56,480]  em um ano,
+[00:09:56,480 --> 00:09:58,580]  sendo entregue com pagamento de juros
+[00:09:58,580 --> 00:10:00,380]  e para cada 10 reais que o Brasil produz,
+[00:10:00,380 --> 00:10:01,880]  um real vai para pagar juros.
+[00:10:01,880 --> 00:10:02,680]  Em 2020,
+[00:10:02,680 --> 00:10:04,780]  esse mesmo gasto era de 4% do PIB.
+[00:10:04,780 --> 00:10:05,680]  Em 5 anos dobrou.
+[00:10:05,680 --> 00:10:07,380]  Esse dinheiro não constrói o hospital,
+[00:10:07,380 --> 00:10:08,580]  não constrói a escola,
+[00:10:08,580 --> 00:10:09,980]  não faz estrada,
+[00:10:09,980 --> 00:10:11,180]  não vacina criança,
+[00:10:11,180 --> 00:10:13,080]  não dá segurança pública.
+[00:10:13,080 --> 00:10:14,080]  É um dinheiro que remunera
+[00:10:14,080 --> 00:10:15,580]  quem emprestou dinheiro para o estado brasileiro.
+[00:10:15,580 --> 00:10:16,180]  E aqui,
+[00:10:16,180 --> 00:10:17,880]  vai a parte que eu acho mais frustrante
+[00:10:17,880 --> 00:10:18,680]  toda essa história.
+[00:10:18,680 --> 00:10:19,580]  Lembra que o governo
+[00:10:19,580 --> 00:10:21,080]  está batendo récord de arrecadação?
+[00:10:21,080 --> 00:10:22,580]  tiveram dois casos de impostos
+[00:10:22,580 --> 00:10:24,780]  que foram extremamente polêmicos na época.
+[00:10:24,780 --> 00:10:25,580]  O primeiro deles
+[00:10:25,580 --> 00:10:27,580]  foi a nova tributação sobre dividendos
+[00:10:27,680 --> 00:10:29,280]  e o governo estima a arrecadar
+[00:10:29,280 --> 00:10:30,080]  com essa medida
+[00:10:30,080 --> 00:10:31,680]  mais ou menos 30 bilhões de reais por ano.
+[00:10:31,680 --> 00:10:33,080]  O segundo imposto que eu gerou
+[00:10:33,080 --> 00:10:34,080]  bastante polêmica
+[00:10:34,080 --> 00:10:35,780]  foi a famosa taxa das blusinhas
+[00:10:35,780 --> 00:10:36,780]  em quais dois anos
+[00:10:36,780 --> 00:10:37,880]  de agosto 24
+[00:10:37,880 --> 00:10:39,080]  até maior de 26
+[00:10:39,080 --> 00:10:41,580]  ela arrecadou 9.6 bilhões de reais.
+[00:10:41,580 --> 00:10:42,080]  Ou seja,
+[00:10:42,080 --> 00:10:43,380]  menos de 5 bilhões por ano.
+[00:10:43,380 --> 00:10:44,480]  Agora vamos fazer umas contas.
+[00:10:44,480 --> 00:10:47,080]  30 bilhões da nova tributação sobre dividendos
+[00:10:47,080 --> 00:10:48,880]  5 bilhões da taxa das blusinhas
+[00:10:48,880 --> 00:10:51,480]  dá 35 bilhões por ano
+[00:10:51,480 --> 00:10:52,180]  em receita.
+[00:10:52,180 --> 00:10:52,680]  E detalhe,
+[00:10:52,680 --> 00:10:54,680]  isso é que o governo pretende arrecadar
+[00:10:54,680 --> 00:10:55,880]  realizado pode ser um pouco menor.
+[00:10:55,880 --> 00:10:57,380]  Mas pressa muita atenção
+[00:10:57,380 --> 00:10:58,080]  no que eu vou te dizer.
+[00:10:58,080 --> 00:11:00,080]  O valor gasto com juros
+[00:11:00,080 --> 00:11:03,180]  chegou a 1.1.5 trilhão em 2025.
+[00:11:03,180 --> 00:11:04,480]  Esteve uma selic média
+[00:11:04,480 --> 00:11:06,980]  em 2025 de 14.5%.
+[00:11:06,980 --> 00:11:08,180]  E significa que se a selic
+[00:11:08,180 --> 00:11:09,780]  tivesse hoje em 10% a ano
+[00:11:09,780 --> 00:11:10,680]  o gasto com juros
+[00:11:10,680 --> 00:11:13,080]  caíria de 1.1.5 trilhão
+[00:11:13,080 --> 00:11:15,580]  para aproximadamente 800 bilhões.
+[00:11:15,580 --> 00:11:18,080]  Uma economia de 350 bilhões de reais
+[00:11:18,080 --> 00:11:18,680]  num ano.
+[00:11:18,680 --> 00:11:20,380]  Ou seja, impostos novos
+[00:11:20,380 --> 00:11:21,380]  foram criados
+[00:11:21,380 --> 00:11:23,280]  para arrecadar 35 bilhões.
+[00:11:23,280 --> 00:11:24,080]  Mas, subraseo,
+[00:11:24,080 --> 00:11:25,180]  simplesmente fosse
+[00:11:25,180 --> 00:11:27,180]  mais responsável financeiramente
+[00:11:27,180 --> 00:11:28,380]  se gastasse menos
+[00:11:28,380 --> 00:11:29,780]  se reduzisse o deficit
+[00:11:29,780 --> 00:11:30,780]  a selic caíria.
+[00:11:30,780 --> 00:11:31,980]  E essa queda da selic
+[00:11:31,980 --> 00:11:32,880]  economizaria
+[00:11:32,880 --> 00:11:34,580]  sozinha 10 vezes mais
+[00:11:34,580 --> 00:11:35,580]  do que a arrecadação
+[00:11:35,580 --> 00:11:36,880]  desses impostos novos.
+[00:11:36,880 --> 00:11:37,980]  Isso, eu estou supondo
+[00:11:37,980 --> 00:11:39,780]  uma selic de 10%.
+[00:11:39,780 --> 00:11:40,880]  Alguns anos atrás
+[00:11:40,880 --> 00:11:41,680]  a gente teve
+[00:11:41,680 --> 00:11:42,680]  uma taxa de juros
+[00:11:42,680 --> 00:11:43,780]  bem menor do que isso.
+[00:11:43,780 --> 00:11:44,880]  Então, que muita gente
+[00:11:44,880 --> 00:11:45,880]  ainda não percebeu
+[00:11:45,880 --> 00:11:46,980]  é que a maior fonte
+[00:11:46,980 --> 00:11:47,780]  arrecadação
+[00:11:47,780 --> 00:11:49,080]  que o Brasil poderá ter hoje
+[00:11:49,080 --> 00:11:50,480]  não é criar imposto novo.
+[00:11:50,480 --> 00:11:51,480]  É parar de gastar.
+[00:11:51,480 --> 00:11:52,580]  É ser responsável.
+[00:11:52,580 --> 00:11:53,480]  Isso economizaria
+[00:11:53,480 --> 00:11:54,780]  centenas de bilhões de reais
+[00:11:54,780 --> 00:11:55,180]  por ano.
+[00:11:55,180 --> 00:11:56,080]  Mas isso ninguém chega.
+[00:11:56,180 --> 00:11:57,780]  Ninguém quer enxergar
+[00:11:57,780 --> 00:11:58,680]  porque corta gasto
+[00:11:58,680 --> 00:11:59,380]  não dá voto.
+[00:11:59,380 --> 00:12:00,280]  Enquanto essa locha
+[00:12:00,280 --> 00:12:01,180]  de gastar mais do que
+[00:12:01,180 --> 00:12:01,780]  isso é arrecada
+[00:12:01,780 --> 00:12:02,880]  continuar, a selic
+[00:12:02,880 --> 00:12:03,980]  não vai cair de verdade.
+[00:12:03,980 --> 00:12:05,180]  A gente até pode ter pequenos
+[00:12:05,180 --> 00:12:05,980]  cortes na selic.
+[00:12:05,980 --> 00:12:07,480]  Talvez ela sai de 15%.
+[00:12:07,480 --> 00:12:08,780]  Quero patamar do comers do ano
+[00:12:08,780 --> 00:12:09,580]  e chegue no final de
+[00:12:09,580 --> 00:12:11,380]  2016 em 13.5.
+[00:12:11,380 --> 00:12:12,280]  Talvez até menos.
+[00:12:12,280 --> 00:12:12,980]  Ninguém sabe.
+[00:12:12,980 --> 00:12:14,180]  Seria uma queda da selic
+[00:12:14,180 --> 00:12:15,780]  só que muito menor
+[00:12:15,780 --> 00:12:17,180]  do que realmente poderia acontecer
+[00:12:17,180 --> 00:12:18,580]  a gente fosse mais responsável
+[00:12:18,580 --> 00:12:19,680]  com o nosso próprio dinheiro.
+[00:12:19,680 --> 00:12:20,980]  E sabe qual é o problema
+[00:12:20,980 --> 00:12:22,780]  de uma selic que não cai de verdade?
+[00:12:22,780 --> 00:12:24,080]  É que ela vai sofocando
+[00:12:24,080 --> 00:12:24,780]  tudo ao redor.
+[00:12:24,780 --> 00:12:25,980]  E a gente já tem alguns sinais
+[00:12:25,980 --> 00:12:26,480]  disso.
+[00:12:26,480 --> 00:12:27,180]  O primeiro sinal
+[00:12:27,180 --> 00:12:28,480]  é que as empresas brasileiras
+[00:12:28,480 --> 00:12:29,980]  estão sendo estranguladas.
+[00:12:29,980 --> 00:12:30,680]  Eu já falei disso
+[00:12:30,680 --> 00:12:31,680]  algumas semanas atrás
+[00:12:31,680 --> 00:12:32,280]  quando eu fiz
+[00:12:32,280 --> 00:12:33,680]  um vídeo com um título
+[00:12:33,680 --> 00:12:34,980]  que era a bomba relógio
+[00:12:34,980 --> 00:12:36,180]  das empresas brasileiras.
+[00:12:36,180 --> 00:12:36,980]  Em 2025
+[00:12:36,980 --> 00:12:37,880]  o Brasil bateu
+[00:12:37,880 --> 00:12:39,380]  o maior recorde de empresas
+[00:12:39,380 --> 00:12:40,080]  em recuperação
+[00:12:40,080 --> 00:12:41,180]  no judicial da história.
+[00:12:41,180 --> 00:12:43,180]  2.466 empresas
+[00:12:43,180 --> 00:12:44,180]  e diram a risota
+[00:12:44,180 --> 00:12:44,680]  ao longo do ano.
+[00:12:44,680 --> 00:12:45,380]  E sabe por que isso está
+[00:12:45,380 --> 00:12:45,880]  acontecendo?
+[00:12:45,880 --> 00:12:46,980]  Porque com a selic alta
+[00:12:46,980 --> 00:12:47,680]  as empresas
+[00:12:47,680 --> 00:12:48,980]  não conseguem mais
+[00:12:48,980 --> 00:12:50,180]  pagar as próprias dívidas.
+[00:12:50,180 --> 00:12:51,180]  Senão número 2.
+[00:12:51,180 --> 00:12:52,180]  O dinheiro está indo
+[00:12:52,180 --> 00:12:52,680]  embora.
+[00:12:52,680 --> 00:12:53,480]  A Bolsa Brasileira
+[00:12:53,480 --> 00:12:54,280]  acabou de bater
+[00:12:54,280 --> 00:12:56,080]  8 semanas consecutivas de queda.
+[00:12:56,080 --> 00:12:57,080]  É a pior sequência
+[00:12:57,080 --> 00:12:58,380]  desde o início do plano real
+[00:12:58,380 --> 00:13:00,080]  lá em 1994.
+[00:13:00,080 --> 00:13:01,680]  E um dos grandes culpados
+[00:13:01,680 --> 00:13:02,480]  é a insegurança
+[00:13:02,480 --> 00:13:03,380]  que investe o gringo
+[00:13:03,380 --> 00:13:04,580]  muitas vezes tem
+[00:13:04,580 --> 00:13:05,380]  por trazer o dinheiro
+[00:13:05,380 --> 00:13:06,080]  dele para o Brasil.
+[00:13:06,080 --> 00:13:07,080]  Inclusive, a gente começou
+[00:13:07,080 --> 00:13:07,880]  ano super bem.
+[00:13:07,880 --> 00:13:08,380]  Os estrangeiros
+[00:13:08,380 --> 00:13:09,080]  enchendo
+[00:13:09,080 --> 00:13:10,680]  o bolso de ações brasileiras
+[00:13:10,680 --> 00:13:11,580]  só que agora o gringo
+[00:13:11,580 --> 00:13:12,480]  pegou a mala
+[00:13:12,480 --> 00:13:13,280]  encheio de dólar
+[00:13:13,280 --> 00:13:13,880]  e foi embora.
+[00:13:13,880 --> 00:13:14,780]  Senão número 3.
+[00:13:14,780 --> 00:13:16,080]  O rhombo das estatais.
+[00:13:16,080 --> 00:13:17,580]  As empresas estatais brasileiras
+[00:13:17,580 --> 00:13:18,680]  estão sangrando com o nunca.
+[00:13:18,680 --> 00:13:20,180]  Só de abril de 2006,
+[00:13:20,180 --> 00:13:21,980]  o teste das estatais federais
+[00:13:21,980 --> 00:13:24,180]  chegou a 5.9 bilhões de reais.
+[00:13:24,280 --> 00:13:25,280]  É o pior resultado
+[00:13:25,280 --> 00:13:25,980]  para esse período
+[00:13:25,980 --> 00:13:26,980]  deste que o Banco Central
+[00:13:26,980 --> 00:13:27,680]  começou a medir
+[00:13:27,680 --> 00:13:28,680]  lá em 2002.
+[00:13:28,680 --> 00:13:29,680]  E o mais assustador
+[00:13:29,680 --> 00:13:30,680]  o rhombo dos
+[00:13:30,680 --> 00:13:31,680]  primeiros quatro meses
+[00:13:31,680 --> 00:13:32,480]  de 2006
+[00:13:32,480 --> 00:13:33,380]  já superou
+[00:13:33,380 --> 00:13:34,380]  o déficit do ano de
+[00:13:34,380 --> 00:13:35,580]  2025 inteiro
+[00:13:35,580 --> 00:13:37,080]  que foi de 5.1 bilhões.
+[00:13:37,080 --> 00:13:37,880]  E o destaque
+[00:13:37,880 --> 00:13:38,880]  vai para os correios.
+[00:13:38,880 --> 00:13:39,780]  Em 2025,
+[00:13:39,780 --> 00:13:40,680]  o prejuízo foi de
+[00:13:40,680 --> 00:13:42,480]  8.5 bilhões de reais.
+[00:13:42,480 --> 00:13:43,680]  Mais do que o triplo
+[00:13:43,680 --> 00:13:44,380]  do ano anterior.
+[00:13:44,380 --> 00:13:46,080]  São 14 trimécias
+[00:13:46,080 --> 00:13:47,580]  como os secutivos de prejuízo.
+[00:13:47,580 --> 00:13:48,280]  E achei com
+[00:13:48,280 --> 00:13:49,680]  tudo que eu trouxe no vídeo até agora.
+[00:13:49,680 --> 00:13:50,480]  Talvez já tem entendido
+[00:13:50,480 --> 00:13:51,180]  que toda a discussão
+[00:13:51,180 --> 00:13:51,980]  em cima da Selic
+[00:13:51,980 --> 00:13:53,180]  é um mero teatro.
+[00:13:53,180 --> 00:13:54,180]  Se o copão decide
+[00:13:54,180 --> 00:13:55,680]  cortar a Selic em 025
+[00:13:55,680 --> 00:13:56,680]  ou decidir manter a Selic
+[00:13:56,680 --> 00:13:57,680]  onde ela já está,
+[00:13:57,680 --> 00:13:58,380]  isso não muda nada.
+[00:13:58,380 --> 00:13:59,180]  O plano do Brasil
+[00:13:59,180 --> 00:14:00,680]  não está na Selic apenas.
+[00:14:00,680 --> 00:14:02,180]  A Selic é só o termômetro.
+[00:14:02,180 --> 00:14:02,980]  E o termômetro
+[00:14:02,980 --> 00:14:03,980]  não cura febre.
+[00:14:03,980 --> 00:14:05,880]  O problema está em quem causa essa febre.
+[00:14:05,880 --> 00:14:07,380]  E obviamente tem coisa no Brasil
+[00:14:07,380 --> 00:14:08,380]  que não dá para controlar.
+[00:14:08,380 --> 00:14:08,980]  Guerra nirã
+[00:14:08,980 --> 00:14:09,980]  para esse petróleo
+[00:14:09,980 --> 00:14:10,980]  Banco Central americano
+[00:14:10,980 --> 00:14:12,080]  isso daqui tá fora do alcance.
+[00:14:12,080 --> 00:14:13,080]  Nem um presidente,
+[00:14:13,080 --> 00:14:13,580]  nem um ministro,
+[00:14:13,580 --> 00:14:14,780]  nem um banco central do Brasil,
+[00:14:14,780 --> 00:14:15,380]  vai mudar isso.
+[00:14:15,380 --> 00:14:16,280]  Mas sabe que está adentro
+[00:14:16,280 --> 00:14:17,280]  do nosso alcance?
+[00:14:17,280 --> 00:14:17,980]  O básico
+[00:14:17,980 --> 00:14:18,780]  de verde caso
+[00:14:18,780 --> 00:14:19,980]  gastar menos do que ser recada.
+[00:14:19,980 --> 00:14:21,780]  Não criar milhares de impostos novos
+[00:14:21,780 --> 00:14:23,680]  e é justamente esse dever de casa
+[00:14:23,680 --> 00:14:24,580]  que não tá sendo feito.
+[00:14:24,580 --> 00:14:25,380]  A gente tá gastando
+[00:14:25,380 --> 00:14:26,980]  descontroladamente
+[00:14:26,980 --> 00:14:28,680]  jogando essa conta de trilhão
+[00:14:28,680 --> 00:14:29,480]  de reais e juros
+[00:14:29,480 --> 00:14:30,480]  para acima de quem trabalha,
+[00:14:30,480 --> 00:14:31,480]  de quem empreende
+[00:14:31,480 --> 00:14:32,380]  e de quem produz.
+[00:14:32,380 --> 00:14:33,480]  Enquanto isso continuar
+[00:14:33,480 --> 00:14:34,280]  acontecendo,
+[00:14:34,280 --> 00:14:36,180]  a Selic não vai cair de verdade.
+[00:14:36,180 --> 00:14:37,680]  O problema estrutural vai continuar.
+[00:14:37,680 --> 00:14:38,680]  E é por isso que ninguém
+[00:14:38,680 --> 00:14:39,880]  pode consertar o Brasil.
+[00:14:39,880 --> 00:14:40,980]  Nem mesmo a Selic.
+[00:14:40,980 --> 00:14:41,880]  E olha, eu sei que
+[00:14:41,880 --> 00:14:42,380]  tudo isso
+[00:14:42,380 --> 00:14:43,380]  pode parecer um cenário
+[00:14:43,380 --> 00:14:44,080]  sem saída
+[00:14:44,080 --> 00:14:44,980]  entendo que muita gente
+[00:14:44,980 --> 00:14:45,780]  vai assistir esse vídeo
+[00:14:45,780 --> 00:14:46,780]  e vai ficar preocupada
+[00:14:46,780 --> 00:14:48,080]  sem saber o que fazer com dinheiro
+[00:14:48,080 --> 00:14:48,980]  sem saber pronta
+[00:14:48,980 --> 00:14:49,380]  correr
+[00:14:49,380 --> 00:14:50,180]  e vai aparecer que
+[00:14:50,180 --> 00:14:51,380]  não existe uma solução.
+[00:14:51,380 --> 00:14:52,380]  Que a gente tá fadada
+[00:14:52,380 --> 00:14:52,780]  ao fracasso.
+[00:14:52,780 --> 00:14:53,280]  Mas,
+[00:14:53,280 --> 00:14:54,480]  existe uma outra forma de
+[00:14:54,480 --> 00:14:55,180]  chegar a tudo isso.
+[00:14:55,180 --> 00:14:56,180]  Tem uma história
+[00:14:56,180 --> 00:14:57,080]  no segundo livro de
+[00:14:57,080 --> 00:14:58,380]  Reis Antigo Testamento
+[00:14:58,380 --> 00:14:59,680]  sobre quatro leprosos
+[00:14:59,680 --> 00:15:00,280]  que viviam
+[00:15:00,280 --> 00:15:01,680]  do lado de fora
+[00:15:01,680 --> 00:15:02,780]  dos muros de Samaria.
+[00:15:02,780 --> 00:15:03,780]  A cidade estava cercada
+[00:15:03,780 --> 00:15:04,680]  por um exército inimigo
+[00:15:04,680 --> 00:15:05,580]  não entrava a comida
+[00:15:05,580 --> 00:15:06,380]  e o povo lá dentro
+[00:15:06,380 --> 00:15:07,180]  é o manhã de fome.
+[00:15:07,180 --> 00:15:08,280]  Então, era um causa absoluto.
+[00:15:08,280 --> 00:15:09,680]  É esses quatro leprosos
+[00:15:09,680 --> 00:15:10,680]  que não tinham nada a perder
+[00:15:10,680 --> 00:15:11,280]  se era uma coisa
+[00:15:11,280 --> 00:15:12,480]  que ninguém teve coragem de fazer.
+[00:15:12,480 --> 00:15:13,180]  Eles andaram
+[00:15:13,180 --> 00:15:14,480]  direção ao compramento inimigo.
+[00:15:14,480 --> 00:15:15,080]  Enquanto todo
+[00:15:15,080 --> 00:15:16,580]  montava paralisado de medo
+[00:15:16,580 --> 00:15:17,580]  para dentro dos muros,
+[00:15:17,580 --> 00:15:18,080]  eles foram.
+[00:15:18,080 --> 00:15:18,980]  E quando eles chegaram lá,
+[00:15:18,980 --> 00:15:19,980]  o acampamento estava
+[00:15:19,980 --> 00:15:20,480]  vazio.
+[00:15:20,480 --> 00:15:21,580]  O exército tinha fugido
+[00:15:21,580 --> 00:15:22,280]  durante a noite.
+[00:15:22,280 --> 00:15:22,780]  Ele tinha deixado
+[00:15:22,780 --> 00:15:23,680]  para trás comida,
+[00:15:23,680 --> 00:15:24,180]  ouro,
+[00:15:24,180 --> 00:15:25,180]  prata roupa
+[00:15:25,180 --> 00:15:25,780]  e cavalo.
+[00:15:25,780 --> 00:15:26,280]  Tudo.
+[00:15:26,280 --> 00:15:27,280]  Os quatro leprosos
+[00:15:27,280 --> 00:15:28,080]  foram os primeiros
+[00:15:28,080 --> 00:15:28,980]  encontrar riqueza
+[00:15:28,980 --> 00:15:29,780]  porque foram os únicos
+[00:15:29,780 --> 00:15:30,780]  que tiveram coragem
+[00:15:30,780 --> 00:15:31,380]  de se mover
+[00:15:31,380 --> 00:15:32,380]  quando todo mundo
+[00:15:32,380 --> 00:15:33,780]  estava parado dentro dos muros.
+[00:15:33,780 --> 00:15:34,580]  Se história tem quase
+[00:15:34,580 --> 00:15:35,380]  três mil anos,
+[00:15:35,380 --> 00:15:36,080]  mas a lógica
+[00:15:36,080 --> 00:15:36,880]  é a mesma de agora.
+[00:15:36,880 --> 00:15:37,580]  Nos momentos
+[00:15:37,580 --> 00:15:38,280]  em que todo mundo
+[00:15:38,280 --> 00:15:39,180]  está paralisado,
+[00:15:39,180 --> 00:15:39,580]  medo,
+[00:15:39,580 --> 00:15:40,680]  esperando alguém resolver,
+[00:15:40,680 --> 00:15:41,380]  é justamente
+[00:15:41,380 --> 00:15:41,980]  quando as mares
+[00:15:41,980 --> 00:15:43,180]  ou oportunidades aparecem.
+[00:15:43,180 --> 00:15:44,080]  E quem tem coragem de
+[00:15:44,080 --> 00:15:44,980]  agir nesse momento
+[00:15:44,980 --> 00:15:46,380]  é quem colhe os frutos depois.
+[00:15:46,380 --> 00:15:47,080]  Exatamente isso
+[00:15:47,080 --> 00:15:48,580]  que eu vou te mostrar agora
+[00:15:48,580 --> 00:15:49,980]  antes de eu ir para o final do vídeo.
+[00:15:49,980 --> 00:15:51,080]  Esse gráfico que está aparecendo
+[00:15:51,080 --> 00:15:51,880]  agora na sua tela
+[00:15:51,880 --> 00:15:52,780]  tem duas linhas.
+[00:15:52,780 --> 00:15:53,480]  A linha de cima
+[00:15:53,480 --> 00:15:54,780]  é o EBITDA das empresas
+[00:15:54,780 --> 00:15:55,580]  de Bovespa
+[00:15:55,580 --> 00:15:56,980]  EBITDA é o lucro operacionado
+[00:15:56,980 --> 00:15:57,580]  de empresas.
+[00:15:57,580 --> 00:15:58,380]  É quanto o dinheiro
+[00:15:58,380 --> 00:15:59,580]  ela gera um cooperação
+[00:15:59,580 --> 00:15:59,980]  delas
+[00:15:59,980 --> 00:16:01,480]  antes de pagar juros impostos
+[00:16:01,480 --> 00:16:02,180]  e a linha de baixo
+[00:16:02,180 --> 00:16:02,980]  é o EBOLVESPA.
+[00:16:02,980 --> 00:16:03,580]  É o preço
+[00:16:03,580 --> 00:16:04,580]  que o mercado está pagando
+[00:16:04,580 --> 00:16:05,380]  pelas ações.
+[00:16:05,380 --> 00:16:06,480]  Agora olha o que aconteceu.
+[00:16:06,480 --> 00:16:07,080]  No começo
+[00:16:07,080 --> 00:16:08,080]  de 2016,
+[00:16:08,080 --> 00:16:09,180]  a bolsa brasileira
+[00:16:09,180 --> 00:16:09,980]  subiu forte.
+[00:16:09,980 --> 00:16:10,680]  O EBOLVESPA
+[00:16:10,680 --> 00:16:12,180]  saiu de 110 mil pontos
+[00:16:12,180 --> 00:16:13,880]  encostou nos 200 mil pontos
+[00:16:13,880 --> 00:16:14,880]  e a linha do EBOLVESPA
+[00:16:14,880 --> 00:16:16,780]  se aproximou da linha do EBITDA.
+[00:16:16,780 --> 00:16:17,680]  A boca do jacaré
+[00:16:18,980 --> 00:16:19,780]  ou seja, o mercado
+[00:16:19,780 --> 00:16:21,080]  estava começando a pagar
+[00:16:21,080 --> 00:16:22,280]  um preço mais justo
+[00:16:22,280 --> 00:16:23,080]  pelo que as empresas
+[00:16:23,080 --> 00:16:23,680]  realmente valiam.
+[00:16:23,680 --> 00:16:24,580]  As duas linhas
+[00:16:24,580 --> 00:16:25,680]  estavam convergindo
+[00:16:25,680 --> 00:16:26,780]  e aí a guerra estourou.
+[00:16:26,780 --> 00:16:27,780]  A selic não caiu
+[00:16:27,780 --> 00:16:28,280]  como esperado.
+[00:16:28,280 --> 00:16:28,980]  Os gringos
+[00:16:28,980 --> 00:16:29,980]  começaram a tirar dinheiro
+[00:16:29,980 --> 00:16:30,480]  do Brasil
+[00:16:30,480 --> 00:16:31,180]  e tudo que eu desprei
+[00:16:31,180 --> 00:16:32,180]  que ao longo desse vídeo
+[00:16:32,180 --> 00:16:32,780]  aconteceu.
+[00:16:32,780 --> 00:16:33,280]  O EBOLVESPA
+[00:16:33,280 --> 00:16:33,880]  despencou
+[00:16:33,880 --> 00:16:35,180]  caio de 200 mil para menos
+[00:16:35,180 --> 00:16:36,180]  70 mil pontos.
+[00:16:36,180 --> 00:16:37,880]  Fôn 8 semanas de queda seguidas
+[00:16:37,880 --> 00:16:39,580]  mas o detalhe mais importante
+[00:16:39,580 --> 00:16:40,280]  desse gráfico
+[00:16:40,280 --> 00:16:40,980]  é que o EBITDA
+[00:16:40,980 --> 00:16:42,180]  não caiu pelo contrário
+[00:16:42,180 --> 00:16:42,680]  de subir.
+[00:16:42,680 --> 00:16:43,480]  Mesmo com a queda,
+[00:16:43,480 --> 00:16:45,080]  as empresas geraram mais caixa.
+[00:16:45,080 --> 00:16:47,480]  No dia 16 de abril de 2016,
+[00:16:47,480 --> 00:16:48,180]  quando o EBOLVESPA
+[00:16:48,280 --> 00:16:49,580]  até o quase 200 mil pontos,
+[00:16:49,580 --> 00:16:50,380]  o EBITDA estava
+[00:16:50,380 --> 00:16:51,580]  em 46 mil pontos.
+[00:16:51,580 --> 00:16:52,680]  A proporção entre os dois
+[00:16:52,680 --> 00:16:54,380]  era de 4,3 vezes.
+[00:16:54,380 --> 00:16:55,380]  E hoje, o EBOLVESPA
+[00:16:55,380 --> 00:16:56,280]  em 170 mil,
+[00:16:56,280 --> 00:16:58,080]  o EBITDA está em 48 mil.
+[00:16:58,080 --> 00:16:58,980]  A proporção caiu
+[00:16:58,980 --> 00:17:00,480]  para 3,5 vezes.
+[00:17:00,480 --> 00:17:01,080]  Ou seja,
+[00:17:01,080 --> 00:17:01,980]  a boca do jacaré
+[00:17:01,980 --> 00:17:02,780]  abriu de novo.
+[00:17:02,780 --> 00:17:03,880]  Isso, por si só,
+[00:17:03,880 --> 00:17:05,280]  já poderia ser uma oportunidade.
+[00:17:05,280 --> 00:17:06,280]  Agora, pensa comigo.
+[00:17:06,280 --> 00:17:06,780]  Quando a bolsa
+[00:17:06,780 --> 00:17:07,880]  estava em 200 mil pontos,
+[00:17:07,880 --> 00:17:09,080]  todo mundo estava querendo comprar,
+[00:17:09,080 --> 00:17:09,380]  não é?
+[00:17:09,380 --> 00:17:10,680]  Eu recebe a mensagem todo dia.
+[00:17:10,680 --> 00:17:11,180]  A prima,
+[00:17:11,180 --> 00:17:12,080]  está a hora de entrar.
+[00:17:12,080 --> 00:17:13,080]  Será que eu perdi o time?
+[00:17:13,080 --> 00:17:14,280]  Ainda vale a pena investir.
+[00:17:14,280 --> 00:17:14,980]  E todo mundo
+[00:17:14,980 --> 00:17:16,180]  queria ter comprado bolsa.
+[00:17:16,180 --> 00:17:16,680]  E agora, aqui,
+[00:17:16,680 --> 00:17:17,880]  o índice caiu ninguém mais quer.
+[00:17:17,880 --> 00:17:18,780]  O mercado financeiro
+[00:17:18,780 --> 00:17:19,880]  é o único lugar do mundo
+[00:17:19,880 --> 00:17:20,880]  onde as pessoas
+[00:17:20,880 --> 00:17:21,780]  digam promoção.
+[00:17:21,780 --> 00:17:22,580]  Imagina, por exemplo,
+[00:17:22,580 --> 00:17:23,380]  que você compra
+[00:17:23,380 --> 00:17:24,880]  a mesma barra de chocolate
+[00:17:24,880 --> 00:17:25,880]  toda semana no mercado.
+[00:17:25,880 --> 00:17:27,380]  Ela sempre custa 10 reais.
+[00:17:27,380 --> 00:17:28,380]  Aonde você chega lá,
+[00:17:28,380 --> 00:17:29,980]  essa barra está custando 8 reais.
+[00:17:29,980 --> 00:17:30,780]  O que você faz?
+[00:17:30,780 --> 00:17:31,280]  Você compra.
+[00:17:31,280 --> 00:17:32,080]  É meio óbvio, né?
+[00:17:32,080 --> 00:17:32,780]  Está mais barato.
+[00:17:32,780 --> 00:17:33,280]  É uma barra,
+[00:17:33,280 --> 00:17:34,080]  mesmo chocolate,
+[00:17:34,080 --> 00:17:34,580]  mesmo sabor.
+[00:17:34,580 --> 00:17:35,380]  E se na semana seguinte,
+[00:17:35,380 --> 00:17:36,680]  ela tiver 6 reais.
+[00:17:36,680 --> 00:17:37,580]  Você vai comprar de novo.
+[00:17:37,580 --> 00:17:38,280]  Melhor ainda.
+[00:17:38,280 --> 00:17:39,480]  O único motivo que você não comprar
+[00:17:39,480 --> 00:17:40,880]  é se trocar os ingredientes
+[00:17:40,880 --> 00:17:42,780]  e você não gosta mais de sabor de chocolate.
+[00:17:42,780 --> 00:17:43,280]  Aí, não vale,
+[00:17:43,280 --> 00:17:44,580]  porque aí os fundamentos
+[00:17:44,580 --> 00:17:45,780]  por trás do produto mudaram.
+[00:17:47,080 --> 00:17:48,580]  Se os fundamentos das empresas
+[00:17:48,580 --> 00:17:49,680]  continuam bons
+[00:17:49,680 --> 00:17:50,880]  e continuam se ser no gráfico,
+[00:17:50,880 --> 00:17:51,880]  o rebate da está subindo,
+[00:17:51,880 --> 00:17:52,880]  a queda de preço
+[00:17:52,880 --> 00:17:53,580]  é promoção.
+[00:17:53,580 --> 00:17:54,380]  E se cair mais,
+[00:17:54,380 --> 00:17:56,480]  se bovesse para sair de 170 para 150,
+[00:17:56,480 --> 00:17:57,380]  para sair de 30,
+[00:17:57,380 --> 00:17:58,780]  bom, ninguém sabe se isso vai acontecer.
+[00:17:58,780 --> 00:17:59,680]  Mas se os fundamentos
+[00:17:59,680 --> 00:18:00,780]  continuarem sólidos,
+[00:18:00,780 --> 00:18:02,180]  se as empresas continuarem lucrando,
+[00:18:02,180 --> 00:18:02,880]  a da queda
+[00:18:02,880 --> 00:18:04,380]  é mais uma chance de comprar barato.
+[00:18:04,380 --> 00:18:04,880]  Então lógica,
+[00:18:04,880 --> 00:18:05,680]  é muito simples.
+[00:18:05,680 --> 00:18:06,280]  Trabalhar,
+[00:18:06,280 --> 00:18:07,080]  juntar dinheiro,
+[00:18:07,080 --> 00:18:08,280]  investir nas promoções.
+[00:18:08,280 --> 00:18:09,780]  Mesmo quando todo mundo
+[00:18:09,780 --> 00:18:10,380]  tiver comido.
+[00:18:10,380 --> 00:18:10,880]  Igual,
+[00:18:10,880 --> 00:18:12,380]  na história dos quatro leprosos
+[00:18:12,380 --> 00:18:13,380]  no antigo testamento.
+[00:18:13,380 --> 00:18:13,780]  Agora,
+[00:18:13,780 --> 00:18:14,880]  se você não sabe investir,
+[00:18:14,880 --> 00:18:16,580]  mas quer aproveitar essa oportunidade
+[00:18:16,580 --> 00:18:17,280]  que a gente está vivendo
+[00:18:17,280 --> 00:18:18,380]  e não sai para onde começar,
+[00:18:18,380 --> 00:18:19,680]  pode fazer sentido para você
+[00:18:19,680 --> 00:18:20,880]  fazer parte do novo projeto
+[00:18:20,880 --> 00:18:21,880]  que o grupo primo criou
+[00:18:21,880 --> 00:18:22,980]  junto com o Barce,
+[00:18:22,980 --> 00:18:23,880]  chamado do Legado.
+[00:18:23,880 --> 00:18:25,780]  Além de ter acesso a 16 produtos
+[00:18:25,780 --> 00:18:27,280]  para um preço ridículo antibarato,
+[00:18:27,280 --> 00:18:29,180]  incluindo toda a metodologia do Barce
+[00:18:29,180 --> 00:18:29,980]  e do grupo primo,
+[00:18:29,980 --> 00:18:31,180]  se vai saber exatamente
+[00:18:31,180 --> 00:18:32,680]  onde colocar o seu dinheiro
+[00:18:32,680 --> 00:18:34,080]  nesse momento tão importante
+[00:18:34,080 --> 00:18:34,880]  que a gente está vivendo
+[00:18:34,880 --> 00:18:36,780]  para capturar essa janela de oportunidade
+[00:18:36,780 --> 00:18:38,280]  na melhor forma possível.
+[00:18:38,280 --> 00:18:39,580]  Então clicar no link da descrição
+[00:18:39,580 --> 00:18:40,680]  ou escanear o QR code
+[00:18:40,680 --> 00:18:41,980]  que está aparecendo lá na tela
+[00:18:41,980 --> 00:18:44,180]  ela tem todas as informações do oferta.
+[00:18:44,180 --> 00:18:44,580]  E bom,
+[00:18:44,580 --> 00:18:45,480]  eu quero encerrar esse vídeo
+[00:18:45,480 --> 00:18:46,380]  de dizer uma coisa.
+[00:18:46,480 --> 00:18:47,780]  Ninguém pode consertar o Brasil
+[00:18:47,780 --> 00:18:49,280]  nem acelir que nem o governo nem ninguém.
+[00:18:49,280 --> 00:18:51,380]  Mas você pode consertar sua vida financeira.
+[00:18:51,380 --> 00:18:52,380]  Você pode se preparar,
+[00:18:52,380 --> 00:18:53,380]  você pode se posicionar,
+[00:18:53,380 --> 00:18:54,580]  você pode aprender a investir,
+[00:18:54,580 --> 00:18:56,280]  você pode surfar as oportunidades
+[00:18:56,280 --> 00:18:57,080]  quando elas aparecem.
+[00:18:57,080 --> 00:18:57,880]  E hoje eu acredito
+[00:18:57,880 --> 00:18:59,580]  que a gente está passando por um dos melhores momentos
+[00:18:59,580 --> 00:19:01,380]  e se investir dos últimos anos.
+[00:19:01,380 --> 00:19:02,280]  Deixem nos comentários,
+[00:19:02,280 --> 00:19:03,280]  você concorda comigo
+[00:19:03,280 --> 00:19:04,180]  e o que você está achando
+[00:19:04,180 --> 00:19:05,480]  de toda a situação no Brasil.
+[00:19:05,480 --> 00:19:06,280]  Vou ficando por aqui,
+[00:19:06,280 --> 00:19:07,480]  um grande abraço e tchau.

@@ -1,0 +1,56 @@
+﻿;;;;;
+DETALHAMENTO DA DEMANDA;;;;;
+OBJETIVO;;Capacitar os colaboradores sobre métodos ágeis e como ocorre a aplicação no dia a dia.;;;
+PÚBLICO-ALVO;;Programadores juniores da Techsafe;;;
+MODALIDADE;;Ao vivo / Teams;;;
+CARGA HORÁRIA;;00:58:00;;;
+PERFIL E OBSERVAÇÕES;;Profissionais com tempos diferentes de atuação, são da mesma equipe;;;
+DATA CRIAÇÃO;;XX/XX/XXXX;;;
+;;;;;
+;;;;;
+;;;;;
+;;;;;
+DIA;TÍTULO DA AULA OU MÓDULO;CH;OBJETIVOS;CONTEÚDO PROGRAMÁTICO;TIPO/RECURSOS
+1º;AMBIENTAÇÃO;00:05:00;Criar conexão e interesse nos participantes ;"Apresentação
+Atividade quebra-gelo ";Dinâmica/Formulário
+;SCRUM;00:15:00;"_Compreender os principais papeis no scrum
+_Planejar tempo de execução das tarefas
+_Explicar os princípios e valores fundamentais do Scrum 
+_Gerir tarefas individuais
+
+";"Papéis no Scrum:
+Scrum Master
+Product Owner
+Equipe de Desenvolvimento
+Eventos do Scrum:
+Sprint Planning
+Daily Scrum
+Sprint Review
+Sprint Retrospective
+Artefatos do Scrum:
+Product Backlog
+Sprint Backlog
+Planejamento e Execução de Sprints:
+Estimativas e planejamento
+";SLIDES
+;;00:10:00;"_Reconhecer a estrutura do scrum
+_realizar as cerimônias propostas";Exercício síncrono - Kahoot;ATIVIDADE/SITE EXTERNO
+;KANBAN;00:15:00;"_Compreender os principais elementos do Kanban
+_Reconhecer as etapas do fluxo de trabalho
+_Aplicar o uso de Kanban nas ferramentas dispostas 
+_Gerir tarefas individuais
+
+";"Elementos do Kanban
+Cartões
+Colunas
+Limites de WIP (Work In Progress)
+Fluxo de Trabalho
+Visualização do trabalho
+Gestão de fluxo
+Implementação do Kanban
+Passos para começar
+Ferramentas e práticas recomendadas
+";SLIDES
+;;00:10:00;_Aplicar os fundamentos do kanban na board;TRELLO;ATIVIDADE/SITE EXTERNO
+;AVALIAÇÃO DE EXPERIÊNCIA;00:02:00;Verificar o nível de satisfação com os materiais e instrutor;Avaliação de reação.;AVALIAÇÃO
+;AVALIAÇÃO;00:01:00;Verificar o nível de absorção dos conteúdos ;Avaliação técnica com 10 perguntas.;AVALIAÇÃO

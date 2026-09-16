@@ -1,0 +1,163 @@
+[00:00:00,000 --> 00:00:11,820]  41 bilhões de dólares. Esse é o valor de uma start-up que não tem nenhum ano de vida e que ainda não lançou o único produto sequer, mas que reúne algumas das mentes mais brilhantes do planeta.
+[00:00:11,820 --> 00:00:25,720]  E até poucas semanas atrás, era um projeto quase secreto. Essa é a prometeus, que foi criada por ninguém menos que Jeff Bezos, sim, ele mesmo, o icônico fundador da gigante do Varejo Digital Amazon.
+[00:00:25,720 --> 00:00:40,140]  Só que agora Bezos volta da aposentadoria pra sentar novamente na cadeira de CEO. A missão é tornar realidade a Revolução Industrial 4.0, usando a inteligência artificial de uma forma nunca antes vista.
+[00:00:40,140 --> 00:00:54,280]  E ele já conseguiu levantar alguns bilhões de dólares com grandes nomes de Wall Street e sem nem ter ao menos um plano de negócios claro, mas antes de falar da empresa, vale entender porque o retorno do Jeff Bezos é tão simbólico.
+[00:00:54,280 --> 00:01:04,520]  Em 1994, ele largam o emprego em Wall Street, decidido empreender com a internet. E aí que ele abre a Amazon pra vender livros online a partir de uma garagem.
+[00:01:04,520 --> 00:01:14,760]  Em 25 anos, faz da empresa uma das maiores do mundo. E comers, logística, Amazon Web Services, AWS, que anuvem que sustenta boa parte da internet.
+[00:01:14,760 --> 00:01:24,760]  E sempre operando com aquela filosofia do dia 1, o Day One, sempre agir como se fosse o primeiro dia da empresa, pra manter aquela fome, aquela gana de start-up.
+[00:01:24,760 --> 00:01:37,360]  Só que chega o dia 5 de julho de 2021, ele decide abandonar a liderança da Amazon passando o cargo de CEO para o NDS, que então chefiava a AWS.
+[00:01:37,360 --> 00:01:43,440]  E o Bezos passava então a presidir o conselho administração e deixava o dia a dia da empresa.
+[00:01:43,440 --> 00:01:51,640]  Nos anos seguintes, ele socupou com outras empreitadas, como, por exemplo, a Blue Orden, que é a sua empresa, a era espacial que ele fundou lá em 2000.
+[00:01:51,640 --> 00:01:57,520]  Mas nunca presidiu na execução do dia a dia, ele financiou e também operava como conselheiro.
+[00:01:57,520 --> 00:02:09,320]  O Washington Post, que ele comprou em 2013, mas não atuou no dia a dia da empresa, além de vários outros investimentos pessoais, empreitadas e filanthropia.
+[00:02:09,320 --> 00:02:14,400]  Mas desde a sua saída da Amazon, ele não estava mais em nenhum cargo executivo.
+[00:02:14,400 --> 00:02:21,920]  Ou seja, por 4 anos, Bezos investiu, aconselhou e financiou, mas não comandou uma empresa no dia a dia.
+[00:02:21,920 --> 00:02:33,200]  E aí que entra a Prometeus, porque ao virar cociou, ele assume pela primeira vez um cargo de liderança executivo, o que não fazia desde que deixou a Amazon em 2021.
+[00:02:33,200 --> 00:02:44,800]  Mas a prática é mais simbólico do que isso, porque é a primeira nova empresa que ele passa a chefear na execução, desde que ele fundou a própria Amazon há mais de 30 anos.
+[00:02:44,800 --> 00:02:59,520]  Como ele mesmo diz, começou como investidor e fundador no finalzinho de 2024, mas se empolgou tanto com potencial que decidiu entrar de cabeça.
+[00:02:59,520 --> 00:03:07,200]  Faz um bilionário aposentado a operação voltar para o cura de Mastertap, a resposta está no que a Prometeus quer construir.
+[00:03:07,200 --> 00:03:16,200]  A empresa se define como uma startup de inteligência artificial física, ou seja, uma IAC atua no mundo real e não apenas em textos digitais.
+[00:03:16,200 --> 00:03:28,040]  O objetivo declarado é construir um engenheiro geral artificial, e ela pretende agir então com softers que projetam e fabricam sistemas complexos que vão desde motores,
+[00:03:28,040 --> 00:03:35,760]  jatos, até moléculas de remédios. A diferença a chave é que enquanto a maioria dos modelos aprende com textos e imagens da internet,
+[00:03:35,760 --> 00:03:41,720]  a Prometeus quer que ia aprender com experimentos e dados científicos do mundo real.
+[00:03:41,720 --> 00:03:49,360]  Mas o que mais impressiona na Prometeus é o calibro das pessoas que estão envolvidas no projeto e que estão sendo recrutadas para fazer parte do time,
+[00:03:49,360 --> 00:03:54,200]  além do próprio Jeff Bezos, o cofundador e cocio é o Vick Bajaj.
+[00:03:54,200 --> 00:04:03,600]  E esse não é o nome qualquer. É físico químico, passou pela Google X, a fábrica de Moon Shots, que gerou, por exemplo, o Emo, o taxi-autônomo da Google,
+[00:04:03,600 --> 00:04:09,560]  foi cofundador da Verily, a empresa de ciências de vida da Alphabet e depois tocou o Forsight Labs.
+[00:04:09,560 --> 00:04:20,560]  Até de dele, é que o que o Modô nos últimos anos foi a capacidade de tratar algo tão complexo quanto projetar um motor ajato como um simples problema de inteligência artificial de ponta a ponta.
+[00:04:20,560 --> 00:04:28,000]  A Prometeus tem escritórios em São Francisco, Londres e Zurich, e já conta com um time de cerca de 150 colaboradores.
+[00:04:28,000 --> 00:04:39,680]  E gente recrutada do Google da Meta, da OpenAI, da XEI, da DeepMind é impressionante a experiência prévia acumulada que ingressa nesse projeto.
+[00:04:39,680 --> 00:04:48,040]  A presença dessas pessoas diferenciadas sinaliza que a Prometeus não é vista pela comunidade técnica apenas como uma startup periférica,
+[00:04:48,040 --> 00:04:52,080]  mas sim como um projeto legítimo da próxima frontera de A.
+[00:04:52,080 --> 00:04:59,160]  A gente pode dizer que a dupla de ciôs é complementar, enquanto de FBs os traz a escala, o capital e a obsessão para a sinal,
+[00:04:59,160 --> 00:05:06,360]  o bagage traz todo o conhecimento científico profundo, mas o bezos traz algo a mais que é o seu networking,
+[00:05:06,360 --> 00:05:11,200]  e é que a gente precisa entrar um pouco nos números da Prometeus, no que já foi divulgada.
+[00:05:11,200 --> 00:05:23,760]  Porque a empresa começa com uma rodada inicial de 6,2 bilhões de dólares, sendo que desse montante apenas 2 bilhões vem do próprio bolso do Jeff Bezos.
+[00:05:23,760 --> 00:05:31,240]  E ele com todas as suas conexões e relacionamentos, ligando para potenciais investidores, explicando o projeto,
+[00:05:31,240 --> 00:05:38,480]  e afirmando que ele mesmo está colocando do seu dinheiro 2 bilhões de dólares, é um grande motivador para trás cada vez,
+[00:05:38,480 --> 00:05:44,680]  mais mentes bilhões e capital, e exatamente isso que ele conseguiu fazer nos últimos meses.
+[00:05:44,680 --> 00:05:57,000]  Dessa primeira rodada a Serie A, ele concluiu uma Serie B a segunda rodada, aí trazendo 2 bilhões de dólares a um valuation de 41 bilhões de dólares.
+[00:05:57,000 --> 00:06:00,760]  Levantou então mais de 18 bilhões em apenas 7 meses.
+[00:06:00,760 --> 00:06:07,600]  E por que tanto dinheiro? Porque a operação é intensiva em capital, para gerar mais capacidade computacional,
+[00:06:07,600 --> 00:06:13,800]  para treinar esses novos modelos que vão agir no mundo real e não apenas em texto.
+[00:06:13,800 --> 00:06:20,360]  Então a capacidade de computacional ou compute é primordial, e por isso tanto capital necessário,
+[00:06:20,360 --> 00:06:26,040]  para investir em infra estrutura e conseguir realizar toda a missão da Prometeus.
+[00:06:26,040 --> 00:06:32,040]  Nessa segunda rodada, entraram também em ninguém menos que JP Morgan, Goldman Sachs e BlackRock.
+[00:06:32,080 --> 00:06:37,760]  Três pesos pesados de Wall Street, assim como DST Global e ARC Venture Partners.
+[00:06:37,760 --> 00:06:43,200]  E por que isso importa? Porque agora não é apenas o Venture Capital clássico do Vale do Silício,
+[00:06:43,200 --> 00:06:50,280]  mas também dinheiro intitucional de grandes bancos, o que é um sinal de mudança, porque essa nova fase de eafísica
+[00:06:50,280 --> 00:06:55,160]  está sendo bancada não apenas por fundos de risco, mas também por Wall Street.
+[00:06:55,160 --> 00:06:57,800]  Mas, afinal, colher o modelo de negócios da empresa.
+[00:06:57,840 --> 00:07:03,000]  Essa era uma das dificuldades, porque como até pouco tempo atrás estava tudo ainda muito secreto,
+[00:07:03,000 --> 00:07:05,760]  havia pouca informação pública disponível.
+[00:07:05,760 --> 00:07:12,320]  Mas, felizmente, já há alguns artigos na mídia especializada e, recentemente, tanto bezos quanto o Bajaj,
+[00:07:12,320 --> 00:07:15,280]  estiver numa entrevista para a rede americana CNBC.
+[00:07:15,280 --> 00:07:21,360]  Ones clareceram algumas dúvidas e revelaram quais são os grandes objetivos e missões da Prometeus.
+[00:07:21,360 --> 00:07:27,760]  E, até central, é simples. É comprimir o ciclo que vai do sonho até a fabricação.
+[00:07:27,760 --> 00:07:34,160]  Como o próprio Besos disse na entrevista, se você pedir um fabricante que projete o mesmo motor a jato,
+[00:07:34,160 --> 00:07:41,280]  mas com 10% mais de empuxo, isso pode tornar um projeto que vai levar 10 anos ou mais.
+[00:07:41,280 --> 00:07:48,920]  E não por preguiça ou falta de capital ou uma vontade, mas sim porque é absurdamente complexo.
+[00:07:48,920 --> 00:07:55,000]  A meta da Prometeus é tornar esse ciclo 10 vezes mais rápido ou mais.
+[00:07:55,000 --> 00:07:57,720]  Para dar um exemplo concreto que eles estão buscando fazer.
+[00:07:57,720 --> 00:08:04,040]  Em vez de um engenheiro projetar uma forma e depois simular para verificar se atende as explicações,
+[00:08:04,040 --> 00:08:12,040]  agora o engenheiro vai passar a definir qual é o desempenho desejado e a ia vai definir quais são as especificações
+[00:08:12,040 --> 00:08:17,320]  para atender aquele objetivo. É o que o Besos chama de design inverso.
+[00:08:17,320 --> 00:08:23,880]  E é preciso clarecer que a empresa não tem nada a ver com o robótica, o foco à inteligência de engenharia e não construir robôs.
+[00:08:23,880 --> 00:08:31,560]  Objetivo é otimizar simulação, design e rendimento de materiais e equipamentos de todo o processo fabriu,
+[00:08:31,560 --> 00:08:34,800]  usando claro a revolução da inteligência artificial.
+[00:08:34,800 --> 00:08:44,360]  E eles têm vários setores no radar, como a era espacial, automotivo, chips, semi-condutores, fáramacos, dispositivos médicos,
+[00:08:44,360 --> 00:08:51,520]  enfim, uma série de setores industriais que podem ser impactados pela tecnologia dia física.
+[00:08:51,560 --> 00:08:55,640]  E como esse tipo de investimento seria considerado na carteira de investidor,
+[00:08:55,640 --> 00:09:01,720]  alto risco, alternativo, como se encaixaria sob a ótica de alocação de ativos?
+[00:09:01,720 --> 00:09:07,960]  Pois essa é uma das preocupações que nós temos ao realizar o planejamento patrimonial dos nossos clientes
+[00:09:07,960 --> 00:09:11,920]  na Liberta-Welf que a nossa constoria financeira independente.
+[00:09:11,920 --> 00:09:15,720]  Vou deixar um código R aqui na tela e link na descrição do vídeo.
+[00:09:15,720 --> 00:09:20,720]  E caso você tenha essa dúvida e busca tomar melhores decisões para o seu patrimônio,
+[00:09:20,720 --> 00:09:25,120]  preencha o seu cadastro que alguém da nossa equipe da Liberta-Welf vai entrar em contato.
+[00:09:25,120 --> 00:09:26,640]  Agora, de volta pro vídeo.
+[00:09:26,640 --> 00:09:33,360]  Mas não está claro ainda como eles vão monetizar esses novos modelos de A aplicada a física à produção industrial.
+[00:09:33,360 --> 00:09:38,760]  Mas temos alguns indícios, como por exemplo, por meio da aquisição da General Agents,
+[00:09:38,760 --> 00:09:43,280]  que aconteceu no fimzinho de 2025 e que tem, basicamente, um produto o Ace,
+[00:09:43,280 --> 00:09:46,280]  que é um agente que opera qualquer computador em tempo real.
+[00:09:46,280 --> 00:09:49,080]  Mas o prêmio de verdade não foi o agente em si,
+[00:09:49,080 --> 00:09:55,120]  mas sim a arquitetura por trás, o chamado VLA, ou Video Language Action.
+[00:09:55,120 --> 00:09:56,680]  E porquê é VLA importa?
+[00:09:56,680 --> 00:10:03,080]  Porque é uma tecnologia que permite a uma máquina ver, entender uma ordem em linguagem natural e agir.
+[00:10:03,080 --> 00:10:06,320]  Portanto, a plexa direto ao chão de fábrica.
+[00:10:06,320 --> 00:10:11,480]  Os fundadores da General Agents, o Chergeo Ozer e o DeepMind e o William Gus,
+[00:10:11,480 --> 00:10:15,320]  e o OpenAI, entraram como cofundadores na prometeus.
+[00:10:15,320 --> 00:10:18,960]  E aqui uma curiosidade que lustra a pressa da empresa.
+[00:10:18,960 --> 00:10:23,960]  A entidade à aquisição foi criada na manhã seguinte a um jantar que eles tiveram,
+[00:10:23,960 --> 00:10:27,040]  e o negócio foi concluído em apenas quatro dias.
+[00:10:27,040 --> 00:10:29,480]  Mas há uma outra forma de monetizar o negócio,
+[00:10:29,480 --> 00:10:34,120]  que foi noticiada pelo Wallster de Ono numa reportagem de março desse ano.
+[00:10:34,120 --> 00:10:36,640]  Um fundo de 100 bilhões de dólares.
+[00:10:36,640 --> 00:10:40,640]  E que supostamente o Besos teria viajado até o Oriente Médio e Singapura,
+[00:10:40,640 --> 00:10:47,040]  se reunido com fundos soberanos e grandes histórias para captar todo esse dinheiro.
+[00:10:47,040 --> 00:10:54,320]  E o objetivo seria comprar fábricas antigas e modernizá-las com a IA da Prometeus,
+[00:10:54,320 --> 00:10:58,120]  que seria então um veículo de transformação industrial.
+[00:10:58,120 --> 00:11:03,480]  E tendo como setores alvo, sempre condutores, chips, defesa a era espacial.
+[00:11:03,480 --> 00:11:08,440]  A lógica, a Prometeus cria tecnologia e o fundo compras empresas que vão usá-la.
+[00:11:08,480 --> 00:11:12,400]  Mas uma ressava importante, porque até agora não tem nenhum fundo levantado,
+[00:11:12,400 --> 00:11:14,600]  nem uma fábrica foia de querida.
+[00:11:14,600 --> 00:11:19,240]  Por hora é apenas uma ambição reportada e não um fato consumado.
+[00:11:19,240 --> 00:11:23,520]  Mas não tem como essa ideia de um fundo para comprar empresas
+[00:11:23,520 --> 00:11:28,240]  combina muito bem com a experiência trajetória do Jeff Besos como operadora,
+[00:11:28,240 --> 00:11:30,640]  que não quer apenas criar e vender software,
+[00:11:30,640 --> 00:11:36,120]  mas quer assim revolucionar, transformar operações físicas em escala,
+[00:11:36,120 --> 00:11:39,160]  da mesma forma como ele fez com a logística da Amazon.
+[00:11:39,160 --> 00:11:42,200]  A verdade é que a IA física é um grande guarda-chuva
+[00:11:42,200 --> 00:11:46,440]  e que tem vários grupos dentro dele, inclusive a Prometeus.
+[00:11:46,440 --> 00:11:51,080]  Robôs humanoides com abortos dynamics, a eptronic e a figure,
+[00:11:51,080 --> 00:11:55,000]  modernos veliar ou cérebus de robô como physical intelligence
+[00:11:55,000 --> 00:11:57,360]  e a plataforma NVIDIA Isaac.
+[00:11:57,360 --> 00:12:02,000]  Inteligência espacial como a world labs que levantou um bilhão de dólares,
+[00:12:02,000 --> 00:12:06,040]  só que a Prometeus se destaca nesse guarda-chuva pela escala
+[00:12:06,040 --> 00:12:10,400]  e pelo tipo de financiamento que inclui não apenas o capital de risco,
+[00:12:10,400 --> 00:12:12,640]  mas também dinheiro de Wall Street.
+[00:12:12,640 --> 00:12:17,400]  E até o setor como um todo, é que o mundo físico cria barreiras de defesa,
+[00:12:17,400 --> 00:12:20,720]  os chamados Modes, que o software não consegue criar.
+[00:12:20,720 --> 00:12:25,520]  O que chama muita atenção nessa startup é a velocidade
+[00:12:25,520 --> 00:12:29,400]  que ela conseguiu captar bilhões de dólares
+[00:12:29,400 --> 00:12:35,320]  e o valuation que ela tingiu nesse período, cerca de 7 meses, 41 bilhões de dólares.
+[00:12:35,320 --> 00:12:40,440]  E comparando com outras empresas gigantes já passaram pelos seus momentos de startup,
+[00:12:40,440 --> 00:12:46,160]  como, por exemplo, o Airbnb que na primeira rodada valia 2,4 milhões de dólares,
+[00:12:46,160 --> 00:12:51,000]  o Facebook, 5 milhões, Uber, 5, Google, 125 milhões,
+[00:12:51,000 --> 00:12:55,560]  a Prometeus nessa segunda rodada já vale 41 bilhões.
+[00:12:55,560 --> 00:12:58,640]  A XEI chegou a valer 50 bilhões.
+[00:12:58,640 --> 00:13:04,480]  Mas ela captou depois de mais algum tempo, então a Prometeus conseguiu esse feito
+[00:13:04,480 --> 00:13:07,440]  muito mais rápido que as demais empresas.
+[00:13:07,440 --> 00:13:11,920]  Enquanto a XEI levou quase 18 meses para atingir este valuation,
+[00:13:11,920 --> 00:13:16,000]  a Prometeus alcançou essa façanha em apenas 7 meses.
+[00:13:16,000 --> 00:13:19,520]  A Prometeus é hoje a maior aposta na ia física
+[00:13:19,520 --> 00:13:23,120]  e marca o retorno de besos ao papel de executivo.
+[00:13:23,120 --> 00:13:26,680]  O quem sabe a todo time por trás que, de fato, impressiona
+[00:13:26,680 --> 00:13:32,880]  com as melhores mentes de inteligência artificial, muito capital pesado de Wall Street
+[00:13:32,880 --> 00:13:34,800]  e uma tese industrial clara.
+[00:13:34,800 --> 00:13:38,680]  O quem te não sabe ainda é quais serão os produtos e serviços da empresa,
+[00:13:38,680 --> 00:13:43,000]  colher o cronograma, o fundo de 100 milhões foi, de fato, levantado,
+[00:13:43,000 --> 00:13:47,920]  alguma fábrica está presa a sera de querida, tudo isso não sabemos.
+[00:13:47,920 --> 00:13:53,480]  Mas vale pra encerrar colocar em perspectiva o momento atual, os montantes envolvidos,
+[00:13:53,480 --> 00:13:59,320]  como por exemplo, que aconteceu com o Google durante a sua fase de tratarpe até o seu IPO.
+[00:13:59,320 --> 00:14:04,240]  Porque hoje a empresa vale quase 5 trilhões de dólares.
+[00:14:04,240 --> 00:14:09,480]  Mas a sua rodada inicial, a série A, foi de 25 milhões de dólares,
+[00:14:09,480 --> 00:14:11,960]  valendo pouco mais de 100 milhões.
+[00:14:11,960 --> 00:14:17,840]  Compar agora com a Prometeus, rodada inicial, foi de 6,2 bilhões
+[00:14:17,840 --> 00:14:20,440]  e o valuation de quase 20 bilhões.
+[00:14:20,480 --> 00:14:25,520]  O Google abriu seu capital na bolsa a um valuation de 23 bilhões
+[00:14:25,520 --> 00:14:29,080]  e levantou pouco menos de 2 bilhões de dólares.
+[00:14:29,080 --> 00:14:35,720]  Hoje a Prometeus já levantou mais de 18 bilhões a um valuation de 41 bilhões.
+[00:14:35,720 --> 00:14:40,120]  Se ela vai conseguir entregar isso, é uma aposta para o futuro.
+[00:14:40,120 --> 00:14:45,280]  Hoje mais parece um projeto científico do que é uma empresa de verdade.
+[00:14:45,320 --> 00:14:50,080]  Mas com esse time e esse calibre e essa experiência de DFBs,
+[00:14:50,080 --> 00:14:53,720]  é difícil não acreditar no potencial desse negócio
+[00:14:53,720 --> 00:14:59,760]  pra revolucionar mais uma área de economia utilizando agora a inteligência artificial.
+[00:14:59,760 --> 00:15:03,360]  O simbolismo bacana disso tudo é que o cara que fez a filosofia
+[00:15:03,360 --> 00:15:09,360]  deu ano virar todo esse mantra agora está de volta na operação no dia primeiro.
+[00:15:09,360 --> 00:15:11,560]  Mas o que você está achando disso tudo?
+[00:15:11,560 --> 00:15:16,640]  Acho que se trata de uma porta-visonária de um dos maiores empreendedores à nossa era
+[00:15:16,640 --> 00:15:21,720]  ou é mais um exemplo de exuberância nessa euforia de inteligência artificial.
+[00:15:21,720 --> 00:15:24,200]  Espero ter gostado, compartilhem esse vídeo,
+[00:15:24,200 --> 00:15:27,120]  quem não assistiu aos demais vídeos sobre a SpaceX,
+[00:15:27,120 --> 00:15:29,280]  vou colocar os links aqui em cima também,
+[00:15:29,280 --> 00:15:32,800]  se inscreva no canal, ative as notificações e voltamos no próximo. Valeu!

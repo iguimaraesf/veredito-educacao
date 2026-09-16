@@ -1,0 +1,338 @@
+[00:00:00,370 --> 00:00:09,710]  This course 100% gratuito, will teach you, A, of the absolute zero and literally zero.
+[00:00:09,710 --> 00:00:16,910]  You have a day with the automation in the N8N, running on your WhatsApp and running on a client's WhatsApp,
+[00:00:16,910 --> 00:00:20,510]  with the AI, responding, understanding the audio, doing everything.
+[00:00:20,510 --> 00:00:25,190]  So, this is a gratuito training, which in the end of it, you go out with everything ready.
+[00:00:25,370 --> 00:00:28,870]  E o melhor do esse training, é que esse video aqui, não vai ter corte.
+[00:00:28,870 --> 00:00:33,130]  Ou seja, não vai ter alguma coisa que você vai ficar perdido, segundo, tá?
+[00:00:33,130 --> 00:00:37,490]  Vai ser do zero mesmo, do zero mesmo, vou ver que em 40 minutos,
+[00:00:37,490 --> 00:00:42,330]  você consegue ter uma AI, running on WhatsApp, e um agente de AI, com a automation.
+[00:00:42,330 --> 00:00:45,190]  Eu não vou, eu vou fazer tudo isso em 40 minutos,
+[00:00:45,190 --> 00:00:51,470]  eu não posso que a me enrolando muito, nem me alongando, nem explicando detalhadamente
+[00:00:51,570 --> 00:00:56,570]  o que cada coisa faz. Mas, eu vou fazer tudo, você, se você me imita aí,
+[00:00:56,570 --> 00:01:00,210]  você vai ter uma AI running on WhatsApp, em 40 minutos, beleza?
+[00:01:00,210 --> 00:01:03,610]  Então, abaixo desse vídeo, que tem vários links, tá?
+[00:01:03,610 --> 00:01:07,930]  Tem o link do template, do N8N, que vai usar, da infraestrutura, da OpenAI,
+[00:01:07,930 --> 00:01:13,490]  que é o chatGPT, que vai usar para TAPI, do SuperBase, tem um link de tudo aqui embaixo desse vídeo, tá?
+[00:01:13,490 --> 00:01:19,030]  Só você link, que embaixo vai ter os links todos, que eu vou deixar já para você, para agilizar e facilitar a vida.
+[00:01:19,030 --> 00:01:21,690]  Então, bora para essa aula gratuita, que tá incrível.
+[00:01:21,690 --> 00:01:26,690]  Então, lá, primeiro, o que a gente precisa, a gente precisa do N8N, que é a plataforma que a gente faz,
+[00:01:26,690 --> 00:01:28,570]  toda a automação dela.
+[00:01:28,570 --> 00:01:33,830]  E, para a gente ter o N8N, rodando, a gente precisa de um servidor, de uma hospedagem,
+[00:01:33,830 --> 00:01:39,310]  instalar o N8N, só que isso antes era muito difícil, isso demorava horas para fazer,
+[00:01:39,310 --> 00:01:44,910]  e além de ser muito caro. Agora, a gente tem uma solução que é muito barata, muito eficiente,
+[00:01:44,910 --> 00:01:48,550]  e te entrega tudo pronto em questão de dois, três minutos, tá tudo pronto,
+[00:01:48,550 --> 00:01:53,890]  e você já consegue usar. Então, a primeira etapa é essa. É, tem um N8N para a gente fazer
+[00:01:53,890 --> 00:01:57,750]  a nossa automação lá dentro. Então, essa é a primeira etapa do nosso trabalho.
+[00:01:57,750 --> 00:02:04,410]  Então, eu vou vir aqui para a tela do meu computador, deixo só, deixo só mudar aqui a câmera.
+[00:02:04,410 --> 00:02:07,590]  Então, eu estou aqui. A gente vai usar esta Cloudify, tá?
+[00:02:07,590 --> 00:02:12,850]  Eu vou deixar o link deles aqui em descrição, e eu consegui um cupom para ele de desconto também, tá?
+[00:02:12,850 --> 00:02:16,310]  Eu vou deixar o cupom aqui, de desconto. Eu não sei ter quando ele vai estar avali,
+[00:02:16,310 --> 00:02:19,970]  ainda mais teste aí para ver se vai funcionar. Se funcionar, salva ele, para você sempre
+[00:02:19,970 --> 00:02:25,990]  tem um desconto aí na sua compra, beleza? Mas, não sei um desconto, ele é muito barato,
+[00:02:25,990 --> 00:02:31,730]  tá? Ó, o que que ele faz na prática, tá? Ele te entrega tudo. Ele te entrega o N8N,
+[00:02:31,730 --> 00:02:35,070]  que é o que a gente vai fazer na nossa automação. Ele te entrega o evolujo API, que é onde
+[00:02:35,070 --> 00:02:39,190]  a gente vai conectar a nossa WhatsApp para conectar no evolujo API. Entrega o Pouchy Grisky,
+[00:02:39,190 --> 00:02:41,870]  que a gente não vai usar, o Chatchute que é o CNM que a gente não vai usar, superbeleza
+[00:02:41,870 --> 00:02:45,550]  que a gente vai usar o gratuito por fora. Então, não precisa comprar aqui, e o Redskinky
+[00:02:45,550 --> 00:02:50,990]  vai usar e também está em close, tá? E como ele funciona, tá? E qual é o preço? Você
+[00:02:50,990 --> 00:02:56,350]  pode pagar o anual ou o mensal? Eu recomendo mensal, tá? Porque, se você fizer um
+[00:02:56,350 --> 00:02:59,470]  prato próprio, se você não sabe ter quando esse prato vai, se você tiver um cliente,
+[00:02:59,470 --> 00:03:02,150]  você vai apoiar para ter de WhatsApp, se você não dá o conteúdo de cliente, vai ficar
+[00:03:02,150 --> 00:03:06,950]  com você. Então, como que eu faço? Eu tenho um anual, que é o mil, e eu tenho os mensais
+[00:03:06,950 --> 00:03:11,350]  e meus clientes, tá? E cada cliente, cada projeto, eu uso uma infraestrutura dessa para separar
+[00:03:11,350 --> 00:03:16,390]  tudo, porque o próprio N8N eles obrigam aí, se você quiser usar a versão gratuita deles,
+[00:03:16,390 --> 00:03:21,670]  você não pode ter vários clientes, vários projetos no mesmo N8N, mas é muito barato,
+[00:03:21,670 --> 00:03:25,830]  tá? Então, não mensal, sai por 9 dólares, que é que falei que tem 5 reais, mas ou
+[00:03:25,830 --> 00:03:30,510]  menos. Só que eu consegui um cupom de 50% de desconto da primeira mensalidade. Ou seja,
+[00:03:30,510 --> 00:03:34,910]  em vez de você pagar 9 dólares, você vai pagar 4 dólares e 50 centavos, ou seja, com
+[00:03:34,910 --> 00:03:39,990]  muito barato. Só que você teria uma noção, tá? Eu vou vim aqui na Rostinger, só você
+[00:03:39,990 --> 00:03:44,630]  ter a comparação do que é essa economia que eu estou mostrando para vocês, tá? Vão
+[00:03:44,630 --> 00:03:51,600]  vim aqui, ó, preços. Aqui ó, a gente tem que teria que usar uma VPS. Para rodar o N8N
+[00:03:51,600 --> 00:03:59,560]  bem, você precisa de uma KVM8. Então, se você pegar um mês, um mês de KVM8 é 219 reais
+[00:03:59,560 --> 00:04:09,330]  por mês. Em vez de você pagar 219 reais por mês, você vai pagar 45 reais, ou vai
+[00:04:09,330 --> 00:04:17,310]  pagar 25 reais, 22 reais no primeiro mês. Então, é uma diferença discrepante, né? O que
+[00:04:17,310 --> 00:04:22,310]  seria que um mês, é, a gente tá falando de 5, 6 meses aqui. Então, vale muito a pena. Eu
+[00:04:22,310 --> 00:04:25,990]  vou comprar ela aqui na aula, para você ver que eu estou fazendo o zero mesmo. Eu vou
+[00:04:25,990 --> 00:04:31,830]  compre ela aqui com o cupom de desconto. Então, entrei aqui na cloud5, tá? Eu tenho dois caminhos,
+[00:04:31,830 --> 00:04:36,400]  eu posso fazer login, ou eu posso começar agora. Então, eu vou clicar aqui ó, começar agora
+[00:04:38,070 --> 00:04:44,550]  mesmo. E aí, chegou aqui no checkout, e eu vou colocar o código promocional, que vai dar 50%
+[00:04:44,550 --> 00:04:49,190]  de desconto para você, para a primeira mensalidade. Ou seja, às vezes, paga 409, que já é muito barato,
+[00:04:49,190 --> 00:04:55,430]  você tem o N8N, evoluço a PI, o Reds, tudo que seria pago, você casaria 200 reais aí, 300 reais
+[00:04:55,430 --> 00:04:59,910]  por mês, não roche a guia da vida, você vai ter aqui por 25 reais de primeiro mês, tá? Então,
+[00:04:59,910 --> 00:05:06,230]  o cupom é breno, 50 of. Vai estar na descrição também aqui na parte de baixo dessa aula, tá? Então,
+[00:05:06,390 --> 00:05:14,550]  24 reais. 24 reais, ó, lindo, né? E aí, eu vou pôr os dados aqui, meu e-mail, coloco em meio correto,
+[00:05:14,550 --> 00:05:19,750]  tá? Coloco em meio correto. Eu vou colocar o telefone das do cartão nome, e vou salvar aqui,
+[00:05:19,750 --> 00:05:24,550]  e vou assinar. Essa, na nossa aula, inteira, é um, a única hora que vai ter um costo, porque eu vou
+[00:05:24,550 --> 00:05:31,350]  pôr meus dados pessoais de cartão de crédito, etc, né? E aí, eu volto aqui, quando assim que
+[00:05:31,350 --> 00:05:35,990]  meu e-mail chegar, porque eles enviam por e-mail, demaram uns 5 minutinhos, 6, 7 minutinhos, 10,
+[00:05:35,990 --> 00:05:41,270]  10 minutinhos do máximo, eles enviam todo o sistema pra você. Então, eu vou colocar meus dados do
+[00:05:41,270 --> 00:05:46,790]  cartão, e eu volto já lá no e-mail recebendo os acessos, porque eu não vou colocar meus dados
+[00:05:46,790 --> 00:05:51,590]  pessoais aqui. Então, bora por e-mail, pra meu e-mail chegou, e eu vou continuar, só pra você ver,
+[00:05:51,590 --> 00:05:57,190]  ó, meu e-mail do recebo chegou às 15 horas da tarde. A minha hospedade chegou 159, ou seja,
+[00:05:57,190 --> 00:06:04,070]  19 minutos pra tá tudo instalado, tudo pronto, N8N, evoluço tudo instalado, 9 minutos.
+[00:06:04,070 --> 00:06:09,830]  Se você for fazer manualmente, era 4 horas. Então, olha o que legal. Então, vou entrar aqui,
+[00:06:09,830 --> 00:06:21,300]  entrei aqui, e aqui já está me dando todos os dados. Olha o que legal. Então, eu tenho N8N. Então,
+[00:06:21,300 --> 00:06:27,320]  vou clicar pra abrir o N8N, não. Vou clicar aqui. Assim que eu clico aqui, ele já vai abrir pra
+[00:06:27,320 --> 00:06:33,480]  fazer o meu cadastro dentro do N8N. Olha o que legal. Então, aqui vou por e-mail, vou por mesmo
+[00:06:33,480 --> 00:06:43,460]  e-mail da compra aqui pra ficar organizado, tá? Vou colocar aqui Breno, Santos, vio uma senha, tá?
+[00:06:43,460 --> 00:06:53,330]  E vou dar um Max. Pronto, já estou ligado no N8N. Aqui, eu vou só colocar aqui, e vou dar um
+[00:06:53,330 --> 00:07:00,450]  Get Start. Aqui, ele já me falou, tem conteúdos pagos de forma gratuita. O mesmo e-mail, vou clicar
+[00:07:00,450 --> 00:07:07,890]  pra enviar uma licença. Ó, cliquei pra enviar uma licença. Lá no meu e-mail, vou voltar aqui, tá?
+[00:07:07,890 --> 00:07:15,650]  Não é 5 aqui. Que daqui é um pouco cheio. Não é enquanto no cheio, tudo bem. E a pouco eu
+[00:07:15,650 --> 00:07:24,640]  voltei aqui pra ver esse e-mail do N8N, com a minha K, pra poder usar tudo que é pago dentro
+[00:07:24,640 --> 00:07:32,640]  do N8N. Mas enquanto isso, eu vou terminar as configurações aqui, tá? Então, a primeira configuração
+[00:07:32,640 --> 00:07:37,760]  que eu vou fazer, é, eu tenho que colocar as credenciais aqui dentro, tá? Eu tenho que instalar os
+[00:07:37,760 --> 00:07:42,160]  sistemas que a gente vai usar de memória, e daqui a pouco você vai entender um pouco mais sobre isso.
+[00:07:42,160 --> 00:07:49,840]  Mas, estou aqui no meu N8N, tá? Primeira coisa que eu vou fazer, tá? Eu vou clicar aqui no topo,
+[00:07:49,920 --> 00:07:57,560]  na setinha, eu vou clicar em criar credencial, tá? Ó, credenciais. Primeira credencial que eu vou criar vai ser o
+[00:07:57,560 --> 00:08:03,480]  Redis. Então, eu vou escrever que é o Redis, tá? Se essa cachinha não aparecer pra você, é só você
+[00:08:03,480 --> 00:08:09,840]  clicar no setinha de novo e clicar em criar a credencial, ok? Redis. Ó, ele vou dar um continuí,
+[00:08:09,840 --> 00:08:17,120]  é que ele vai pedir alguns dados. E aí, eu vou pegar esses dados aonde? Aqui. Então, é que é interessante.
+[00:08:17,120 --> 00:08:24,160]  Rost, Redis, tá vendo? Então, Rost é isso aqui. Ó, eu vou pegar isso aqui, eu vou dar um Ctrl C,
+[00:08:24,160 --> 00:08:35,460]  e aqui é onde é Rost, então, eu vou escrever, tá? Porta. Porte. Minha 387. Vou copiar e vou clicar aqui no
+[00:08:35,460 --> 00:08:42,440]  Porte, tá vendo? User Default. Ó, o Default veio índice, então, eu posso deixar em branco, tá?
+[00:08:42,840 --> 00:08:49,640]  Posso deixar em branco. E aqui tem uma senha. Ó, não, Ctrl C, e o passo o orte. Vou dar um save.
+[00:08:51,190 --> 00:08:58,230]  Funcionou meu Redis, tá conectado? Vou clicar pra fechar, então, Redis conectado. O Posh grisam
+[00:08:58,230 --> 00:09:06,800]  não, vou usar. Eu vou usar lá no superbeiz, tá? Ok, terminei de colocar a credencial do Redis.
+[00:09:06,880 --> 00:09:13,600]  Ok, legal. Eu vou fazer o seguinte. Eu vou clicar lá na minha fotinha lá embaixo, ó, eu vou vir aqui em
+[00:09:13,600 --> 00:09:23,490]  Settings. Aqui em Settings, eu vou clicar aqui, ó, Enter Activation Key, tá? Se você não tiver tido aquela
+[00:09:23,490 --> 00:09:29,480]  mensagem da Key, você pode clicar aqui, ó, pra você aparecer e colocar o e-mail de novo. Então, eu vou clicar aqui
+[00:09:29,480 --> 00:09:36,120]  Enter Activation Key e já vai ter chegado em meio. Ó, chegou aqui o e-mail, vou copiar essa Key e vou
+[00:09:36,120 --> 00:09:46,280]  colar aqui. Pronto, N8n é ativado, com sucesso. Ok, agora eu vou descer e vou vir aqui em Comunite Nodes, tá?
+[00:09:46,280 --> 00:09:52,680]  Na última opção Comunite Nodes, que eu vou estar lá o evolucho API. Eu posso vir aqui, ó, evolucho, evolucho,
+[00:09:52,680 --> 00:10:05,670]  API, N8n, tá? Aqui eu vou ter o Node do evolucho API, tá? Basicamente é isso daqui que eu vou copiar,
+[00:10:05,670 --> 00:10:11,700]  vou deixar aqui também escrito pra você, tá? E vou colocar aqui, ó, que é isso aqui, ó? Vou marcar a
+[00:10:11,700 --> 00:10:17,300]  cachinha que eu entendo e vou clicar pra instalar. Mas é basicamente isso, eu vou deixar esse textinho também
+[00:10:17,300 --> 00:10:25,680]  aqui na descrição da aula, tá? Aqui na parte de baixo da aula. N8n, evolucho API instalado, ok?
+[00:10:25,680 --> 00:10:32,880]  Agora eu vou clicar aqui, vou dar um F5 pra atualizar, já que eu estalei um Node, vou voltar aqui na Home,
+[00:10:33,280 --> 00:10:41,280]  vou clicar nessa atin, vou criar outra credencial. Agora você dá a evolucho, evolucho API, ó, evolucho API,
+[00:10:41,280 --> 00:10:48,070]  vou dar, continue. Aqui, quando a gente recebe o e-mail da Cloudify, também tem que, ó, evolucho API,
+[00:10:48,070 --> 00:10:56,360]  eu vou copiar esse link aqui, ó, eu vou copiar esse link, aqui no serveu RL, eu vou dar um Ctrl-V,
+[00:10:56,760 --> 00:11:04,360]  não esqueça, tem que apagar o menu, ó, tem que apagar, e fica só o ponto live aqui, ó, que foi,
+[00:11:04,360 --> 00:11:13,800]  mas sem o menu, e na APIK, eu vou copiar essa APIK, e vou pôr aqui, ó, copiar, e vou colar aqui
+[00:11:13,800 --> 00:11:22,630]  a APIK, e vou salvar. Como é que tô? Então, já tô conectado no evolucho e no reds, top,
+[00:11:23,460 --> 00:11:29,460]  então, já tem as duas credenciais, agora eu tenho que fazer o Pouch e Grease também, tá? Antes
+[00:11:29,460 --> 00:11:33,990]  vai dar o Pouch e Grease, o que que eu vou fazer? Eu vou vir aqui nesse site, chama Supa-Base,
+[00:11:33,990 --> 00:11:39,030]  linda da descrição, eu vou criar uma conta no Supa-Base, então, eu vou vir aqui a Instarte
+[00:11:39,030 --> 00:11:48,040]  or Project or Sing In, eu vou dar Sing Upinal, tá? Eu vou colocar aqui o meu e-mail e uma senha,
+[00:11:51,750 --> 00:11:56,790]  Supa-Base, vai ser o nosso grande banco de dados, ok? Ó, tá falando que esse e-mail já,
+[00:11:56,790 --> 00:12:01,510]  que eu já tô usando. Então, deixa eu ver se eu pego um outro, um outro e-mail aqui,
+[00:12:02,820 --> 00:12:08,100]  pra usar de exemplo, que eu quero criar uma conta nova, né, do zero, pra vocês verem. Então,
+[00:12:08,100 --> 00:12:16,870]  vou colocar um outro e-mail aqui, tá? Vou criar uma senha, e vou clicar Sing Up, in-game. Ó,
+[00:12:17,030 --> 00:12:22,630]  pediu pra checar meu e-mail, tá? Então, vou vir aqui no meu e-mail, chegou o e-mail aqui, tá? Eu
+[00:12:22,630 --> 00:12:26,950]  vou clicar pra confirmar o endereço no botão do e-mail, tá? Só pra você ler e mudar o endereço,
+[00:12:26,950 --> 00:12:35,200]  eu copie ele pra vir pra esse navegador, tá? Então, beleza, e-mail confirmado, ó, ele já
+[00:12:35,200 --> 00:12:40,640]  vai fazer o login aqui pra mim automático, já pediu algumas coisas. Então, tipo que é personal mesmo,
+[00:12:40,640 --> 00:12:46,240]  o preço é gratuito, não tem custo nenhum, um únicozinho que vai ter até então é a Cloud Fire, beleza?
+[00:12:47,270 --> 00:12:58,160]  Criar a organização, aqui vai vir algumas coisas que eu vou pôr uma senha, não esqueça essa senha, tá?
+[00:12:58,160 --> 00:13:05,730]  Muito por causa do que a gente vai usar ela daqui a pouco. Região, aqui eu vou colocar Brasil, né,
+[00:13:05,730 --> 00:13:10,640]  e vou criar o projeto, que aqui vai ser nosso grande banco de dados de tudo, de histórico de mensagem,
+[00:13:10,640 --> 00:13:16,080]  memória da IA, vai ficar tudo aqui. E aí, aqui foi criado uma continuação pra base, aqui a gente
+[00:13:16,080 --> 00:13:22,420]  vai mexer pouquíssimo, tá? E então vai pra alguns dados aqui. Então, a primeira que a gente vai fazer
+[00:13:22,420 --> 00:13:30,160]  é conectar o eva-on Pouch gris, tá? Pouch gris. Então, a gente vai fazer o quê? Aqui no topo,
+[00:13:30,160 --> 00:13:36,660]  a gente vai ficar em Connect. Aqui a gente vai achar o Transaction Pula e vai clicar aqui em ver
+[00:13:36,660 --> 00:13:42,950]  parâmetros, tá? Então, a gente vai pegar esses dados aqui. Esse dado aqui a gente vai precisar.
+[00:13:42,950 --> 00:13:50,440]  Tá, ainda deixa eu entrar aqui no meu em 8N novamente. Deixa eu puxar ele pra cá, puxar ele pra cá.
+[00:13:52,070 --> 00:13:58,470]  E aqui na credencial, eu vou clicar outra credencial, Create Credential. Vamos escrever aqui Pouch gris.
+[00:13:59,430 --> 00:14:03,710]  Gente, o que eu tô fazendo tudo isso antes de importar o template e começar? Que quando é
+[00:14:03,710 --> 00:14:08,070]  importar o template, ele vai vir todo configurado, porque eu já fiz isso antes. Se é importar o template,
+[00:14:08,070 --> 00:14:11,790]  você vai fazer isso depois. Quando eu colocar o template, ele vai vir todo o cheio de erro. Então,
+[00:14:11,790 --> 00:14:17,550]  eu faço isso pra não ter esse problema. Então, aqui pouch gris, continuar. E aqui ele pediu os dados,
+[00:14:17,550 --> 00:14:27,200]  onde esses dados é aqui, roche a WS, que é da Amazon, né? Porta, eu venho aqui em Porta. Porta,
+[00:14:27,200 --> 00:14:35,050]  vou atualizar a porta. Database, Pouch gris, Database, Pouch gris, já tava mesmo escrito. Use,
+[00:14:35,050 --> 00:14:43,890]  que é esse daqui. Use. E com a senha, aqui é o cabelo de criar. Aquela é o cabelo de ditar. Então,
+[00:14:43,890 --> 00:14:52,180]  vou ditar ela aqui no passo orte. Tá vendo? Vou clicar em salvar. Ele vai testar, funcionou. Ótimo.
+[00:14:52,180 --> 00:14:57,440]  Então, temos já o Red Devolution Pouch gris. E agora, tem um último que falta e aí,
+[00:14:57,440 --> 00:15:03,180]  a gente vai pra parte do template, tá? Que é criar credencial, a gente vai instalar também o
+[00:15:03,180 --> 00:15:09,660]  super-based. Então, já que vê que super, base, API, e vai dar um Continui. Aqui vai pedir o roche
+[00:15:09,660 --> 00:15:14,220]  e o Service Role Security. Então, aqui é onde a gente vai pegar esses dados, tá? A gente vai
+[00:15:14,220 --> 00:15:21,520]  ter aqui na esquerda, lá embaixo, em Project Settings. Dentro do Project Set, ele vai ter várias
+[00:15:21,520 --> 00:15:27,300]  informações aqui. Tá? Várias informações aqui. E aí, qual a informação que a gente vai querer?
+[00:15:27,300 --> 00:15:32,300]  A gente vai ver de duas informações. A gente vai ver de data API, quando a gente clicar em data API
+[00:15:32,300 --> 00:15:39,000]  vai ter essa URL. A gente vai copiar essa URL e vai por aqui. E o Service Role Security, que vai
+[00:15:39,040 --> 00:15:45,000]  clicar em API, que vai clicar em API Chris, e aqui, ó, Service Role Security. Clica pra
+[00:15:45,000 --> 00:15:51,040]  revelar, ali onde eu cliquei o mouse, clica pra copiar. E coloquei. Controu, você
+[00:15:51,040 --> 00:15:59,070]  controvê. Salvei, funcionando. Então, já tem Red Devolution Pouch gris sobre base. Fota
+[00:15:59,070 --> 00:16:03,550]  mais um, que é OpenAI, que é a AI, que a gente vai usar. Então, eu vou vir aqui na plataforma
+[00:16:03,550 --> 00:16:08,970]  do OpenAI. Vou clicar aqui em plataforma de API. Vou deixar também o link na descrição
+[00:16:08,970 --> 00:16:15,970]  de tudo. Tá, gente? E vou continuar com o Google. Ou, casas tráticos, qualquer forma,
+[00:16:15,970 --> 00:16:24,860]  né? Cliquei aqui, casas 3. É uma conta nova, tá? Uma conta nova. Vou clicar aqui em API
+[00:16:24,860 --> 00:16:31,790]  Reference, só pra ver se vai carregar. Ó, então, carregou ótimo. E clicar aqui em Start
+[00:16:31,790 --> 00:16:38,980]  Build, e vou criar minha organização. Então, aqui vai chamar Aula, Gratuita. Melhor
+[00:16:39,020 --> 00:16:46,570]  incrível. Eu sou um estudante ou sou um cara do hobby. E vou criar a organização. Posso
+[00:16:46,570 --> 00:16:52,170]  colocar em convidão Tim, não quero. E clicar aqui embaixo. Enviar depois, vou colocar o
+[00:16:52,170 --> 00:16:58,210]  nome da primeira API. Então, vai ser Aula Top. E vai ficar no Default Project Memo,
+[00:16:58,210 --> 00:17:05,200]  Generate API Key. E ele já me deu uma API Key. Tá vendo aqui, ó? Creme do API Key. Vou
+[00:17:05,200 --> 00:17:11,720]  copiar essa API Key. Aqui nas credenciais, eu vou clicar aqui na setinha, Create Credential
+[00:17:11,720 --> 00:17:18,680]  de novo. E vou escrever Open Ia. E vou dar um Continui. E aqui, ó, eu vou só colocar a
+[00:17:18,680 --> 00:17:32,640]  API Key. E vou salvar. Pronto. Ia do ChatGPT integrado. Tá? Opa. Aqui. Grate, grate, grate.
+[00:17:32,640 --> 00:17:38,640]  Continui, vou dar um Continui aqui. E aí, você tem que colocar pelo menos 5 dólares de crédito,
+[00:17:38,640 --> 00:17:47,320]  então, para poder usar 5 dólares, vai durar muito tempo. Mas vou colocar aqui, eu vou
+[00:17:47,320 --> 00:17:53,720]  comprar créditos depois, tá? Vou colocar créditos depois. Vou clicar aqui em Settings
+[00:17:53,720 --> 00:18:02,960]  lá em cima. Aqui em Data Controls, tá vendo? Data Controls. Eu vou clicar aqui em Sharing,
+[00:18:03,680 --> 00:18:15,560]  e aqui, ele tá falando que eu posso ganhar créditos, só que aqui não tá aparecendo, ó. Tá vendo?
+[00:18:15,560 --> 00:18:20,760]  Não tá aparecendo. Não tá aparecendo. Mas o que eu vou fazer? Eu vou clicar em
+[00:18:20,760 --> 00:18:30,760]  meio ao projeto de tudo. Vou submit e vou salvar. Ok? Quando eu colocar meu crédito,
+[00:18:30,760 --> 00:18:36,600]  eu vou liberar uma outra opção aqui, que eu posso ter créditos gratuitos. Tá? Eu vou mostrar
+[00:18:36,600 --> 00:18:40,240]  aqui, nome a outra conta, e se você vai entender que você ganha o crédito gratuito para
+[00:18:40,240 --> 00:18:45,840]  usar na UI, ou seja, o 5 dólares que você vai colocar, você não vai ter constunir um porquê,
+[00:18:45,840 --> 00:18:49,520]  porque eles vão te dar o crédito de graça. E 3, 5 dólares vai durar muito tempo, porque
+[00:18:49,520 --> 00:18:58,480]  não vai usar ele, né? Olha só que legal. Aqui, ó. Quando eu entre no meio, vem aqui, ó, você tá,
+[00:18:58,480 --> 00:19:01,600]  então eu vou colocar para a transiga português para a mais fácil, né? Você tem esse
+[00:19:01,600 --> 00:19:08,620]  inscrito para receber toque engenharia de cortesia. Então, aqui você recebe 1 milhão de GPT-5,
+[00:19:08,620 --> 00:19:15,620]  10 milhões de GPT-5 Mini, 4-1, 4-1, e... Então, isso aqui, gente, é toque para muita coisa,
+[00:19:15,620 --> 00:19:19,620]  tá? É muito toque, você não gosta de usar ele. Então, assim que você depositar, você vai ganhar esse
+[00:19:19,620 --> 00:19:24,860]  gratuito, é só vim aqui em Cherry, e habilitar isso aqui, ó, compartilhamento de saídas com o
+[00:19:24,860 --> 00:19:32,540]  caro, né? Porque aí você vai ganhar a cortesia, tá? Aqui, eu vou deixar de disable, na verdade,
+[00:19:32,540 --> 00:19:39,880]  eu vou salvar, porque porque ela é na iba quando liberar opção. Beleza? Então, beleza. Tudo criado,
+[00:19:39,880 --> 00:19:44,760]  todas credenciais criadas. Agora, eu vou fazer o quê? Eu vou importar o meu template, que vai
+[00:19:44,760 --> 00:19:50,200]  estar aqui para você baixar também. Tá? Então, eu vou clicar aqui na casinha, vou criar aqui,
+[00:19:50,600 --> 00:20:05,370]  vou dar um create workflow, vou deixar eu, vou baixar o arquivo no Google Drive, tá?
+[00:20:05,370 --> 00:20:12,720]  Vou baixar o arquivo no Google Drive, vou mostrar para vocês aqui, ele dentro do Google Drive,
+[00:20:12,720 --> 00:20:42,210]  vou baixar ele, só para você ver, tá? Aqui, vou abrir o Google Drive, ó, abrir o Google Drive
+[00:20:42,210 --> 00:20:49,880]  aqui, vai ter esse arquivo aqui, ó, você vai clicar aqui na setinha, e vai clicar em baixar,
+[00:20:49,880 --> 00:20:58,430]  ó, baixou aqui, Aula Grátis, Johnson, tá vendo? Por vim aqui no meu Workflow, vou clicar aqui
+[00:20:58,430 --> 00:21:04,590]  nos três pontinhos, e vou clicar aqui, ó, Import from File, e aí vou lá no meu download,
+[00:21:04,590 --> 00:21:13,820]  e vou clicar na Aula Grátis. E aí, ó, o nosso template de multi-a, multi-agente,
+[00:21:13,820 --> 00:21:18,700]  gestor de setor, várias e as, ao mesmo tempo, funcionando de ataque, e agora eu tenho que
+[00:21:18,700 --> 00:21:23,020]  fazer uma configuração mínima para ele funcionar, tá? Então, ó, primeira coisa que a gente vai
+[00:21:23,020 --> 00:21:28,660]  fazer é isso daqui, isso aqui vai configurar todo o nosso superbeiz e automático, se a gente
+[00:21:28,660 --> 00:21:33,760]  tem que preocupar, legal, né? Então, como que eu faço? Eu dou dois cliques em cima, e aí
+[00:21:33,760 --> 00:21:37,960]  a gente já clicou aqui, ó, Pouchy Grease Aconte já veio, tá vendo? Por isso que a gente
+[00:21:37,960 --> 00:21:47,430]  fala que a gente é o primeiro, Execute Step, ó, Execute todo o sucesso, a lá sucesso,
+[00:21:47,430 --> 00:21:53,250]  tu, beleza? Vou abrir o próximo, dois cliques, Execute, que ele vai fazer, ele vai
+[00:21:53,250 --> 00:22:04,320]  configurar todo o nosso superbeiz, ó, Execute, Execute, antes daqui a casa você
+[00:22:04,320 --> 00:22:08,800]  quer ir apagar, pô, fizer rado, mexim coisas que indivícem, quer ir apagar, pô, dá
+[00:22:08,800 --> 00:22:13,840]  dois cliques e vou clicar fora, só para poder atualizar a credencial, então por enquanto
+[00:22:13,840 --> 00:22:19,420]  eu não vou usar nada disso. Agora eu vou descer aqui para baixo, tá? Caso você queira
+[00:22:19,420 --> 00:22:24,860]  acesse o completo, ao passar passo, suposto no WhatsApp, novas automações, mais
+[00:22:24,860 --> 00:22:29,580]  funcionalidades, avisar no grupo, é pegar adado de site, enviar link, enviar documento,
+[00:22:29,580 --> 00:22:34,700]  enviar imagem, enviar áudio, funcionar no Instagram, se quiser mais funcionalidades, tem
+[00:22:34,700 --> 00:22:40,010]  o meu treinamento completo, que lá você tem tudo isso, aqui meu gratuito, é um agente
+[00:22:40,010 --> 00:22:47,240]  de ar que vai atendendo WhatsApp, 100% funcional, ok? Então lá, então aqui eu tenho que
+[00:22:47,240 --> 00:22:50,680]  configurar algumas coisas, cadastrar clientes superbeiz, como que eu vou configurar isso? Vou
+[00:22:50,680 --> 00:22:55,400]  dar dois cliques e vou clicar fora, pronto, porque eu já queria acreditar antes, então
+[00:22:55,400 --> 00:23:02,280]  agora vamos que fica rápido, aqui feito, pausar aí automaticamente, dois cliques aqui, cliquei
+[00:23:02,280 --> 00:23:08,200]  fora, dois cliques aqui, cliquei fora, dois cliques aqui, cliquei fora, salvar histórico da conversa,
+[00:23:08,200 --> 00:23:16,240]  na memória da IA, dois cliques, cliquei fora, aqui chato GPT, cliquei, cliquei fora, cliquei
+[00:23:16,240 --> 00:23:20,760]  nesse aqui, cliquei fora, ou seja, todos que estão com a letinha, eu vou dar dois cliques
+[00:23:20,760 --> 00:23:25,800]  e vou clicar fora, dois cliques, clico fora, onde é que meu mal está? Clico fora,
+[00:23:25,800 --> 00:23:30,720]  basicamente é isso, porque já está toda das credenciais prontas, ó, dois cliques, clico
+[00:23:30,720 --> 00:23:38,430]  fora, dois cliques, clico fora, aqui clico fora, dois cliques, clico fora, dois cliques,
+[00:23:38,430 --> 00:23:43,950]  clico fora, pronto, desse aí, aqui é a mesma coisa, dois cliques, clico fora, aqui embaixo,
+[00:23:43,950 --> 00:23:51,560]  dois cliques, clico fora, dois cliques, clico fora, dois cliques, clico fora, isso aqui não
+[00:23:51,560 --> 00:24:00,050]  vai ter, dois cliques, clico fora, dois cliques, clico fora, aqui dois cliques, clico fora,
+[00:24:00,050 --> 00:24:04,550]  Agora, aqui, mesmo que eu estava vendo, a turta com a letra tinha um ou dada dois cliques e
+[00:24:04,550 --> 00:24:11,250]  vou clicar fora, ó, esse aqui devoluixo ele demora, meu email e meitravadinho, pronto,
+[00:24:11,250 --> 00:24:19,190]  a minha tá basicamente tudo configurada, vou clicar em salvar, aqui em cima, agora, o nosso
+[00:24:19,190 --> 00:24:23,710]  agendiatá, já tá funcionando praticamente, tá gente, ó, você vê como que eu já tá com
+[00:24:23,710 --> 00:24:27,630]  esse template, tá muito bem configurado, agora eu tenho que conectar o número de seu
+[00:24:27,630 --> 00:24:31,390]  lá aqui, não é pra, como não vai ser funcionar, se eu não conectar o número de seu lá aqui,
+[00:24:31,390 --> 00:24:38,860]  então, o que que eu vou fazer? Eu vou lá no nosso e meio de novo, cadê, aqui, vou lá no nosso
+[00:24:38,860 --> 00:24:44,340]  e meio de novo, e aqui eu vou entrar no evolujo API, vou clicar aqui, ele já vai me levar
+[00:24:44,340 --> 00:24:50,560]  para o menu, e vai pedir API que é essa daqui também, vou dar um Ctrl C, e vou dar um Ctrl
+[00:24:50,560 --> 00:24:56,220]  V, e vou dar um login, ó, aqui é onde eu vou conectar o meu celular, então eu vou clicar aqui
+[00:24:56,220 --> 00:25:03,950]  nove instância, vou colocar o nome, a aula, top, aqui é deles mesmo, tô que é isso,
+[00:25:03,950 --> 00:25:09,420]  eu vou clicar em salvar, ele criou uma instância, ok, vou clicar aqui nesse instância,
+[00:25:09,420 --> 00:25:16,060]  e vou fazer algumas coisas que é um minutinho, configurações, setings, aqui, eu vou colocar
+[00:25:16,060 --> 00:25:20,380]  pra ignorar grupo JotsApp, tá, vou marcar a caixinha pra ignorar a grupo JotsApp, cuidar
+[00:25:20,380 --> 00:25:24,420]  a taxa, você clica aqui, ele desmarca a caixinha, então cuidado pra não desmarcar, e ignorar
+[00:25:24,420 --> 00:25:27,800]  grupos, tá, e vou dar um save, porque eu não quero que a API fiquem derrâjendo grupo
+[00:25:27,800 --> 00:25:34,920]  JotsApp, porque viram caos, aqui em eventos, WebRook, eu vou ver aqui o WebRook, e aqui
+[00:25:34,920 --> 00:25:39,420]  eu vou pegar o WebRook que eu quero enviar todos os convéssitos JotsApp, então onde
+[00:25:39,420 --> 00:25:44,920]  que eu pego isso, bem no começo aqui, ó, o WebRook rotas, vou dar dois cliques aqui,
+[00:25:44,920 --> 00:25:49,720]  vou clicar aqui em Production, ok, ó, na opção Production não é na opção test, na
+[00:25:49,720 --> 00:25:54,800]  opção Production, muda e a gente tem erro nessa parte, ok, Production, vou copiar esse
+[00:25:54,800 --> 00:26:01,780]  texto aqui do Production, vou vim aqui lá no Evolution e vou colar aqui, vou clicar
+[00:26:01,780 --> 00:26:08,020]  enable, o WebRook Basis 64, eu vou marcar que se você não marcar isso, a sua ia não vai
+[00:26:08,020 --> 00:26:14,570]  conseguir o Vialde, tá, ela não vai o Vialde nem ler as imagens, eu marco, e aqui, eu vou
+[00:26:14,570 --> 00:26:20,570]  marcar uma única opção muito cuidado, não marquerrado que você vai se tragar tudo, é mensagem
+[00:26:20,570 --> 00:26:26,450]  upcerte, esse aqui a galera era tanto que eu vou tirar um print, eu vou abrir o print
+[00:26:26,450 --> 00:26:32,290]  e vou dar uns um bem grande, mensagens upcerte, mensagens upcerte, eu vou clicar com uma
+[00:26:32,290 --> 00:26:40,610]  osa, caminhando, retinho para garantir, ou eu posso, errar, e aqui embaixo eu vou clicar
+[00:26:40,610 --> 00:26:44,730]  em Salvac também, em baixo da minha foto, ali ó, tá vendo, tinha um botão sem de save,
+[00:26:44,730 --> 00:26:54,340]  eu vou clicar em Salvac, ok? Pronto, eu vou no chaperim, quase configurado, quase configurado,
+[00:26:54,340 --> 00:26:59,580]  dentro do nosso orque flow, aqui a gente tem uma rota, a gente tem duas rotas aqui, aqui
+[00:26:59,580 --> 00:27:04,260]  tem a rota do número pessoal, e a rota é normal, o que é isso? Quando eu instala uma
+[00:27:04,260 --> 00:27:09,380]  ia nova, eu não quero que ela comece a interage com todo mundo, eu não quero que ela interage
+[00:27:09,380 --> 00:27:15,260]  com meus contatos, então essa rota tinha que basicamente, eu coloco um número que
+[00:27:15,260 --> 00:27:19,340]  se começar com esse número, se fosse o número chamado, ela funciona então para o número
+[00:27:19,340 --> 00:27:24,020]  da minha esposa, o número de um outro celular meio, para me intestar, é isso que eu vou fazer
+[00:27:24,020 --> 00:27:29,930]  aqui agora, aqui eu vou pegar um outro número que eu tenho, eu vou pegar um outro número
+[00:27:29,930 --> 00:27:36,180]  que eu tenho, e eu vou colocar esse número aqui, bem aqui nessa parte de cima, em rotas
+[00:27:36,180 --> 00:27:44,100]  aqui, eu vou colocar aqui ó, e vou tirar o espaço, e vou tirar o maisinho, tirar
+[00:27:44,100 --> 00:27:50,160]  assim vai ficar assim, então somente quando esse número chamar, que vai aí vai rodar,
+[00:27:50,160 --> 00:27:54,940]  então vou salvar, ah preno, me atra configurado que era aquela rota para qualquer
+[00:27:54,940 --> 00:27:59,860]  número, você vem aqui na rota normal e conecta no próximo, tá vendo? Fota normal,
+[00:27:59,860 --> 00:28:05,260]  conecta no próximo, beleza? Então vou salvar porque eu não quero que a rota normal,
+[00:28:05,260 --> 00:28:10,820]  e aí que eu vou fazer? Vou ativar o orque flow, ó, o orque flow ativado, não
+[00:28:10,820 --> 00:28:16,950]  mostra novamente, vou fechar isso aqui que abriu, então o orque flow tá, ó, o número
+[00:28:16,950 --> 00:28:22,740]  pessoal e vou salvar, então o meu orque flow tá ativado, o que que eu vou fazer agora?
+[00:28:22,740 --> 00:28:28,480]  Eu vou lá, não é evolução API, entrar aqui, vou dar um get que é recode, e vou conectar
+[00:28:28,480 --> 00:28:34,630]  um número, tá? Então vem aqui no WhatsApp, dispositivos conectados, vou colocar em get
+[00:28:34,630 --> 00:28:39,570]  que é recode, e vou conectar meu número de telefone ó, pegar meu celular aqui,
+[00:28:39,570 --> 00:29:07,070]  escanear o get code, tá conectando aqui ó, conectando, vamos esperar aqui, e lembrando
+[00:29:07,070 --> 00:29:11,150]  tá gente, o treinamento completo também vai tal em descrição aqui, caso você quer
+[00:29:11,150 --> 00:29:16,070]  treinar meu completo, mais penalidade, suporte, participar de live, mentoria, tem muita coisa
+[00:29:16,070 --> 00:29:23,390]  legal, tá? E o preço super acessível, aí dá menos de 30 reais por mês, tá? Então
+[00:29:23,390 --> 00:29:30,060]  conectei o que é evolução API, posso fechar, tá? E aqui ele já deu conectado, então
+[00:29:30,060 --> 00:29:34,140]  aqui já tá ativado, o que que eu preciso fazer agora? Mandar uma mensagem, então vou pegar
+[00:29:34,140 --> 00:29:39,380]  meu outro número, e vou mandar a mensagem pra esse número que tá conectado aqui, do número
+[00:29:39,380 --> 00:29:43,660]  gente, que eu configurei aqui, tá? Porque senão não vai rodar, então vou vir aqui e vou
+[00:29:43,660 --> 00:29:56,700]  chamar esse nome, vou mandar um oi aqui ó, mandar um oi, vou clicar aqui em executions,
+[00:29:56,700 --> 00:30:03,340]  e aqui ele já começou a rodar ó, já começou a rodar, ele deu erro, qual foi o erro?
+[00:30:03,340 --> 00:30:07,700]  O peninha aí, porque a gente não colocou crédito nem um, a gente tá com zero crédito na
+[00:30:07,700 --> 00:30:13,500]  opiniã, então quando chegou lá, a opiniã aí travou, então que eu tenho que fazer, eu tenho que
+[00:30:13,500 --> 00:30:21,470]  lá na opiniã aí, deixa eu ir lá nela, cadê? Eu tenho que lá na opiniã aí, cadê, cadê,
+[00:30:21,470 --> 00:30:28,650]  cadê? Eu tenho que ver aqui, na configurações de settings, billing, e aqui a ddpayment
+[00:30:28,650 --> 00:30:35,050]  details, tá? Tenho crédito grates aqui também, mas é muito raro ganhar, então aqui ó,
+[00:30:35,050 --> 00:30:40,450]  eu vou colocar a ddpayment details, e aqui eu vou pôr os dados do cartão novamente, então
+[00:30:40,450 --> 00:30:45,220]  deixa eu pegar aqui a minha conta, deixa eu pegar meu cartão de crédito novamente, e são
+[00:30:45,220 --> 00:31:14,240]  só 5 dólares que vai durar meses, tá? Então deixa eu colocar aqui, eu vou colocar aqui os dados
+[00:31:14,240 --> 00:31:30,390]  que eu moro, né? E vou dar um continue, não precisa marcar a caixinha que tem no final,
+[00:31:30,390 --> 00:31:33,590]  tá? Porque a caixinha tá perguntando se você tá comprando como negócio, se você tem que
+[00:31:33,590 --> 00:31:37,190]  vai colocando que tá comprando como negócio, vai pedir CNP jota, dá? Não tem necessidade,
+[00:31:37,190 --> 00:31:44,950]  né? E que você configura? Aqui vem ó, se você quer comprar, não sei o quê, e aí
+[00:31:44,950 --> 00:31:52,140]  aqui eu vou colocar em vez de, des, eu vou colocar 5, eu quero 5 dólares, e não vou colocar
+[00:31:52,140 --> 00:31:55,460]  aqui, eu não quero recargar o tomático, depois eu posso estivar quando tiver comprado
+[00:31:55,460 --> 00:31:58,820]  que eu vou dar, né? Eu pôr e eu recargar o tomático, eu vou ficar sem, mas então não
+[00:31:58,820 --> 00:32:03,420]  para me noter surpresas, né? E vou dar um continue, aqui já pegou meus dados, confirmar
+[00:32:03,420 --> 00:32:09,110]  a payment, e aí ele vai cobrar 5 dólares no meu cartão, 25 reais, mais ou menos. Então aquele
+[00:32:09,110 --> 00:32:19,420]  desconto que você ganha lá no clote, vai? Aqui ó, você vai usar aqui, ó, que legal,
+[00:32:19,420 --> 00:32:29,060]  deixa eu carregar, pagamento feito com sucesso, crédito de 5 dólares, beleza? Aqui
+[00:32:29,060 --> 00:32:34,260]  no N8N que eu vou fazer, eu vou mandar um outro, o que agora ele vai funcionar? Ó,
+[00:32:34,260 --> 00:32:55,090]  vou dar outro, oi, então eu vou clicar aqui em executions, vai começar uma nova execução,
+[00:32:55,090 --> 00:33:04,060]  e aí já está me respondendo, olha aqui, eu mandei um oi, e aí começou a responder,
+[00:33:04,060 --> 00:33:16,260]  olha que legal, eu começo a atender, então eu já tenho uma IA funcionando WhatsApp,
+[00:33:16,260 --> 00:33:28,940]  primeiro de 40 minutos para sair do zero, assinar o clote, vai conectar tudo e fazer
+[00:33:28,940 --> 00:33:35,590]  a IA funcionar. Agora, se eu falar que você não consegue, é impossível. Olha aqui
+[00:33:35,590 --> 00:33:41,190]  legal, lá na OpenEI lembra que a gente tem um crédito gratuito, vamos resgatar ele antes
+[00:33:41,190 --> 00:33:44,930]  que a gente esqueça? Coloquei meu crédito aqui, eu não quero gastar esse crédito, então
+[00:33:44,930 --> 00:33:53,250]  vou vir aqui, com figurações novamente, data controls, sharing, e aqui, aparece eu
+[00:33:53,250 --> 00:33:57,610]  você está elegível para ganhar crédito gratuito, e aí eu vou dar só aqui, enable
+[00:33:57,610 --> 00:34:02,900]  for ao project, e vou dar um save, vou marcar aqui, vou submite. Pronto, agora tu
+[00:34:02,900 --> 00:34:06,420]  ganha um token diário gratuito, aqui veio menos que a minha conta, que a minha outra
+[00:34:06,420 --> 00:34:10,300]  conta eu uso muito, então veio mais volume, mas vamos ver se vai usando, você vai ganha
+[00:34:10,300 --> 00:34:16,410]  mais token gratuito, ou seja, top, então não vou gastar esse crédito, meu, vai durar
+[00:34:16,410 --> 00:34:25,190]  um tempo, e aí já está funcionando. Agora, se você quer detalhes de como personalizar
+[00:34:25,190 --> 00:34:30,630]  a IA, de como treinar a IA, de como fazer ela funcionar em multiceitores, em setores
+[00:34:30,630 --> 00:34:35,870]  diferentes, se você quer um passo a passo mais detalhado e aprofundado, não tem como,
+[00:34:35,870 --> 00:34:42,670]  eu colocar isso aqui num vídeo, é muita explicação para pão num vídeo, e por isso a gente
+[00:34:42,670 --> 00:34:48,390]  tem nosso treinamento, você pode acessar no link da descrição aqui, você pode acessar
+[00:34:48,390 --> 00:34:52,590]  e ter acessão do treinamento completo, mas aqui só com isso que eu te entreguei, já
+[00:34:52,590 --> 00:35:03,600]  tenho uma ira rodando, WhatsApp, em minutos, então todos os links da descrição está aqui
+[00:35:03,600 --> 00:35:12,100]  pra você, eu tenho plate stack pra você na descrição, e eu quero que você pense em
+[00:35:12,100 --> 00:35:18,560]  a grande oportunidade que é, ter isso daqui, cara eu ganho muita grana com isso, os clases
+[00:35:18,560 --> 00:35:22,560]  que eu pagaram todo mês pra ter isso aqui traer eles funcionando, é o simples que
+[00:35:22,560 --> 00:35:25,800]  funciona, você não precisa de dois mil workflows, você não precisa de negócio mirabolante,
+[00:35:25,800 --> 00:35:30,200]  não sempre já o que funciona, e é isso que eu entreguei pra você aqui nessa aula gratuita,
+[00:35:30,200 --> 00:35:33,440]  tá, espera que tenha gostado, não é isso que a gente me seguir no Instagram também,
+[00:35:33,440 --> 00:35:38,600]  pode deixar um comentário agradecendo porque eu realmente trabalhei muito pra fazer isso daqui,
+[00:35:38,600 --> 00:35:43,180]  eu estudei muito pra conseguir chegar nesse nível de resultado de velocidade de performance,
+[00:35:43,180 --> 00:35:47,380]  olha quantos minutos que a gente saiu de nada pra ter uma ira rodando WhatsApp com uma
+[00:35:47,380 --> 00:35:53,890]  automação de N8N, foi muito rápido, isso se dá por quê, porque o meu conhecimento está
+[00:35:53,890 --> 00:35:56,730]  muito aprofundado, que eu fico de inteiro fazendo isso, também não tem como, né,
+[00:35:56,730 --> 00:36:02,690]  pra mais de um ano todo dia fazendo isso, então se você entrar que entra na minha comunidade,
+[00:36:02,690 --> 00:36:09,530]  negócio que a gente já, cara, você vai, assim, ficar muito feliz, muito feliz mesmo, tá,
+[00:36:09,530 --> 00:36:14,610]  então é isso, todos os links na descrição, muito obrigado, até a próxima aula,
+[00:36:14,610 --> 00:36:20,250]  segue no YouTube, segue no Instagram, vem pra comunidade, um beijo, valeu, falou,

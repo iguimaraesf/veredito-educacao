@@ -1,0 +1,200 @@
+[00:00:00,000 --> 00:00:06,500]  Jovem, recentemente, eu descobri que a Oracle oferece gratuitamente e para sempre servidores
+[00:00:06,500 --> 00:00:15,120]  VPS com até 24 GB de RAM e 4 CPUs, o que é absurdamente generoso. E nesse vídeo, cara,
+[00:00:15,120 --> 00:00:18,820]  eu vou te assinar a criar a sua conta da Oracle e fazer a configuração dessa máquina
+[00:00:18,820 --> 00:00:25,660]  para que você nunca mais pague um servidor VPS na vida. Não vai perder essa, né, Jovem?
+[00:00:25,660 --> 00:00:30,080]  Então, cara, vem comigo. A primeira coisa que você tem que fazer é, obviamente, acessar
+[00:00:30,080 --> 00:00:35,720]  o site da Oracle.com e clicar nesse botão daqui, ó, saiba mais dentro dessa acessão
+[00:00:35,720 --> 00:00:41,480]  da infraestrutura da Oracle, que ela chama de OCE. Então, clica aqui em saiba mais.
+[00:00:41,480 --> 00:00:46,980]  Depois, a gente vai clicar nesse botão aqui até se a OCEI gratuitamente. E aqui, a gente
+[00:00:46,980 --> 00:00:51,740]  chega na página onde a gente vai encontrar os serviços grátis da Oracle. Se você não
+[00:00:51,740 --> 00:00:57,220]  conseguiu chegar nessa página por esse passo a passo, você vinha aqui no Google e coloca
+[00:00:57,220 --> 00:01:04,660]  assim, o Oracle FreeTia, certo, que é o nome inglês. E aí, você vai acessar essa página
+[00:01:04,660 --> 00:01:08,660]  aqui, que provavelmente é o primeiro resultado. E aí, você vai acessar essa página aqui
+[00:01:08,660 --> 00:01:15,540]  Oracle Cloud FreeTia. E aí, depois, se tiver inglês, você só traduz aqui para o português.
+[00:01:15,540 --> 00:01:20,460]  Mas, então, você chega na mesma página aqui. E aqui embaixo, cara, tem os serviços gratuitos
+[00:01:20,460 --> 00:01:25,100]  e os serviços que você pode fazer teste. Eu vou filtrar aqui, ó, para uso livre, que
+[00:01:25,100 --> 00:01:30,420]  é sempre gratuito, ou seja, para sempre. Então, aqui, a gente tem vários serviços que você
+[00:01:30,420 --> 00:01:35,420]  pode testar depois, depois que você criar a sua conta. Mas, obviamente, nesse vídeo,
+[00:01:35,420 --> 00:01:40,580]  a gente vai focar na VPS, que são esses dois caras aqui, ó. E como você pode ver, a gente
+[00:01:40,580 --> 00:01:47,500]  pode criar servidores, né, AMD, com até 8 CPUs, tá? E um giga de memória. Esse daqui não
+[00:01:47,500 --> 00:01:51,620]  é tão grande, mas lembre-se que é a parada gratuita, né? Então, se você tiver um projeto
+[00:01:51,620 --> 00:01:56,660]  pequenininho, né, que caiba aí em um giga de memória, você pode usar esse cara aqui gratuitamente
+[00:01:56,660 --> 00:02:01,700]  para sempre. E também, a gente pode criar o AMPÉ, que é o porradão, que a gente vai focar
+[00:02:01,700 --> 00:02:08,380]  nesse vídeo, que a gente pode criar servidores VPS com até 24 giga de memória, né, e 4 CPUs.
+[00:02:08,380 --> 00:02:13,380]  Ele nem forma aqui a quantidade de CPUs. Ele informa aqui que você pode criar de uma ou
+[00:02:13,380 --> 00:02:21,020]  4, né, até 4 VPS com essas configurações aqui, certo? E cara, esses as informações aqui
+[00:02:21,020 --> 00:02:24,860]  da Oracle são um pouco troncada, né? Tem vários pulos do gato aqui, que eu já vou
+[00:02:24,860 --> 00:02:29,380]  ali passar tudo que eu descobri aqui, certo? Então, só por isso, esse vídeo aqui já merece
+[00:02:29,380 --> 00:02:36,580]  o seu like, então manda o like aí, tá? Então, como ele não informa aqui, eu fiz uma pesquisa
+[00:02:36,580 --> 00:02:41,260]  e encontrei na documentação deles, então você vai abrir o Google e você vai colocar
+[00:02:41,260 --> 00:02:48,100]  assim, ó, Oracle, Always Free, vai fazer essa pesquisa. E aí você vai encontrar essa página
+[00:02:48,100 --> 00:02:53,180]  aqui, ó, Always Free Resources. Essa página aqui é muito chata, você encontrar através do site
+[00:02:53,180 --> 00:02:58,300]  da Oracle, né, através de menu, etc. Então, é melhor ir pro Google e fazer a pesquisa. Então,
+[00:02:58,300 --> 00:03:03,420]  nessa página aqui ele vai te dar todas as instruções do que é possível fazer nesses planos gratutos,
+[00:03:03,420 --> 00:03:09,140]  tá? Inclusive ele mostra aqui o processador AMD que você pode criar, que é dentro desse plano
+[00:03:09,140 --> 00:03:16,380]  aqui, ó, é 21, né, micro, tá? E o processador Amper, que também você pode criar, e nesse caso
+[00:03:16,380 --> 00:03:25,060]  aqui ele fala que você pode criar até 24 de memória, né? 24 giga de memória e 4 CPUs, certo? Então,
+[00:03:25,060 --> 00:03:32,060]  você pode criar até 4 VPS nesse caso, você pode criar, por exemplo, duas VPS com 12 giga de memória
+[00:03:32,180 --> 00:03:41,780]  e duas CPUs, né? E aí você consome todo o seu limite, ou você pode criar 4 servidores separados,
+[00:03:41,780 --> 00:03:47,140]  só que aí você vai ter que distribuir essas configurações para os 4 servidores. Aqui no vídeo a gente
+[00:03:47,140 --> 00:03:52,540]  vai criar um só com essa classificação toda, porra dona, porque é o que interessa. Além disso,
+[00:03:52,540 --> 00:03:57,740]  cara, o outro pulo do gato é que quando você criar sua conta, você vai ter aqui, ó, 200
+[00:03:57,740 --> 00:04:04,420]  gigas, né, da sua conta, de limite, né? Always free também, sempre gratuito. E esses 200 giga de
+[00:04:04,420 --> 00:04:10,660]  disco, cara, eles são compartilhados, né, com os servidores que você criar. Se você criou um servidor só,
+[00:04:10,660 --> 00:04:16,220]  uma VPS só e colocou dos returgias, pronto, você atingiu o seu limite todo, beleza? Mas se você
+[00:04:16,220 --> 00:04:22,780]  criou dois servidores, VPS, você pode colocar 100 gigas para cada um e distribuir. Então, veja aí o que
+[00:04:22,780 --> 00:04:27,660]  realmente você precisa para você fazer a configuração e distribuir esses recursos aí da melhor forma
+[00:04:27,660 --> 00:04:33,020]  possível, beleza? Então pronto, para a gente começar a usufruir desse benefício, a gente vai
+[00:04:33,020 --> 00:04:39,020]  clicar aqui, ó, comece já gratuitamente, e vamos fazer o cadastro aqui da nossa conta, tá? Essa
+[00:04:39,020 --> 00:04:44,380]  parte de cadastro, cara, é muito crítica porque a hora que vai precisar validar a sua identidade,
+[00:04:44,380 --> 00:04:49,580]  certo? Ele faz o cadastro em duas etapas, se você vai precisar preencher esse formulário aqui,
+[00:04:49,580 --> 00:04:54,460]  depois verificar o seu e-mail, tá? Quando você chegar na parte de verificação do seu e-mail,
+[00:04:54,460 --> 00:05:00,140]  você vai cair mais ou menos nesse formulário assim, certo? Onde você vai escolher se você quer uma
+[00:05:00,140 --> 00:05:07,100]  conta corporativo individual e você vai escolher a sua região de casa, né, sua região base, sua região
+[00:05:07,100 --> 00:05:12,860]  padrão. E quando você escolher sua região, por exemplo, São Paulo, Brasil, você pode escolher na
+[00:05:12,860 --> 00:05:18,860]  América, pode escolher na Austrália, pode escolher em vários lugares, essa região é a região onde você
+[00:05:18,860 --> 00:05:24,620]  vai colocar os seus servidores gratuitos. Não adianta você depois que criar sua conta, assinar,
+[00:05:24,620 --> 00:05:30,540]  se inscrever em outra região e tentar criar servidores gratuitos em outras regiões que não vai funcionar,
+[00:05:30,540 --> 00:05:36,220]  tá? Os servidores gratuitos, né? Na verdade, os serviços gratuitos só funcionam para a sua região,
+[00:05:36,220 --> 00:05:41,820]  foi isso que eu encontrei na documentação. Beleza? Então escolha a sua região aqui porque quando você
+[00:05:41,820 --> 00:05:47,580]  escolher sua região padrão, você não pode alterar ela, certo? Então escolha com calma, provavelmente você
+[00:05:47,580 --> 00:05:53,980]  vai escolher a região do Brasil aqui, como eu estou escolhendo. Então você vai fazer essa verificação
+[00:05:53,980 --> 00:05:59,740]  do seu e-mail e depois dessa fase aqui, ele vai te pedir para colocar um cartão de crédito ou
+[00:05:59,740 --> 00:06:05,580]  débito, isso para poder validar a sua identidade. Ele não vai te cobrar nada agora, pode seguir tranquilamente,
+[00:06:05,580 --> 00:06:12,380]  só que todos os dados que você colocou aqui nesse formulário, tá? E nesse formulário tem que ser
+[00:06:12,380 --> 00:06:17,580]  exatamente iguais, né? Os dados que estão lá no seu cartão, porque se não ele não vai lidar.
+[00:06:17,580 --> 00:06:22,220]  Já vi muita gente comentando na internet que não conseguiu validar a conta da Oracle, porque não
+[00:06:22,220 --> 00:06:27,020]  conseguiu passar o cartão, porque provavelmente os dados estavam errados, inclusive eu tentei
+[00:06:27,020 --> 00:06:32,140]  cadastrar isso para um cliente também, o cliente estava colocando um cartão de crédito de outra pessoa
+[00:06:32,140 --> 00:06:37,740]  e aí não passou. Então você precisa colocar o seu cartão de crédito com seus dados e também criar
+[00:06:37,740 --> 00:06:43,740]  sua conta com seus dados para que a Oracle possa fazer a comparação dos dados e validar sua conta.
+[00:06:43,740 --> 00:06:48,380]  Isso daqui é muito crítico, senão você não vai conseguir criar sua conta e não vai conseguir progredível,
+[00:06:48,380 --> 00:06:53,340]  beleza? Quando você terminar de configurar sua conta e fazer o login, você vai cair no Dashboard aqui
+[00:06:53,340 --> 00:06:59,740]  da Oracle. E aí, cara, basta só a gente abrir o menu, a gente vai vir aqui em computação, tá?
+[00:06:59,740 --> 00:07:07,180]  Estâncias. A gente vai criar uma estância, né, do servidor da VM, né, da VPS aqui nessa sessão, certo?
+[00:07:07,180 --> 00:07:12,780]  Então vamos clicar aqui em criar a instância. E cara, deixo de falar, eu pessoalmente não sou nenhum
+[00:07:12,780 --> 00:07:18,460]  guru e nenhum especialista em infraestrutura, tá? Tem muita coisa aqui de configuração que eu vou fechar o olho
+[00:07:18,460 --> 00:07:24,140]  e passar em branco, porque eu pessoalmente não entendo, isso daqui é assunto para pegadeza aí,
+[00:07:24,140 --> 00:07:28,540]  né, os gurus de infraestrutura que eu não sou, mas a gente dá os pulos aqui para poder configurar
+[00:07:28,540 --> 00:07:33,820]  e deixar tudo organizado, beleza? Então a gente vai focar só naquilo que realmente importa para configurar
+[00:07:33,980 --> 00:07:39,420]  o servidor e se depau aqui na configuração a gente para o vidro e vai pesquisar, vai analisar e volta aqui,
+[00:07:39,420 --> 00:07:45,580]  não tem problema, tá? Mas só deixando claro aqui que eu não sou nenhum especialista e guru em infraestrutura.
+[00:07:45,580 --> 00:07:50,140]  Então aqui na parte de criar instância, ele vai pedir o nome da instância, eu vou deixar tudo padrãozinho
+[00:07:50,140 --> 00:07:55,820]  aqui, tá? É criar no compartilhamento, por exemplo, isso daqui eu nem sei o que é, então deixa para lá.
+[00:07:55,820 --> 00:08:02,620]  O que importa aqui é a imagem e a forma do servidor, certo? A imagem aqui ele já traz pra gente da Oracle
+[00:08:02,700 --> 00:08:09,180]  Linux 9, que tá aqui, e a forma que a verdade é essa configuração do servidor, ele traz o AMD,
+[00:08:09,180 --> 00:08:14,220]  que é aquele pequenininho, né, que a gente não quer, a gente quer um porradão para saber como isso funciona.
+[00:08:14,220 --> 00:08:20,460]  Então vou clicar aqui, ó, a alterar a imagem e vou escolher um ponto e vou escolher essa tecnologia
+[00:08:20,460 --> 00:08:27,900]  aqui do um ponto, preciso escolher essa tecnologia aqui, ó, a RCH64, certo? E aí vou selecionar a imagem.
+[00:08:27,980 --> 00:08:34,940]  Quando eu selecionar essa imagem, o sistema da Oracle já alterou isso aqui pra um pé automaticamente, tá?
+[00:08:34,940 --> 00:08:41,420]  E agora eu posso alterar essa forma, se eu clicar aqui para alterar essa forma, eu vou ver as configurações
+[00:08:41,420 --> 00:08:46,860]  aqui que eu posso colocar para ficar gratuito, lembrando que isso daqui, obviamente, eu tenho vários
+[00:08:46,860 --> 00:08:52,940]  outras VMs que eu posso configurar, tá certo? Mas a gente quer deixar no limite gratuito, beleza?
+[00:08:53,020 --> 00:09:00,940]  Então aqui, originalmente, eu posso colocar até 80 CPUs, né, e até 15 e 12 de memora, caramba, isso aqui é um absurdo.
+[00:09:00,940 --> 00:09:07,420]  Mas para ficar dentro do limite gratuito, eu tenho que colocar no máximo 4 CPUs, certo?
+[00:09:07,420 --> 00:09:17,450]  Opa, eu pera aqui, saio arreada aqui, não 44 CPUs, e 24 de memora, certo? Eu configure isso daqui, e aí seleciona a minha forma, tá?
+[00:09:17,530 --> 00:09:24,730]  Chou de bola. Às vezes ele vai dar esse alerta aqui de limite de serviço, mas pode ignorar que vai dar bom, certo?
+[00:09:24,730 --> 00:09:30,490]  Aí, opções avançadas aqui, eu vou deixar tudo do jeito que tá padrão, certo?
+[00:09:30,490 --> 00:09:37,850]  E vamos seguir em frente. Aí tem a parte agora aqui, ó, de segurança, também vou deixar as configurações padrões.
+[00:09:37,850 --> 00:09:44,730]  E aqui, essa VNIC principal, que aí é coisa de infraestrutura, cara, se tiver um cara bom aqui de infraestrutura, assistindo isso?
+[00:09:44,730 --> 00:09:50,010]  Deixa nos comentários aqui a explicações do que a gente não cobriu aqui da parte técnica da coisa.
+[00:09:50,010 --> 00:09:57,770]  Porém, como a primeira vez que a gente tá criando no nosso servidor, a gente precisa criar uma nova rede virtual na nuvem, que eu vou selecionar esse cara,
+[00:09:57,770 --> 00:10:02,490]  e também criar uma nova subrede pública, ele vai criar tural tomaticamente, tá?
+[00:10:02,490 --> 00:10:09,530]  E aqui, ele vai designa o IP privado pra gente automaticamente se você selecionar esse primeiro cara, deixa esse cara aqui selecionado.
+[00:10:09,530 --> 00:10:13,130]  O sistema Oracle designa, né, pra você aí o próximo endereço.
+[00:10:13,130 --> 00:10:18,970]  E o que a gente precisa aqui é adicionar a nossa chave a CSH, pra gente poder ter acesso ao servidor.
+[00:10:18,970 --> 00:10:26,650]  Então, eu vou fazer o upload da minha chave aqui, que eu tenho já no meu computador, certo? Vou colar a Rastai, colar aqui.
+[00:10:26,650 --> 00:10:35,530]  Você pode criar uma chave nova ou você pode copiar e colar, etc. Então, você precisa dessa chave.pub pra ele já configurar e você ter acesso ao servidor.
+[00:10:35,530 --> 00:10:44,080]  E aí, pau na máquina, eu coloco aqui próximo. E aqui, cara, é o volume de inicialização que eu falei, você que é o limite lá de 200 GB, tá?
+[00:10:44,080 --> 00:10:53,200]  Então, eu vou selecionar aqui esse cara e vou colocar 200 GB, certo? Que aí vai ficar tudo no limite. E de novo, ele vai dar um alerta aqui no serviço, tá?
+[00:10:53,200 --> 00:11:05,210]  Mas é só ignorar e parte pra cima. E aí, ele vai fazer o seguinte, ele vai te mostrar aqui um resumo, né, do que a gente configurou pra saber se tá tudo ok, tá?
+[00:11:05,210 --> 00:11:11,850]  Mas, cara, quando eu apertar aqui em criar, ele vai dar um pau. Ele não vai deixar criar por um motivo que aí eu vou te desejar já.
+[00:11:11,850 --> 00:11:15,610]  Vamos clicar aqui e criar pra saber se realmente ele vai dar aí. Então, vamos esperar.
+[00:11:15,610 --> 00:11:19,530]  Olha lá, ele deu esse erro de API, capacidade e suficiente, tá?
+[00:11:19,530 --> 00:11:30,570]  Porque, cara, a Oracle aqui diz o seguinte, esse Always Free, né, sempre gratuita, ele vai estar aí baseado na disponibilidade da infraestrutura da Oracle.
+[00:11:30,650 --> 00:11:36,810]  Então, eu passei semanas tentando aqui, né, na primeira semana tentei, na segunda tt ficou sempre, sempre, sempre disponível.
+[00:11:36,810 --> 00:11:42,570]  Falei caramba, nunca tá disponível, tá sempre cheio, então, porque ele oferece essa parada gratuita.
+[00:11:42,570 --> 00:11:49,370]  Daí, pesquisando, né, entrando nos foros aí, conversando com meus alunos, também, os cara descobriu o seguinte.
+[00:11:49,370 --> 00:11:58,330]  Pra você pegar isso daqui, o que a Oracle não forma pra você nada nas documentações dela, você precisa fazer essa API grade aqui, certo?
+[00:11:58,330 --> 00:12:08,970]  Você precisa fazer uma assinatura, né, mas é uma assinatura que ele chama de Pay, Ezio Go, ou seja, você só vai pagar aquilo que você utilizar.
+[00:12:08,970 --> 00:12:18,410]  Não é uma assinatura fixa, né? Então, clica aqui, faça o API grade, né, e ele vai chamar aqui a informação da assinatura.
+[00:12:18,410 --> 00:12:24,730]  Você vai precisar colocar aqui, alterar o método de pagamento, aí sim, você vai colocar o seu cartão de crédito, de débito,
+[00:12:24,730 --> 00:12:31,930]  o que você realmente quer pagar, mas ele não vai te cobrar, lembre-se disso, ele vai te cobrar quando você sair do limite gratuito,
+[00:12:31,930 --> 00:12:41,370]  começar a consumir, né, a serviços pagos, tá? Aí, você vai adicionar o método de pagamento, e depois você vai clicar aqui, eu fazer a API grade da conta, certo?
+[00:12:41,370 --> 00:12:50,130]  Que essa assinatura aqui, o Pays, é Ezio Go. Ou seja, se ele te dá 200 GB de HD, né, e você está usando, de repente, você configurou,
+[00:12:50,130 --> 00:12:56,850]  o de servidor e coloca mais 100 GB, aí, a hora que vai começar a te cobrar 100 GB, então, o que é que ele está fazendo aqui?
+[00:12:56,850 --> 00:13:05,730]  Ele está se cobrindo, querendo o seu cartão de crédito, porque caso você começa a consumir serviços o pago, ele já vai cobrar aí na sua conta, beleza?
+[00:13:05,730 --> 00:13:12,970]  Então, você precisa fazer isso antes de criar os seus servidores porra-dão lá, porque, se não, a hora que não libera você criar.
+[00:13:12,970 --> 00:13:20,730]  E pra gente provar isso, cara, eu tenho esse outro acesso aqui, de outro cliente, né, outra conta, a gente vai acessar aqui aquela mesma página,
+[00:13:20,730 --> 00:13:29,410]  geresseamento de faturas e custos, e eu tenho aqui o API grade e geresseamento de pagamentos. Então, veja que eu já configurei aqui, né, plano sem assinatura,
+[00:13:29,410 --> 00:13:37,810]  que é o Pays e o Go, configurou o cartão de crédito, etc. Então, aqui, agora, a gente vai lá na parte de computação novamente, instâncias,
+[00:13:37,810 --> 00:13:42,070]  aqui eu não tenho nenhuma instância, beleza? E o que é que eu vou fazer?
+[00:13:42,070 --> 00:13:49,250]  Criar uma nova instância e a gente vai seguir novamente aquele passo a passo, certo? Vou deixar isso daqui como padrão também.
+[00:13:49,250 --> 00:14:00,720]  Vou alterar a imagem, vou colocar o ponto, a RCH, selecionar essa imagem, agora, eu vou esperar que ele altera para um pé,
+[00:14:00,720 --> 00:14:12,480]  alterar a forma aqui, desse servidor, vou colocar 4 CPUs e 24 de memória, selecionar a forma, aí, próximo, ele vai para a segurança,
+[00:14:12,480 --> 00:14:23,400]  próximo de novo, aquela VNIC principal, eu vou colocar aqui para ele criar tudo automático, né, passar em frente, selecionar aqui a primeira opção do IP privado,
+[00:14:23,400 --> 00:14:33,710]  e aqui embaixo, vou fazer o upload da minha chave SSH, como a gente fez antes, e, próximo, agora, volume de inicialização,
+[00:14:33,710 --> 00:14:43,190]  eu vou alterar isso daqui para 200, certo? 200 GB, próximo, e agora sim, a gente vai ver se realmente vai funcionar,
+[00:14:43,190 --> 00:14:51,010]  aquele vai dar aquele mesmo resumo e vamos criar aqui o nosso servidor, e aí ele já mostrou aqui, jovem, que a instância está sendo criada, tá aqui,
+[00:14:52,010 --> 00:15:06,410]  e aqui, jovem, a gente tem a nossa instância em funcionamento, está mais que provado, que a gente precisa fazer aquela assinatura Pay As You Go para poder desbloquear isso e a Oracle não comenta nada disso em nenhum lugar, tá?
+[00:15:06,410 --> 00:15:11,650]  Eu esqueci até de falar, quando você fizer aquela configuração de colocar o seu cartão de crédito e assinatura,
+[00:15:11,650 --> 00:15:22,650]  vai levar um tempo até que a Oracle atrove aí a sua assinatura, tá? Então fica ligado no seu e-mail que você vai receber a notificação, né, dizendo que você pode seguir em frente, tá?
+[00:15:22,650 --> 00:15:29,650]  Então, agora a gente tem a nossa instância aqui funcionando, mas ainda tem alguns pulos do gato, que eu vou passar para você mais ainda,
+[00:15:29,650 --> 00:15:35,650]  então, se você não deu like anterior, vai ter que dar like agora nesse vídeo, jovem, é, é, a parada aqui é brutal.
+[00:15:35,650 --> 00:15:43,650]  Se liga, veja aqui, a gente não tem IP público, tá? A gente até escolheu lá na configuração para ele assinar o IP, mas isso acabou não acontecendo,
+[00:15:43,650 --> 00:15:49,650]  e eu já notei que isso é a terceira vez que acontece porque eu estou configurando essa parada aqui em vários clientes,
+[00:15:49,650 --> 00:16:02,650]  e, realmente, não sei se é o bug, ou falta de configuração lá no início, enfim. Então, o primeiro pulo do gato aqui, a gente precisa de um IP público, porque, senão, o nosso servidor não vai ficar acessível na internet,
+[00:16:02,650 --> 00:16:09,780]  então, vamos aqui acessar a instância, aí, aqui na parte de configuração, a gente vem aqui em cima em rede,
+[00:16:09,780 --> 00:16:16,780]  e, aqui embaixo, cara, a gente vai acessar esse vnc da nossa instância, tá?
+[00:16:16,780 --> 00:16:21,780]  E aí, depois disso, a gente vai clicar aqui, ó, a administração do IP.
+[00:16:21,780 --> 00:16:30,780]  Neste caso, você vai ver que tal IP aqui, ó, não designado, tá certo, o IP principal, que é o IP privado lá da infraestrutura, e aqui tá não designado.
+[00:16:30,780 --> 00:16:37,780]  Então, a gente vai simplesmente clicar aqui, tá, editar esse cara, e vamos escolher esse IP aqui ao público e fórmero,
+[00:16:37,780 --> 00:16:48,780]  porque esse IP aqui é gratuito. Se você escolher esse público reservado, você vai pagar. É, aqui, nessa infraestrutura da hora com o cara, você paga por tudo.
+[00:16:48,780 --> 00:16:53,780]  Então, escolha aqui IP público e fórmero, tá? E aí, vamos atualizar.
+[00:16:53,780 --> 00:17:05,780]  Mas, además, ele designou o novo IP pra gente aqui, o fórmero, e, obviamente, se a gente voltar aqui na instância, né, na página principal, a gente vai ver o nosso IP aqui.
+[00:17:05,780 --> 00:17:12,780]  E, jovem, não basta só criar a instância aqui da VPS e deixar por isso mesmo, né? A gente precisa configurar o nosso servidor Web.
+[00:17:12,780 --> 00:17:21,780]  Então, vamos lá. Eu vou aqui pegar o IP, abrir o meu terminal, e fazer a conexão SSH com o nosso servidor.
+[00:17:21,780 --> 00:17:33,780]  Então, vamos lá, SSH, usuário que é criado lá durante a configuração, é usuário o bunto, certo? Então, aqui, eu coloco o bunto, a roba e o IP do servidor.
+[00:17:33,780 --> 00:17:42,780]  Aí, vou aceitar aqui, e aí, massa, eu já estou aqui dentro da nossa instância. Olha aqui, top. Então, cara, inicialmente, o que a gente vai fazer?
+[00:17:42,780 --> 00:17:47,780]  Eu tenho uma série de comandos aqui, que eu vou até deixar na descrição aqui do vídeo, tá? Pra facilitar pra vocês.
+[00:17:47,780 --> 00:17:52,780]  Eu vou simplesmente copiar cada comando desse, colocar aqui, e vou explicar o que tá acontecendo.
+[00:17:52,780 --> 00:18:02,780]  Então, assim que a gente configura um servidor novo, é interessante a gente fazer esse apt updates, né, pra poder fazer um update de todos os pacotes aí do servidor.
+[00:18:02,780 --> 00:18:13,780]  Chou de bola, e agora a gente vai instalar dois pacotes, né? O primeiro deles é o FW, que é o Firewall aqui do bunto, e também a gente vai instalar o nindx, que é o servidor Web, tá?
+[00:18:13,780 --> 00:18:21,780]  E aí, eu estou passando uma flega aqui, traço y, pra ele responder, e aí, para todas as perguntas aqui. Então, vamos instalar esses dois pacotes.
+[00:18:21,780 --> 00:18:32,780]  Aí, Chou de bola, só que agora a gente precisa configurar esse Firewall aqui do bunto pra poder, ele liberar o acesso ao serviço de SSH.
+[00:18:32,780 --> 00:18:39,780]  Quando a gente acessa o servidor aqui via terminal, né, que via SSH, a gente utiliza esse serviço Open SSH.
+[00:18:39,780 --> 00:18:54,780]  Então, a gente tem esse comando aqui, que é o FW allow, ou seja, permitir, né, Open SSH. Então, vamos lá, regras adicionadas, como você pode ver aqui, e a gente vai adicionar uma nova regra aqui, cara, que é allow, né, permitir.
+[00:18:54,780 --> 00:19:06,780]  Nindx, fú, ou seja, permite tudo o que for relacionado ao Nindx, porque é o nosso servidor Web, ou seja, tudo o que vinha de requisição de fora, que seja relativo ao Nindx, a gente precisa liberar.
+[00:19:06,780 --> 00:19:14,780]  Então, vamos lá, fazer essa configuração. Chou de bola, agora a gente precisa subir o serviço, né, o FW, que é o serviço de Firewall.
+[00:19:14,780 --> 00:19:25,780]  Então, tá aqui o FW, e nem vou pra poder habilitar ele. Beleza, o Firewall habilitado, e aqui a gente vai só identificar o status dele aqui, né, o FW, status verboso.
+[00:19:25,780 --> 00:19:38,780]  E aqui a gente consegue ver o que é que a gente permitiu, né, a passagem aqui da porta 22, para o serviço do SSH, a porta 8043, né, para o serviço do Nindx, o que tá que chou de bola.
+[00:19:38,780 --> 00:19:51,780]  Agora a gente precisa executar alguns comandos do Nindx, pra poder habilitar o serviço. Então, primeiro deles é esse daqui, que é o System CTL, né, controle Start Nindx, pra poder estatar o serviço.
+[00:19:51,780 --> 00:20:05,780]  E esse outro comando aqui, que é para habilitar o serviço do Nindx. E aí, só pra ver que o serviço realmente Nindx tá funcionando, a gente vai executar isso comando aqui, que é o System CTL, status Nindx.
+[00:20:05,780 --> 00:20:20,780]  E aqui a gente vê que o serviço Nindx tá ativo e funcionando, tá? Então, o que a gente tem que fazer? Vamos acessar o servidor via IP no navegador, pra saber se realmente ele responde, porque o nosso servidor Web tá praticamente pronto aqui, né, de uma forma super básica.
+[00:20:20,780 --> 00:20:38,910]  Mas tá aqui prontinho pra ser acessado. Então, vou aqui pegar o IP do servidor, certo? E vou acessar aqui no navegador. E vamos ver, provavelmente você não vai ter resposta como eu não tenho aí, né, tá carregando infinito, né, tentando achar o servidor, na verdade.
+[00:20:38,910 --> 00:20:42,910]  Ele deve ter achado o servidor, mas o servidor tá bloqueando a passagem.
+[00:20:42,910 --> 00:20:52,910]  Aí é o outro pulo do gato que eu tinha comentado anteriormente, cara, tá? Cheio de pulo do gato aqui, né, possível que você não deu like ainda nesse vídeo, jovem.
+[00:20:52,910 --> 00:21:02,910]  Cara, vamos lá, você vai acessar aqui em instância, tá? Ele até parou aqui, né? Não conseguiu acessar, né? Você vai acessar aqui a parte de rede.
+[00:21:02,910 --> 00:21:13,910]  Vamos acessar aqui, ó, subnet, beleza? Agora, a gente acessa aqui a página de segurança. Depois, a gente clica nesse cara aqui na lista de segurança das regras de segurança.
+[00:21:13,910 --> 00:21:26,910]  E agora, mais uma vez, a gente clica aqui em regras de segurança. O que é isso daqui, jovem? Isso daqui é a lista de portas que o Cloud, né, da Oracle vai liberar o bloquear a passagem pro servidor, certo?
+[00:21:26,910 --> 00:21:38,910]  O próprio servidor tem um firewall dentro dele que a gente configurou, mas o Cloud do Oracle tem esse firewall que a gente pode dizer nessas regras de segurança, que a gente precisa habilitar as portas.
+[00:21:38,910 --> 00:21:46,910]  Então, a gente tem duas portas, né? A porta 80 e a 443, tá? Tem o que a gente vai fazer. A gente vai adicionar a regra aqui de entrada, certo?
+[00:21:46,910 --> 00:21:54,910]  A adicionar a regra de entrada, ele só tem aqui, né, a 22, né, que a gente acessou via SSH aqui e utiliza a porta a 22.
+[00:21:54,910 --> 00:22:12,910]  Então, se a gente adicionar a nova regra aqui, tá? Esse tipo da origem é esse cara daqui mesmo. Aí, a origem aqui a gente vai colocar 0.0.0.0, barra 0, que aí vai pegar tudo, né? É o protocolo TCP e a gente vai botar a porta 80 aqui, tá?
+[00:22:12,910 --> 00:22:24,680]  E vamos adicionar a nossa regra. A regra adicionada, a gente vai adicionar outra, né? Porque no futuro com certeza você vai utilizar SSH, SSL, não é o certificado de segurança.
+[00:22:24,680 --> 00:22:34,900]  Então, a gente vai configurar esse cara aqui, ó, para a porta, né? 443. Show de bola, adicionar a regra de entrada, tá? 443.
+[00:22:34,900 --> 00:22:42,900]  Aí, agora, vamos ver que eu vou atualizar aqui esse cara e eu espero que eu tenho acesso a o NDX, vamos lá ver.
+[00:22:42,900 --> 00:22:48,900]  E jovem, infelizmente, a gente ainda não tem acesso ao servidor, que na verdade esse pipino aqui eu nunca passei anteriormente,
+[00:22:48,900 --> 00:22:55,900]  descobri esse pipino agora criando o servidor junto com vocês, né? Então, o seguinte, cara, o que foi que eu descobri?
+[00:22:55,900 --> 00:23:05,900]  Descobri que quando a gente faz essa instalação, parece que essa versão nova ir do um bunto, né? Ele vem com esse firewall e PT-bus configurado e já tudo bloqueado.
+[00:23:05,900 --> 00:23:09,900]  Então, eu vou executar um comando aqui, vou deixar esse comando também aqui nos comentários para você, né?
+[00:23:09,900 --> 00:23:18,900]  Para ele puxar toda a lista do PT-bus dele, né? É baseado em linhas numericas aqui, certo? Então, o que acontece? Quando você puxa isso daqui,
+[00:23:18,900 --> 00:23:28,000]  você vai ver que existe essa linha aqui, rejeitando a porta 80, certo? Tudo? Então, tudo que vem na porta e tenta, ele vai rejeitar.
+[00:23:28,000 --> 00:23:36,000]  Então, a gente precisa deletar essa linha. Aí, simplesmente, eu tenho outro comando aqui para poder deletar esse input aqui,
+[00:23:36,000 --> 00:23:44,120]  que a gente vai passar o traço de delete, o input da linha 5, beleza? Então, a gente vai fazer isso.
+[00:23:44,120 --> 00:23:50,120]  Agora, eu vou novamente puxar as linhas e saber realmente se ele foi deletado, e eu não tenho mais aqui.
+[00:23:50,120 --> 00:23:59,120]  Então, agora, eu espero quando eu dei um refresh aqui na página, né? Agora, funciona porque realmente não tem nada mais sendo bloqueado.
+[00:23:59,120 --> 00:24:08,120]  Então, vamos lá, dar um refresh. E, agora sim, welcome to ndx.jove. Agora, funcionou nosso servidor web aqui na estrutura da Oracle.
+[00:24:08,120 --> 00:24:14,120]  Ave Maria, graças a Deus, agora é só sentar e realizar. Então, acho que é isso, jovens. Espero que você tenha curtido esse vídeo.
+[00:24:14,120 --> 00:24:20,120]  Espero que você tenha conseguido criar aí a sua conta da Oracle e o seu VPS. Qualquer dúvida, deixa aqui nos comentários,
+[00:24:20,120 --> 00:24:23,120]  e eu te vejo aí nos próximos vídeos. Fui!
