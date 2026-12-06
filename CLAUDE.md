@@ -63,4 +63,21 @@ Aplicações vão para `marketing/plano-de-aulas/`, `marketing/estrategia/` ou `
   custo, prazo ou premissa financeira mudaram.
 - Manter este arquivo enxuto: o que for procedimento vira skill; o que for conteúdo
   vira `.md` na pasta certa.
-- Não executar comandos git. Entregar a mensagem de commit e o PR em markdown.
+
+---
+
+## Referência Global
+
+Este projeto segue as **melhores práticas globais** definidas no `CLAUDE.md` da raiz do repositório (`../../CLAUDE.md`).
+
+### Lições Desta Sessão (2026-11-04) — Conteúdo/Marketing
+
+1. **Código de bolsa (MIC) é padrão ISO 10383** — `BVMF` (Brasil), `XNAS` (NASDAQ), `XNYS` (NYSE), `XLON` (LSE), etc. Não use códigos informais ("B3", "NASDAQ"). Fonte canônica: `veredito-api/src/veredito/domain/models/ativo_informacao.py` (`Bolsa` enum).
+
+2. **Moeda é inferida da bolsa, não do ticker** — BVMF = BRL, XNAS/XNYS = USD, XLON = GBP. Não escrever "R$" para ativos americanos.
+
+3. **Multi-bolsa: mesmo ticker pode existir em bolsas diferentes** — Ex.: `BP` existe em XLON (BP plc) e XNYS (BP p.l.c. ADR). Sempre especificar bolsa ao citar ativo.
+
+4. **Preço = `preco_atual` (último fechamento job noturno), não `preco_sinal`** — `preco_sinal` é preço no momento do sinal (pode ser dias atrás). Em conteúdo educacional, usar "último fechamento conhecido" e avisar que não é tempo real.
+
+5. **Termos permitidos:** "favorável" / "desfavorecido" (nunca "compra"/"venda"). Disclaimer obrigatório: "Não é recomendação de investimento".

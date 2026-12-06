@@ -26,6 +26,12 @@ Educacao, videos, marketing e posicionamento. Sem código de aplicação.
 
 ## Alinhamentos recentes
 
+### 2026-12-05 — (interno)
+
+- Comunicado: primeiro `end-day-closure` executado com sucesso — estrutura documental validada (meetings/, PRD status, HISTORICO.md, stakeholders.md).
+- Ação acordada: manter rotina diária de `end-day-closure`; commit das mudanças de documentação pendentes.
+- Follow-up: rodar `/start-day-briefing` amanhã e confirmar abertura com status real.
+
 ### 2026-09-16 — (interno)
 
 - Comunicado: estrutura de memória documental padronizada nos 4 sub-projetos.

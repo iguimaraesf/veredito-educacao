@@ -9,6 +9,19 @@ Linha do tempo do projeto. Entrada mais recente no topo.
 
 ---
 
+## 2026-12-05 — Ivan
+
+- Entregue: primeiro `end-day-closure` executado — estrutura documental validada
+  (`meetings/2026-12-05_session.md`, `docs/PRD.md` status atualizado,
+  `stakeholders.md` alinhamento registrado, `docs/HISTORICO.md` esta entrada).
+- Mudanças de documentação preparadas para commit: `CLAUDE.md` (seção Referência
+  Global com lições 2026-11-04) e `docs/PRD.md` (seção Próximos Passos preenchida).
+- Próximo marco definido: validação de cobrança (Opção 2 Business Case — 5
+  pagantes desconhecidos em 90 dias).
+- Referência: `meetings/2026-12-05_session.md`
+
+---
+
 ## 2026-09-16 — Ivan
 
 - Entregue: estrutura de memória documental criada neste projeto
@@ -29,5 +42,5 @@ Linha do tempo do projeto. Entrada mais recente no topo.
 > com confianca. Ver `docs/DECISOES.md` para as decisões registradas.
 
 **Ação recomendada:** versionar este projeto em git para que passe a haver
-histórico rastreavel.
+histórico rastreavel. ✅ **Concluído** — projeto versionado, commit inicial 57ffe67.
 

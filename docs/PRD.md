@@ -373,23 +373,31 @@ Paid Subscriber
 
 | Campo | Valor |
 |---|---|
-| **Data da revisao** | 2026-09-16 |
-| **Estado** | Bloqueado |
+| **Data da revisao** | 2026-12-05 |
+| **Estado** | Ativo |
 | **Versão** | v1.0 (documental) |
-| **Ultima atividade datada** | **Pendente de validação** — projeto não versionado em git, sem data rastreavel |
-| **Próximo marco** | Definicao juridica sobre credenciamento CNPI |
+| **Ultima atividade datada** | 2026-12-05 — commit de documentação pendente: Referência Global no CLAUDE.md (lições 2026-11-04) + seção Próximos Passos no PRD (auditoria 2026-09-17) |
+| **Próximo marco** | Validação de cobrança (Opção 2 Business Case — 5 pagantes desconhecidos em 90 dias) |
 
 ### Riscos & Bloqueadores
 
-- 🔴 **CRITICO** — Credenciamento CNPI sem definicao juridica. Enquanto não houver, conteúdo que analisa ativo específico não pode ser publicado. Bloqueia o roadmap inteiro de conteúdo. Responsável: jurídico externo. **Sem data-alvo definida.**
-- 🟠 **ALTO** — Projeto **não esta versionado em git**. Não ha histórico, não ha rollback, não ha rastreabilidade de quem mudou o que. Próxima ação: `git init` e primeiro commit.
+- 🔴 **CRITICO** — Credenciamento CNPI sem definicao juridica. Enquanto não houver, conteúdo que analisa ativo específico não pode ser publicado. Bloqueia o roadmap inteiro de conteúdo. Responsável: jurídico externo. **Sem data-alvo definida** (só após abr/2027 por conflito Santander).
 - 🟡 **MEDIO** — A secao 7 (Unit Economics) deste PRD contem erros já identificados (MRR 5x superestimado). Não usar esses números — ver aviso no topo do arquivo.
+- 🟢 **RESOLVIDO** — Projeto versionado em git (`git init` + primeiro commit em 57ffe67). Histórico rastreável ativo.
+
+### Próximos Passos
+
+> Preenchido no `end-day-closure` de 2026-12-05.
+
+- **Imediato:** Commit das mudanças pendentes (`git add CLAUDE.md docs/PRD.md && git commit -F commitme.log`); gravar os 4 vídeos roteirizados; resolver R1 (liberar teste real no plano gratuito)
+- **Curto prazo (90 dias):** Aplicar gate da Opção 2 — ≥5 assinantes pagantes desconhecidos, ≥1 via conteúdo, 0 churn no 1º mês; se passar, liberar 90h da trilha B completa
+- **Dependências:** Credenciamento CNPI (jurídico externo, sem data); redução custo contabilidade R$ 180/mês (confirmar com contadora); Brapi — mapear alternativa antes de ter cliente pagante (R7)
 
 ### Onde continuar
 
 | Preciso de… | Arquivo |
 |---|---|
 | O que mudou ao longo do tempo | [`docs/HISTORICO.md`](HISTORICO.md) |
-| O detalhe da ultima sessão de trabalho | [`meetings/2026-09-16_session.md`](../meetings/2026-09-16_session.md) |
+| O detalhe da ultima sessão de trabalho | [`meetings/2026-12-05_session.md`](../meetings/2026-12-05_session.md) |
 | O que depende de terceiros | [`stakeholders.md`](../stakeholders.md) |
 | Como implementar | `CLAUDE.md` |
