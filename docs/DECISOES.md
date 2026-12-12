@@ -479,12 +479,14 @@ pode ser "o usuário seguiu o sinal".
 | **P14** | **O plano gratuito permite o teste que o usuário exige antes de pagar?** (risco R1) | Conversão inteira | 🔴 **Aberta — produto** |
 | **P15** | Dá para reduzir os R$ 180/mês de contabilidade da empresa parada? | Break-even cai de 42 para 25 | 🟡 Confirmar com a contadora |
 | P10 | O plano gratuito cobre só 6 ativos e 2 indicadores. Isso basta para a tarefa da aula 1? | Tarefa do vídeo 02 | 🟡 Aberta |
-| **P16** | **Percentual de participação do sócio CNPI** | Contrato social, apresentação | 🔴 **Aberta — D22** |
-| **P17** | Os R$ 2.000/mês do credenciamento são custo total ou incremento sobre os R$ 832? | §9 do Business Model Canvas | 🔴 **Aberta — D22** |
-| **P18** | Quem é o analista substituto exigido pelo art. 11? | Credenciamento | 🔴 **Aberta — D22** |
-| **P19** | Segregação física de instalações (art. 16, IV) numa operação domiciliar | Viabilidade e custo | 🔴 **Aberta — D22** |
+| ~~P16~~ | ~~Percentual de participação do sócio CNPI~~ | — | ✅ **Sem efeito (08/12)** — não haverá sócio CNPI. Ver D29 |
+| ~~P17~~ | ~~Os R$ 2.000/mês do credenciamento são custo total ou incremento sobre os R$ 832?~~ | — | ✅ **Sem efeito (08/12)** — ver D29 |
+| ~~P18~~ | ~~Quem é o analista substituto exigido pelo art. 11?~~ | — | ✅ **Sem efeito (08/12)** — ver D29 |
+| ~~P19~~ | ~~Segregação física de instalações (art. 16, IV) numa operação domiciliar~~ | — | ✅ **Sem efeito (08/12)** — ver D29 |
 | P11 | Onde o curso vive? | Desenho da trilha B | 🟡 **YouTube** definido. Falta só decidir se a playlist é pública ou restrita |
 | ~~P12~~ | ~~Onde os PDFs ficam hospedados?~~ | — | ✅ **Fechada** — não há PDF. Ver D18 |
+| **P23** | **CAGR de 3 anos: o verbete do guia diz Profissional, mas as 4 fontes (código, espelho do front, ficha rápida, docs) dizem Completo.** Qual é o tier certo? | Guia `RITUAIS_…` verbete do CAGR 3a | 🟡 **Manter em aberto (08/12)** — verbete do guia fica Profissional; ver D28 |
+| **P24** | **Apelidos de exibição dos dois indicadores de liquidez do Básico:** `liquidez` → "Liquidez Absoluta", `giro_negociacao` → "Liquidez Relativa". | Guia + `nomesIndicadores.ts` do front | 🟡 **Proposta não aplicada (08/12)** — docs refletem o código; ver D28 |
 
 **Sobre P6:** sugestão de usar **sempre o mesmo ativo** em todas as demonstrações, e
 que ele esteja entre os 6 do plano gratuito (PETR4, HGLG11, MXRF11, VALE3, MGLU3,
@@ -724,3 +726,413 @@ restrito e cláusula prevendo que novos negócios ficam fora da sociedade.
 > Leitura de ofício de autorregulação e do texto normativo, não parecer jurídico. Este achado
 > em particular **precisa** de confirmação com advogado de mercado de capitais, porque é ele
 > que determina se existe negócio.
+
+---
+
+## D27 — O guia "Rituais" dos 66 indicadores fundamentalistas
+
+**Sessão de 07/12/2026.** Nasceu `marketing/producao/recursos/RITUAIS_INDICADORES_FUNDAMENTALISTAS.md`:
+guia **"sem economês"** do produto técnico, em paridade total com o catálogo do app
+(66 verbetes fundamentalistas). Cada verbete traz, nesta ordem: **Plano** em que está,
+**Família**, **Bom para** qual objetivo, **O que é**, **Na vida real** (3 exemplos —
+favorável / neutro / desfavorável — de assuntos bem diferentes), **Pegadinha**.
+
+**Convenções fixas do guia:**
+
+- "screener" nunca — a tela se chama **Lista de Ativos**, ordenada por padrão por
+  **Consenso Fund.**; toda coluna ordenável.
+- Termos **favorável / desfavorável** (nunca compra/venda) e disclaimer de
+  não-recomendação em todo verbete que vire vídeo.
+- Bloco "solvência/insolvência" no topo da seção 1 (insolvente ≠ prejuízo), verbete
+  do Altman reescrito, bloco "Três palavras de balanço" (EBITDA, Patrimônio Líquido,
+  Caixa).
+- Subseção "A régua setorial" descreve a cascata do app: **indústria → setor → tipo →
+  escala padrão → sem régua**; só par com massa (≥ 5 ativos) vira régua; `'outros'`
+  ou vazio = **sem indústria** (faixa inutilizável, não erro).
+
+**O guia espelha os planos do app como estavam em 07/12.** O Básico passou a ter
+17 fundamentalistas (o rebalance da sessão, ver `veredito-api/docs/planos.md`).
+Fechamento em aberto (P23/P24): o tier do CAGR de 3 anos e os apelidos de liquidez.
+
+---
+
+## D28 — Dois pontos de confirmação que o guia não resolve sozinho
+
+**Ambos são [A CONFIRMAR] — dependem do Ivan.**
+
+**P23 — CAGR de 3 anos: Profissional ou Completo?** O verbete do guia diz
+Profissional; **as quatro fontes de verdade dizem Completo** — `plano.py`
+(`veredito-api`), o espelho `indicadoresPorPlano.ts` (front), a ficha rápida do guia
+própria (linha "CAGR 3 anos → C") e os docs da api. Ou seja, só o verbete está fora
+do passo. **Recomendação: alinhar o verbete ao Completo** — é uma linha, sem mexer em
+código, front nem docs. Só se o Ivan quiser que a *decisão de produto* seja
+Profissional é que isso vira rebaixamento real (muda `plano.py` + front + docs + guia
+e exige revalidar o espelho). O CAGR de 1 ano é Profissional em todas as partes —
+consistente.
+
+**P24 — Apelidos dos dois indicadores de liquidez do Básico.** Proposta do guia:
+`liquidez` → **"Liquidez Absoluta"** (mede R$/dia, o negócio em valor) e
+`giro_negociacao` → **"Liquidez Relativa"** (mede o giro sobre o float disponível,
+relaciona o movimento ao tamanho da base). **O código (`liquidez`, `giro_negociacao`)
+não muda** — muda só o rótulo de exibição em `nomesIndicadores.ts` (front, linhas 49
+e 52) e no guia. É um **contrato em transição**: os dois nomes coexistem, o antigo
+sinalizado como legado, não apagado.
+
+**Nota de calibragem (fecha a pergunta "usa número mágico?").** A régua setorial em
+si **não** usa número mágico: o que posiciona o ativo são percentis P10/P50/P90
+recomputados do próprio grupo. Os números fixos existem **só na camada de
+último recurso** — quando o grupo não tem massa (≥ 5) nem faixa setorial, o
+indicador cai numa escala fixa calibrada na BVMF (ex.: `liquidez` → R$ 1M–50M/dia
+para ação; sem escala e sem régua, grava o valor com direção e convicção zero).
+É *fail-soft*, não *fail-fast* (decisão de 27/09, mantida): prefere registrar sem
+opinião a quebrar o cálculo.
+
+**Resolução de 08/12/2026 (Ivan).**
+
+- **P23 → manter em aberto.** O tier do CAGR de 3 anos não é decidido agora: o
+  verbete do guia **fica em Profissional** (a ficha rápida, "CAGR 3 anos → C",
+  continua como a ressalva) até o tier ser escolhido. Enquanto aberto, o verbete e a
+  ficha rápida estão em desacordo **de propósito**; o guia só vira Completo se a
+  decisão vier. Por enquanto, Profissional no verbete, Completo na ficha.
+  > **Consequência prática conferida em 10/12/2026:** é o **verbete** o outlier, não a ficha.
+  > `plano.py` libera **Básico 17 · Profissional 28 · Completo 21**, e a ficha rápida bate com ele
+  > família por família; somando os verbetes sai 17/29/20. As ondas do backlog e as contagens dos
+  > planos seguem **o código** — ver D32 §3.
+- **P24 → a documentação reflete o código; os projetos (front e back) são a fonte da
+  verdade.** Os apelidos "Liquidez Absoluta" / "Liquidez Relativa" **não foram
+  aplicados** — o front continua com `liquidez: 'Liquidez'` e
+  `giro_negociacao: 'Giro de Negociação'` (`nomesIndicadores.ts` l.49 e l.52), e o
+  guia usa os nomes que o código tem hoje. Ficam **registrados como proposta**, não
+  como fato. O que mudou foi o **lado docs**: `veredito-api/docs` (planos, PRD,
+  DESIGN_CALIBRAGEM, ESPECIFICACAO, indicadores-tecnicos) agora espelha o
+  `plano.py`; o espelho do front `indicadoresPorPlano.ts` ainda diverge em 11
+  fundamentalistas + `mfi` (técnico) — **sincronização de código pendente no front,
+  não de docs.**
+
+---
+
+## D29 — Não haverá analista CNPI. O critério é do usuário.
+
+**Decisão do Ivan, 08/12/2026.** O credenciamento CNPI **não é mais necessidade do
+produto**. A recomendação deixa de depender de um analista credenciado: ela vem das
+**definições do próprio usuário/investidor** — critérios e metas que ele estabelece,
+aplicados por **processos determinísticos** do Veredito. A plataforma não opiniona sobre
+o ativo; executa o critério que o usuário declarou.
+
+**O que essa decisão derruba** (todos registrados, todos sem efeito a partir de hoje):
+
+| Documento / decisão | O que perde o fundamento |
+|---|---|
+| **D22** | O propósito de credenciar a PJ e falar COMPRA/VENDA por autoridade de analista. O gate "até a concessão" não existe mais |
+| **D24** | A segunda PJ dedicada à análise e o licenciamento do motor para ela |
+| **D26** | A comparação A'' vs B (custo mensal, break-even, exposição) — nenhuma das duas estruturas será montada |
+| `../../docs/BACKLOG_CREDENCIAMENTO_CNPI.md` | O épico inteiro: fila de revisão, `RecomendacaoCandidata`, `DecisaoAnalista`, `RelatorioAnalise`, semáforo pós-revisão |
+| `../../docs/RISCOS_SEM_CNPI_POS_DEMISSAO.md` | A pergunta de origem ("quais os riscos de sair sem parceiro CNPI") deixa de ser a pergunta do projeto |
+| `docs/COMPARATIVO_ESTRUTURAS.md`, `docs/decks/deck-sociedade.js` | Desenhos societários construídos sobre o sócio CNPI |
+| P16, P17, P18, P19 | Encerradas como **sem efeito**, não como respondidas |
+| Cronograma Santander (abril/2027) | Era o bloqueio de *protocolar o credenciamento*. Sem credenciamento, o bloqueio some |
+
+**O que continua valendo, e por outro motivo:**
+
+- **D23 permanece.** O vídeo **nunca** recomenda — essa regra é permanente e não dependia
+  do credenciamento; dependia da exceção educacional do art. 13, §2º. Ela passa a ser a
+  *única* regra regulatória ativa na trilha de conteúdo.
+- **Regra 1 do `CLAUDE.md`** (favorável / desfavorável, nunca compra/venda) continua no
+  conteúdo. No produto, a palavra do Ivan decide se o rótulo textual volta a ser exibido.
+
+**Onde a decisão ainda não está fechada no código** — ❓ *pendente de validação do Ivan:*
+
+1. **O rótulo retido no front.** `veredito-front/docs/PRD.md` registra que a rota `/analise`
+   não exibe o rótulo textual e que a classificação está "deliberadamente retida da
+   interface **até haver analista CNPI responsável**". Essa justificativa caducou hoje.
+   Decidir: liberar o rótulo ou manter a retenção por outro motivo (o veredito passa a ser
+   derivado do critério do usuário, não da autoridade de um analista).
+2. **P8 vira o caminho crítico.** "O app vai ganhar perfil com objetivo, prazo e tolerância
+   a risco?" estava aberta como pendência de módulos do curso. Sem analista, ela é o
+   mecanismo que produz a recomendação: se o perfil não existir no produto, o critério do
+   usuário não tem onde ser declarado. É a pendência mais importante desta decisão.
+3. **A fronteira já existe no código e precisa ficar explícita.** O front já opera
+   `COMPRA`/`VENDA` em `src/lib/ordens/` (`validacao.ts`). Isso é ordem do usuário, na
+   carteira dele — não a plataforma recomendando. A distinção precisa estar escrita na linha
+   editorial e nos termos de uso, porque é ela que sustenta o argumento.
+4. **Confirmação jurídica permanece recomendada, e agora é barata.** A leitura do Ofício
+   APIMEC 004/2025 em D26 tratava de *distribuir análise*. "O critério é do usuário e o
+   processo é determinístico" é uma posição mais forte que a blindagem por vocabulário que a
+   própria D22 considerava frágil — mas é argumento, não parecer. Uma consulta pontual a
+   advogado de mercado de capitais fecha a questão sem nenhum gasto de credenciamento na mesa.
+
+**O que destrava imediatamente:** o gate comercial de 90 dias deixa de ser "validar antes de
+gastar ~R$ 2.832/mês com credenciamento" e passa a ser só validar cobrança. Caem os custos
+de credencial, a contabilidade adicional e o custo único de alteração contratual; o
+break-even volta a ser o da estrutura única.
+
+---
+
+## D31 — A coluna B.A.S.E. sai do produto. Estabilidade passa a ser indicador medido.
+
+**Decisão do Ivan, 08/12/2026.** Remove-se do Veredito a coluna "B.A.S.E." do
+`/screener`, o rótulo **"Menor risco"** e o filtro `somente_base` do contrato
+(`GET /carteira/analise` e `/api/screener`). Não há substituto com nova marca: a
+ideia passa a ser lida pelos indicadores que já existem no catálogo
+(`amplitude_anual`, `beta`), liberados ao plano como qualquer outro.
+
+**Por que remover e não renomear:**
+
+| Problema | O que estava errado |
+|---|---|
+| **Não media o ativo** | `ClassificadorSetorBase` era casamento de **texto** de `setor`/`industria` vindo do provedor. Um FII de tijolo entrava na letra "S" pelo rótulo, não por qualquer comportamento de preço |
+| **Nomenclatura de terceiro** | "B.A.S.E." é marca de um método de terceiros. Regra do projeto: nenhuma marca de método no produto nem no conteúdo |
+| **Afirmação de risco sem base** | "Menor risco" é a fraqueza de conformidade mais direta que o app tinha: um selo de risco derivado de um rótulo de setor. Viola a regra de que métrica mede compreensão e uso, nunca risco do usuário |
+| **Filtro que escondia tudo** | `somente_base` deixava passar 1 de 314 ativos na base atual |
+| **Docs divergiam do código** | A documentação dizia `somente_base` default `true`; o código era `False`. A remoção encerra a divergência em vez de sincronizá-la |
+
+**O que isso muda na trilha de conteúdo:**
+
+1. **`marketing/producao/recursos/RITUAIS_INDICADORES_FUNDAMENTALISTAS.md`** listava
+   B.A.S.E. entre as colunas clicáveis da tabela. Corrigido — a lista agora é
+   preço, setor, indústria, consenso técnico e convicção.
+2. **"Estabilidade" passa a ser ensinada com número, não com letra.** O gancho
+   educacional que a coluna pretendia atender (`amplitude_anual`, `beta`) é
+   mensurável e tem fórmula visível — que é exatamente o padrão que D29 fixou:
+   critério do usuário aplicado a dado medido, não selo dado pela plataforma.
+3. **Material gravado antes desta data** que mostre a tabela com a coluna ou cite
+   "menor risco" precisa de regravação ou de aviso na descrição. Verificar antes de
+   publicar qualquer vídeo do `/screener`.
+
+**Contraponto registrado:** ao remover, o usuário perde um atalho de triagem
+("setores tradicionalmente defensivos"). A alternativa aceita é o usuário ordenar
+por `amplitude_anual`/`beta` — mais lento e exige que ele saiba o que procura. É o
+trade-off coerente com D29: o produto devolve o critério ao usuário em vez de
+entregar uma letra pronta.
+
+---
+
+## D32 — A Série dos Indicadores: um vídeo por indicador, independente, com o nome do app
+
+**Sessão de 10/12/2026.** O Ivan trouxe `docs/temp/` (contexto do criador, ritual de 9 blocos,
+tabelas de tempo 5 min / 2 min e um banco de micro-negócios) e dois roteiros de exemplo
+(liquidez, ROI/ROIC). O material foi **convertido em plano**, não copiado:
+
+| Nasceu | Onde |
+|---|---|
+| Plano editorial da série (ritual, metas, nomenclatura, ondas, produção, métricas) | `../marketing/estrategia/SERIE_INDICADORES.md` |
+| Backlog dos 66 vídeos, em 3 ondas pelo plano que libera o indicador | `../marketing/VIDEOS/BACKLOG_INDICADORES.md` |
+| Banco de exemplos do bloco 5, com as profissões novas | `../marketing/producao/recursos/BANCO_EXEMPLOS_MICRONEGOCIOS.md` |
+
+**Nenhum roteiro de indicador foi escrito.** O plano é o entregável desta sessão.
+
+### 1. Vídeo independente, não episódio
+
+**Contradição.** `docs/temp` manda "nunca cite episódio anterior ou próximo";
+`ESTRATEGIA_SERIE.md` e a cadeia de ganchos do `BACKLOG.md` mandam todo vídeo prometer o seguinte.
+
+**Decisão do Ivan:** independência. **Motivo produto:** haverá link do vídeo em cada indicador na
+tela do app — a pessoa chega pelo indicador que escolheu, em qualquer ordem.
+
+**Consequência assumida:** a promessa de "próximo episódio" não é cumprível por esta série, e a
+continuidade passa a vir de **previsibilidade do ritual** (mesmos 9 blocos, sempre) e das
+playlists por família. O gancho final nomeia **indicadores irmãos pelo nome**, não o próximo
+vídeo publicado. `ESTRATEGIA_SERIE.md` continua valendo para os demais vídeos da Trilha A.
+
+**Risco registrado:** a retenção por playlist é hipótese, não fato. Se a série publicar e as
+playlists não segurarem, a exceção é revisada com número (métricas em `SERIE_INDICADORES.md` §9).
+
+### 2. Nome do indicador é o da tela do app
+
+`docs/temp` usa nomes que não existem no catálogo: **ROI**, "giro de estoque", "sazonalidade",
+"receita recorrente", "capital parado/estoque obsoleto". Ficou decidido **mapear para os nomes
+do app** (tabela em `SERIE_INDICADORES.md` §4): ROI → **ROIC** (o roteiro `docs/temp/02-roi-roic.md`
+é refundido no vídeo do ROIC, com "ROI" apenas como escada de linguagem); giro de estoque →
+**Giro do Ativo**; sazonalidade e receita recorrente → **Previsibilidade de Lucro** e
+**Regularidade no Intervalo de Dividendos**.
+
+**Regra fixada:** indicador sem verbete no catálogo **não vira vídeo desta série**. Conceito que
+vale (ex.: sazonalidade) pode virar vídeo da Trilha A fora da série, marcado como conceito —
+nunca como filtro do app. Isso protege a regra de não prometer o que o produto não tem.
+
+Também corrigido no plano: **Liquidez Corrente e Liquidez Seca** pertencem à família
+**Endividamento e Solvência**, não a "Liquidez" (a família Liquidez e Negociação trata de
+entrar e sair, e não de balanço).
+
+### 3. Escopo: planejar os 66, gravar em 3 ondas pelo plano
+
+Onda 1 = Básico (17) · Onda 2 = Profissional (28) · Onda 3 = Completo (21, com as Notas
+Compostas por último porque elas agregam as outras famílias). **Por onda pelo plano:** um vídeo
+de indicador que a pessoa não tem na tela gera frustração, não conversão. As contagens são as do
+código (`PLANO_MINIMO_POR_INDICADOR_FUNDAMENTALISTA` em `plano.py`: 17/28/21), conferidas em
+10/12/2026. **Única divergência conhecida:** o CAGR de 3 anos — o verbete do guia diz Profissional (tier
+em aberto, D28 · P23), o código libera no Completo; o backlog segue o código e coloca o vídeo na
+onda 3, porque é o que o assinante encontra na tela. Se P23 fechar como Profissional, o vídeo sobe
+para a onda 2.
+
+### 4. O passo 3 existe, e o limite dele é técnico (não é ausência de backtest)
+
+`docs/temp/00-contexto.md` descreve o passo 3 como "simular em 5 anos os indicadores que
+acertaram mais (backtest)". Conferido contra o código em 10/12/2026, **a simulação existe**:
+tela **Simulação** (`/simulacao`), `front /api/backtest/carteira` → `api POST /backtest/carteira`
+(janela 1–5 anos, aportes, taxas e IR simulados, extrato com os indicadores que acionaram cada
+ordem) e variante pública `/api/publico/backtest` (até 4 ativos, onboarding).
+
+**A decisão não é calar o backtest — é não se apropriar dele indevidamente.** A simulação é
+acionada pelos **indicadores técnicos** escolhidos pelo usuário; o indicador fundamentalista não
+entra na máquina de decisão dela. Por isso o vídeo desta série pode apontar para a tela, mas
+**não pode** dizer "testei este indicador em 5 anos" nem "backtest do ROE": isso atribui ao
+fundamentalista um teste que o produto faz só com o técnico (coerente com D29 — o fundamentalista
+forma a carteira, o técnico trata do momento).
+
+**Achado reportado (não corrigido aqui):** `produto/PRD.md` §4.8 ainda marca o backtesting como
+"backlog — não implementado", e o roadmap repete "Não será implementado agora". O código
+implementa — divergência doc × código. `produto/` é somente leitura neste repositório: a
+correção é do lado técnico e **depende do aval do Ivan**.
+
+### 5. Trilha A com função de ativação — exceção estreita a D1
+
+A série é canal aberto (aquisição) mas ensina a escolher **o que** a tela mede (ativação). Não
+consome a numeração `01..16`, não tem aula/Bloom/CH, e não substitui as aulas 6–10. Registrado
+em `SERIE_INDICADORES.md` §7 e no `marketing/estrategia/README.md`.
+
+### 6. `docs/temp/` vira referência, não fonte
+
+Os três arquivos passam a ser **matéria-prima a converter**, e o nome fictício do app neles
+("XPTO"), o campo "Plano: `[a definir]`" e a palavra "screener" **não** migram para nenhum
+roteiro. `[A CONFIRMAR]` com o Ivan: apagar `docs/temp/` depois de converter os três drafts, ou
+mover para arquivo morto. Enquanto existir, ele fica sinalizado no plano como não-canônico.
+
+### 7. O que ficou sem vídeo, e por escrito
+
+As metas **M7 (dólar/inflação)** e **M8 (valores pessoais)** existem como objetivo do
+espectador, mas **nenhum indicador do catálogo as atende hoje**. Ficam sem vídeo. Não prometer
+em conteúdo é mais valioso do que cobrir a lacuna com conceito solto.
+
+### 8. Achados reportados (nada corrigido nesta sessão)
+
+| Achado | O que é | Onde decidir |
+|---|---|---|
+| **PRD §4.8 × código** | O PRD marca backtesting como "backlog — não implementado"; o código implementa (`/simulacao`, `/api/backtest/carteira`, `ExecutarBacktestCarteiraUseCase`). O plano da série passou a tratar o passo 3 como existente e limitado ao técnico | `produto/PRD.md` é somente leitura aqui: corrigir no lado técnico, com aval do Ivan |
+| **Preço dos planos** | `produto/PRD.md` §4.6 (alteração ainda não commitada) traz Básico **R$ 49,90** · Profissional **R$ 79,90** · Completo **R$ 89,90**; `docs/BUSINESS_CASE.md` e D11 constroem toda a conta de caixa sobre **Básico R$ 19,90** | É divergência de *documento*, não de vídeo (regra 9 proíbe preço em voz alta). Antes de qualquer material que afirme "o plano X custa Y", confirmar qual preço está no checkout hoje (Asaas/banco é a fonte) |
+| **Espelho do front** | Carregado de D28: `indicadoresPorPlano.ts` ainda diverge do `plano.py` em 11 fundamentalistas + `mfi` | Pendência de código no `veredito-front`, não deste repositório |
+| **Matriz de recursos do PRD × `plano.py`** | A matriz da §4.6 (alteração ainda não commitada) diz que o **Básico** tem "20 fundamentalistas de 1ª passada" e lista **ROIC** e **Amplitude** no Básico. O código dá **Básico 17**, **ROIC = Completo**, **Amplitude Anual = Profissional**, e a matriz não menciona ~15 fundamentalistas (Regularidade do Intervalo/Valor, Intervalo entre Dividendos, Taxa de Retenção, Carga Tributária, Intensidade de Capital Humano, Dependência de Capital de Terceiros, Liberdade de Negociação, Volume, Movimentação, EV/FCF, CAGR 1a/3a/5a, Vacância) | A fonte da verdade do tier é `plano.py`. **A ficha dos 66 roteiros segue o código, não a matriz do PRD.** Conferido linha por linha em 10/12/2026: família e tier dos 66 verbetes batem com o código; só o verbete do CAGR de 3 anos diverge (P23, aberto) |
+
+O plano da série **não depende** de resolver as duas primeiras linhas: as ondas usam o tier que o
+`plano.py` libera, e nenhum vídeo diz preço.
+
+---
+
+## D33 — O bloco de exemplo compara dois negócios, nunca o mesmo negócio em dois anos
+
+**Sessão de 11/12/2026 (correção do Ivan sobre os dois roteiros escritos).**
+
+**O que estava sendo feito.** O ROE comparava a mesma Ana em dois anos (35% → 5%) e a Margem
+Operacional comparava a mesma Duda em três estados (30% → 40% → 10%). Nos dois, a variável que mudava
+entre os casos era o **ano**.
+
+**Decisão:** os casos comparados no bloco 5 são **dois negócios diferentes com o mesmo ponto de
+partida** — a mesma máquina ou cozinha, o mesmo capital, a mesma venda, os mesmos custos de operar.
+Muda só a **gestão**.
+
+**Por quê:** o indicador existe para medir o que a gestão faz com o capital; se a variável é o ano, o
+vídeo termina medindo calendário, e o espectador atribui ao indicador uma coisa que o mercado fez. A
+comparação também deixa de ser justa: um caso barato contra um caso caro não prova nada sobre o número
+que o vídeo está ensinando.
+
+**Consequência de escrita (vale para os 64 roteiros seguintes):** a mudança de **preço de mercado**
+— commodity, fornecedor, concorrente que chega — sai do bloco 5 e vai ao bloco 7, falada como mercado.
+O bloco 5 compara gestão; o bloco 7 compara sorte de preço. Cada bloco mede uma coisa só. A **armadilha**
+obedece à mesma regra: é o mesmo personagem do bloco 5, no mesmo ano, com uma única coisa trocada (a
+origem do dinheiro, ou o preço do insumo).
+
+**Três outras correções da mesma sessão, fixadas como convenção da série** (`SERIE_INDICADORES.md` §6
+e skill `roteiro-video`):
+1. O bloco 2 diz que a escolha dos indicadores **define as prioridades** da tela; o subtexto "nem todo
+   indicador serve todo objetivo" **não é falado**.
+2. O caso desfavorável admite **duas leituras** na fala (ano ruim **ou** donos ainda aprendendo o
+   negócio) e o vídeo diz que o indicador não distingue as duas — cartela recorrente
+   `MEDE O RETORNO · NÃO O MOTIVO` / `MEDE A FATIA · NÃO O MOTIVO`.
+3. "Comparação contra os pares" é definida no próprio bloco: **pares ≠ concorrentes** (empresas
+   parecidas, de estrutura de custo parecida).
+
+**Consequência nos dois roteiros:** ROE reescrito como **Ana × Beto** (35% × 5%; armadilha da mesma
+Ana no mesmo ano → `1.000 ÷ 1.000 = 100%`, com o juro de R$ 400 descontado do lucro); Margem
+Operacional reescrita como **Duda × Léo** (30% × 20%; o caso 10% sai do bloco 5 e o 30% → 40% do cacau
+sobrevive só no bloco 7). O aviso "1 ano não é tendência" deixou de ser falado e virou cartela — dizê-lo
+em voz alta reintroduziria "ano" como variável no bloco que acabou de bani-la.
+
+**Risco registrado:** a regra exige que cada exemplo seja escrito em **dupla**, e a tabela §3 do banco
+de exemplos hoje sugere um negócio por indicador. Ao escrever cada roteiro, escolher o par e registrar a
+dupla no §4 — já há uma colisão sinalizada (o bolo de pote está reservado à Margem Operacional e
+reaparece sugerido para Crescimento do Lucro e DCF).
+
+---
+
+## D34 — Consolidação de correções de 11/12/2026
+
+**Sessão de 12/12/2026.** Registro consolidado das correções editoriais e técnicas fornecidas pelo Ivan.
+
+### 1. Tier do CAGR 5 anos
+
+**Decisão:** `dividend_cagr_5a` → **Plano Profissional** (não Completo).
+
+| Fonte | Antes | Depois |
+|---|---|---|
+| `plano.py` | COMPLETO | ✅ Profissional |
+| `indicadoresPorPlano.ts` (front) | COMPLETO | ✅ Profissional |
+| `RITUAIS_INDICADORES_FUNDAMENTALISTAS.md` (verboete) | Completo | ✅ Profissional (marcado como `[A CONFIRMAR]` na ficha rápida) |
+
+**Arquivos alterados:**
+- `veredito-api/src/veredito/adapters/inbound/api/auth/plano.py` — tier corrigido
+- `produto/PRD.md` — matriz de recursos atualizada (CAGR 5a → Profissional)
+
+### 2. Nomes dos planos na tela
+
+**Decisão:** Usar **Básico / Profissional / Completo** na tela do app (código: BASICO / PROFISSIONAL / COMPLETO).
+
+- "Gratuito" foi removido do frontend (6 ativos fixos são do Básico).
+- "IA" foi renomeado para "Completo" em 08/12 (D29 confirma: não há analista CNPI).
+
+**Status:** ✅ Já implementado no frontend (`src/lib/planos/dados.ts`).
+
+### 3. Preço checkout
+
+**Decisão:** Preço Básico = **R$ 49,90** (mensal) / R$ 499 (anual).
+
+Fonte canônica: `produto/PRD.md` §4.6 e Stripe (`vereditoinvest.com.br`).
+- ✘ Nenhum vídeo deve dizer preço em voz alta (regra 9).
+- O vídeo diz "Básico" (plano) mas não "custa R$ X".
+
+### 4. Amplitude Anual tier
+
+**Decisão:** `amplitude_anual` → **Profissional** (não Básico).
+
+**Arquivos alterados:**
+- `veredito-api/src/veredito/adapters/inbound/api/auth/plano.py` — já estava correto
+- `veredito-front/src/lib/planos/indicadoresPorPlano.ts` — já está correto
+- `produto/PRD.md` — matriz de recursos atualizada (removido do Básico)
+
+### 5. Apagar `docs/temp/`
+
+**Status:** **Não apagar ainda**. Os 3 arquivos (`00-contexto.md`, `01-liquidez.md`, `02-roi-roic.md`) são drafts
+que precisam ser convertidos para o formato final de 2 colunas antes de qualquer ação. Registrado como
+pendente até que os três roteiros finais existam. Quando todos os 66 verbetes forem escritos no formato
+canônico, `docs/temp/` pode ser movido para `_arquivo/` ou deletado.
+
+### 6. Pendências P23/P24 (atualizado)
+
+- **P23 (CAGR 3 anos):** ✅ **Fechado** — Tier é **Completo** conforme `plano.py` (linha 263). Ficha rápida do guia já reflete isso.
+- **P24 (apelidos de liquidez):** Os nomes "Liquidez Absoluta" / "Liquidez Relativa" **não foram aplicados**.
+  A documentação reflete o código atual (`liquidez: 'Liquidez'`, `giro_negociacao: 'Giro de Negociação'`).
+- **CAGR 5a:** ✅ **Fechado** — `dividend_cagr_5a` → **Profissional** (D34 consolidado).
+
+### 7. Pendências não resolvidas
+
+| Pendência | Status |
+|---|---|
+| Link vídeo/por indicador | ❓ Verificar se `/video/{indicador}` está implementado no frontend |
+| Thumbnails por família | ⏳ Em produção (padrão `ALAVANCADA?` para Rentabilidade) |
+| Verificação roteiros screener contra D31 | ⏳ Não aplicado (nenhum screener gravado ainda) |
+| Gravação de tela do app | ⏳ Padrão não padronizado (ver nota no ROTEIRO.md) |
+
+---
+
+## Pendências que dependem do Ivan
+
+| # | Pergunta | Estado |

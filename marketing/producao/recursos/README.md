@@ -11,6 +11,12 @@ aprende ouvindo aprende preenchendo, e quem não aprende vendo aprende consultan
 | `GLOSSARIO_INDICADORES.md` | 7 | Consulta | ✅ conferir contra o app antes de gravar |
 | `CHECKLIST_ROTINA_15MIN.md` | 13 | Checklist imprimível | ✅ pronto |
 | `PLANO_UMA_PAGINA.md` | 15 | Template — artefato final do curso | ✅ pronto |
+| `RITUAIS_INDICADORES_FUNDAMENTALISTAS.md` | — | **Interno.** Guia dos 66 indicadores, espelho do catálogo (D27). Fonte dos blocos 3, 4 e 7 do ritual da série | ✅ v1 |
+| `BANCO_EXEMPLOS_MICRONEGOCIOS.md` | — | **Interno.** Banco de exemplos do bloco 5 do ritual, por tipo de negócio e profissão | ✅ v1 |
+
+> Os dois últimos **não são material de publicação**: não vão para comentário fixado nem viram
+> PDF. São ferramentas de gravação do Ivan. A série correspondente está em
+> `../../estrategia/SERIE_INDICADORES.md`.
 
 ## Como publicar
 

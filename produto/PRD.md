@@ -51,7 +51,7 @@ Este texto é obrigatório, **exatamente como está**, em toda tela de análise 
    múltiplos números desconectados.
 3. Construir confiança através de transparência radical: mostrar o cálculo (ex:
    "10 ações × R$ 30,00 = R$ 300,00"), nunca apenas o resultado.
-4. Sustentar o produto via assinatura em camadas (Grátis → Básico → Profissional → IA),
+4. Sustentar o produto via assinatura em camadas (Básico → Profissional → Completo),
    cada nível liberando mais mercados, indicadores e inteligência artificial.
 5. Expandir progressivamente a cobertura de mercados: B3 hoje; Nasdaq, Europa, Japão e
    criptomoedas nos planos superiores.
@@ -202,29 +202,35 @@ falhar, a tela mostra apenas um estado de carregamento, nunca um valor fictício
 
 | Plano | Mensal | Anual | Resumo |
 |---|---|---|---|
-| 🟢 Grátis | R$ 0 | — | Termômetro de compra/venda, força da oportunidade, cruzamento de médias móveis e MACD para 6 ativos da B3 (PETR4, HGLG11, MXRF11, VALE3, MGLU3, ITUB4) |
-| 🔵 Básico | R$ 19,90 | R$ 199 (2 meses grátis) | Tudo do Grátis + todos os ativos da B3, motivos da oportunidade, ranking, histórico do termômetro e alertas |
-| 🟣 Profissional ⭐ Mais Popular | R$ 97 | R$ 970 (2 meses grátis) | Tudo do Básico + Nasdaq + análises fundamentalistas (saúde financeira, endividamento, dividendos, valuation, crescimento, qualidade da empresa) |
-| 🟡 IA | R$ 197 | R$ 1.970 (2 meses grátis) | Tudo do Profissional + Europa, Japão, criptomoedas + IA (sentimento de notícias, impacto macroeconômico, coerência de narrativa, comparação inteligente, ranking inteligente, radar de mudanças, consenso de mercado, explicação do veredito, score de oportunidade, assistente IA) |
+| 🔵 Básico | R$ 49,90 | R$ 499 (2 meses grátis) | Todos os ativos da B3, 16 indicadores técnicos + 20 fundamentalistas de 1ª passada (P/L, P/VP, ROE, ROIC, Margens, Dívida, DY, Beta, Liquidez) |
+| 🟣 Profissional ⭐ Mais Popular | R$ 79,90 | R$ 799 (2 meses grátis) | Tudo do Básico + Nasdaq + indicadores avançados: Crescimento (Receita, EBITDA, Lucro), Valuation (EV/EBITDA, EV/Receita, FCF Yield, Graham, PEG), Solvência profunda |
+| 🟡 Completo | R$ 89,90 | R$ 899 (2 meses grátis) | Tudo do Profissional + Scores compostos (Futuro, Dividendo, Qualidade), DCF, Sentimento de notícias (LLM), Keltner, ADX, Ichimoku, Vacância FII |
 
 > Os preços exibidos acima são a referência de copy original. **O preço real vem do banco
 > de dados em tempo real** — ver decisão técnica em `CLAUDE.md`, seção "Preços dinâmicos".
 
 #### Tabela de recursos por plano
 
-| Recurso | Grátis | Básico | Profissional | IA |
-|---|:---:|:---:|:---:|:---:|
-| Termômetro de oportunidade | ✅ | ✅ | ✅ | ✅ |
-| Força da oportunidade | ✅ | ✅ | ✅ | ✅ |
-| Cruzamento de Médias | ✅ | ✅ | ✅ | ✅ |
-| MACD | ✅ | ✅ | ✅ | ✅ |
-| Motivos da oportunidade | ❌ | ✅ | ✅ | ✅ |
-| Ranking de oportunidades | ❌ | ✅ | ✅ | ✅ |
-| Todos os ativos da B3 | ❌ (só 6 ativos) | ✅ | ✅ | ✅ |
-| Nasdaq | ❌ | ❌ | ✅ | ✅ |
-| Europa / Japão / Criptomoedas | ❌ | ❌ | ❌ | ✅ |
-| Saúde financeira / Dividendos / Valuation / Crescimento / Qualidade da empresa | ❌ | ❌ | ✅ | ✅ |
-| Análise de sentimento / Impacto macro / Coerência de narrativa / Comparação inteligente / Consenso de mercado / Explicação do veredito / Assistente IA | ❌ | ❌ | ❌ | ✅ |
+| Recurso | Básico | Profissional | Completo |
+|---|:---:|:---:|:---:|
+| Termômetro de oportunidade | ✅ | ✅ | ✅ |
+| Força da oportunidade | ✅ | ✅ | ✅ |
+| Cruzamento de Médias / MACD | ✅ | ✅ | ✅ |
+| Motivos da oportunidade | ✅ | ✅ | ✅ |
+| Ranking de oportunidades | ✅ | ✅ | ✅ |
+| Todos os ativos da B3 | ✅ | ✅ | ✅ |
+| Mercado EUA (Nasdaq) | ❌ | ✅ | ✅ |
+| Fundamentalistas 1ª passada (P/L, P/VP, ROE, Margens, Dívida, DY, Beta, Liquidez, Payout, Market Cap, Giro) | ✅ | ✅ | ✅ |
+| Amplitude Anual | ❌ | ✅ | ✅ |
+| Crescimento (Receita, EBITDA, Lucro, Patrimônio, Sustentável) | ❌ | ✅ | ✅ |
+| Valuation avançado (EV/EBITDA, EV/Receita, FCF Yield, Graham, PEG Ratio, Cap Rate FII) | ❌ | ✅ | ✅ |
+| Solvência profunda (Liquidez Seca, Perfil Financiamento, Altman Z-Score, Liquidez Corrente, Divida/EBITDA) | ❌ | ✅ | ✅ |
+| ROIC | ❌ | ❌ | ✅ |
+| Scores compostos (Futuro, Dividendo, Qualidade, Saúde Financeira, Valuation) | ❌ | ❌ | ✅ |
+| Fluxo de Caixa Descontado (DCF) | ❌ | ❌ | ✅ |
+| Sentimento de notícias (LLM) | ❌ | ❌ | ✅ |
+| Indicadores técnicos avançados (Keltner, ADX, Ichimoku, Renko, QQE, Fisher, Supertrend, VWAP, CCI, Choppiness) | ❌ | ❌ | ✅ |
+| Vacância Ponderada FII | ❌ | ❌ | ✅ |
 
 #### Regras de negócio das assinaturas
 
@@ -234,7 +240,7 @@ falhar, a tela mostra apenas um estado de carregamento, nunca um valor fictício
 - Não pode haver duas assinaturas ativas simultâneas para o mesmo usuário.
 - O usuário pode ativar/desativar a renovação automática a qualquer momento.
 - **Não há reembolso**, exceto o direito de arrependimento de 7 dias previsto no CDC.
-- Assinatura expirada equivale, para todos os efeitos, ao plano **Grátis**.
+- Assinatura expirada equivale, para todos os efeitos, ao término do acesso (sem plano ativo).
 - Pagamento via Asaas — **exclusivamente Cartão de Crédito** nesta fase (Pix e Boleto
   não estão disponíveis — ver `CLAUDE.md`, "Forma de Pagamento").
 - Checkout hospedado pelo Asaas (sem captura/tokenização de cartão no front-end).
@@ -267,7 +273,7 @@ sequenceDiagram
 #### Status
 
 Funcional para o plano **Básico** — checkout real via Asaas (Cartão de Crédito,
-recorrente) integrado em `/subscription` e `/planos`. **Profissional** e **IA** seguem
+recorrente) integrado em `/subscription` e `/planos`. **Profissional** e **Completo** seguem
 como "Em breve" (botão de assinatura desabilitado) até a precificação/escopo desses
 planos ser finalizado.
 

@@ -1,0 +1,325 @@
+# Práticas — Veredito Educação
+
+> Este arquivo é lido automaticamente no início de cada sessão.
+> Valores sobre fatos. Práticas sobre decisões.
+
+---
+
+## Produto e Conteúdo
+
+### Marca de terceiro não entra no produto nem no conteúdo
+
+**Prática:** nenhum nome de método de terceiros aparece em coluna de tabela, selo,
+indicador, título, descrição ou material de apoio. O Veredito mostra o que **mede**,
+com nome descritivo do que foi medido.
+
+**Valor:** "B.A.S.E." e "BEST/BESST" são propriedade intelectual alheia; o nome é o
+produto deles, e a atribuição implícita transfere a autoridade deles para nós. Saída
+do B.A.S.E.: 08/12/2026, D31 em `docs/DECISOES.md`.
+
+**Não fazer:** renomear um selo de terceiro para sigla nossa mantendo a
+funcionalidade — preserva o problema com nome novo.
+
+---
+
+### Selo de risco exige medição do ativo, não do rótulo dele
+
+**Prática:** indicado exibido na tabela é calculado a partir de dado do próprio ativo
+(série de preço, fundamental). O rótulo nunca é juízo sobre o risco do usuário.
+
+**Valor:** a antiga categoria B.A.S.E. era casamento de **texto** de `setor`/
+`industria` do provedor: um FII de tijolo aparecia como "S" pelo rótulo do setor, sem
+nada no preço que sustentasse a promessa. A estabilidade já está medida por
+`amplitude_anual` e `beta`.
+
+**Não fazer:** prometer estabilidade, segurança ou menor risco com base em categoria
+de setor. Regra inviolável 9: métrica mede compreensão e uso, nunca o lucro — e
+também nunca o risco — do usuário.
+
+---
+
+### O que sai do app sai do conteúdo, e o conteúdo cita só o que existe
+
+**Prática:** quando um recurso some, varra os materiais que o citam
+(`marketing/producao/recursos/`, roteiros, planos de aula, descrições de vídeo) e
+corrija a lista de colunas/recursos. Material de referência
+(`RITUAIS_INDICADORES_FUNDAMENTALISTAS.md`, `SERIE_INDICADORES.md`) descreve o app
+**de hoje**.
+
+**Valor:** o guia de rituais descrevia colunas cliquáveis do screener — incluindo uma
+que não existe mais. Conteúdo desatualizado vira promessa que o produto não cumpre
+quando o espectador abre o app.
+
+**Não fazer:** deixar recurso removido em guia de produção, nem gravar vídeo que
+mostra a tela com a coluna antiga sem revisar material já produzido.
+
+---
+
+### O conteúdo nomeia o que o produto mostra
+
+**Prática:** título, ficha do roteiro e o nome dito em voz alta usam o rótulo que aparece
+na tela (`nomesIndicadores.ts`). Conceito que não tem verbete no catálogo não vira vídeo da
+série; vira aproximação dentro do vídeo de um indicador que existe.
+
+**Valor:** o material que o Ivan trouxe em `docs/temp` falava em "ROI", "giro de estoque" e
+"sazonalidade". O app tem **ROIC**, **Giro do Ativo** e **Previsibilidade de Lucro**. Quem
+chega pelo link do indicador e não encontra o nome na tela perde a razão do vídeo.
+D32 §2 em `docs/DECISOES.md`.
+
+**Não fazer:** criar vídeo de conceito solto para cobrir lacuna do catálogo, nem manter no
+roteiro o nome do rascunho porque "é mais fácil de entender".
+
+---
+
+### Formato fixo é o que torna a gravação barata
+
+**Prática:** os mesmos 9 blocos, na mesma ordem, em todo vídeo da série, com tempo por bloco.
+Grava-se **em lote por família** (3–8 indicadores por sessão), e cada take rende o vídeo de
+5:00 e o corte de 1:55. A publicação intercala famílias; a playlist organiza por família.
+
+**Alvo é a soma dos blocos, não o número redondo prometido.** O plano declarava 5:05 / 2:00,
+mas a soma dos tempos por bloco é 5:00 / 1:55 (conferido ao escrever o primeiro roteiro,
+10/12/2026). O roteiro bate a soma; o que passar disso na publicação é tolerância de edição
+(pausas, cartaz) e fica registrado como tolerância — não se compensam 5 segundos dentro dos
+blocos. `SERIE_INDICADORES.md` §6.
+
+**Valor:** 66 vídeos deixam de ser 66 decisões criativas e viram 66 preenchimentos de um
+modelo. É também o que dá ao espectador a previsibilidade que substitui o gancho de episódio
+(D32 §1: vídeo independente, sem "episódio anterior"). `SERIE_INDICADORES.md` §6 e §8.
+
+**Não fazer:** variar a estrutura vídeo a vídeo "para não ficar repetitivo" — repetitivo é o
+que permite gravar oito de uma vez e maratonar por família.
+
+---
+
+### Fala se mede bloco por bloco, antes de escrever o texto corrido
+
+**Prática:** terminado o bloco, contar as palavras da coluna Áudio, converter a **150 palavras por
+minuto** e conferir contra o **tempo nominal do bloco**; registrar a tabela no roteiro. Bloco que
+passa do nominal fecha com **uma linha que só o lettering diz** (a cartela existe, a fala sai), e a
+ordem de corte é declarada no roteiro. Banda da série: **720–790 palavras** de texto corrido
+(≈ 4:48–5:16).
+
+**Valor:** os dois primeiros roteiros medidos assim fecharam 749 e 754 palavras (≈ 5:00 e 5:01) e
+cada bloco apertado (B2, B6, B7) tem exatamente uma cartela que sustenta a ideia sem fala. O rascunho
+apagado de `IND-F3-03-MARGEM-BRUTA` media só o total, no fim — é o momento em que o estouro aparece e
+a única saída disponível é cortar função de bloco, que é o que o ritual não permite. Registrar a
+tabela também dá a folga explícita onde ela é necessária: o bloco de exemplo tem números a ler na tela.
+
+**Não fazer:** escrever os 9 blocos e medir só o total do texto corrido; nem resolver estouro
+encurtando a cartela que é a função do bloco.
+
+---
+
+### Exemplo de bloco 5 se reserva por indicador e se registra ao usar
+
+**Prática:** ao escrever um roteiro da série, escolher o exemplo no
+`BANCO_EXEMPLOS_MICRONEGOCIOS.md` e **marcá-lo na §4 (registro de exemplos consumidos)** com os
+números usados. O mesmo **personagem** pode voltar (o motoboy, o marido de aluguel); o que não
+volta é a **mesma situação com os mesmos números**.
+
+**Valor:** são 66 vídeos com um banco de ~50 atividades. Sem registro, dois roteiros escritos em
+sessões diferentes escolhem a mesma barraca e a mesma conta de R$ 4 mil, e a série parece
+repetição — que é exatamente o que a playlist não perdoa. O registro também protege contra o
+draft antigo: `docs/temp/02-roi-roic.md` usa a mesma impressora 3D do ROE com "ROI de 20% ao
+mês" e "se paga em 5 meses", formulação que a linha editorial não permite.
+
+**Não fazer:** reaproveitar o número de um vídeo anterior, nem dizer payback em meses como se
+fosse o que espera o espectador.
+
+---
+
+### Arte de família: a mesma conta é a mesma arte, exportada em camadas
+
+**Prática:** quando dois ou mais indicadores da família são a **mesma conta cortada em pontos
+diferentes**, desenhar uma arte só e exportar os recortes. A **escada das margens** (barra de
+R$ 100 em quatro estados: vendida → bruta → operacional → líquida) nasce no
+`IND-F3-02-MARGEM-OPERACIONAL/NOTAS_EDICAO.md`: o da Margem Bruta mostra os estados 1→2, o da
+Margem Líquida mostra os quatro. Os pedaços têm **proporção real dos números ditos no bloco 5**
+(produto 40 · operar 30 · sobra 30 = os 30% do vídeo).
+
+**Valor:** a série tem 66 vídeos e um orçamento de arte por família, não por vídeo. Uma arte em
+camadas custa uma vez e dá coerência visual entre vídeos que a pessoa assiste fora de ordem —
+ela reconhece a barra antes de reconhecer o indicador. Barra decorativa, ao contrário, obriga a
+refazer arte a cada roteiro e ensina o contrário do que o vídeo diz.
+
+**Não fazer:** desenhar uma arte nova por indicador quando a conta é a mesma; nem usar barras
+proporcionais só na aparência, desconectadas dos números falados no bloco.
+
+---
+
+### Roteiro de série se escreve um por vez, sob pedido
+
+**Prática:** escreve **um** roteiro completo (ROTEIRO + CHECKLIST + NOTAS_EDICAO), entrega, e espera
+o pedido do próximo. Não abrir o roteiro seguinte "aproveitando o embalo" da mesma sessão.
+
+**Valor:** o formato foi desenhado para baratear a **gravação** em lote, não a escrita. Escrever
+adiante produz rascunho parcial: na sessão do segundo roteiro, um `IND-F3-03-MARGEM-BRUTA` aberto
+"em série" ficou sem checklist e sem notas de edição, e com o texto corrido atrás da tabela — foi
+apagado. E a escrita de cada roteiro é onde os achados aparecem (exemplo em disputa com outro vídeo
+da mesma onda, arte reutilizável, número que sobe sem que ninguém tenha decidido). Esses achados
+mudam o roteiro seguinte, então ele tem que vir depois do anterior estar escrito.
+
+**Não fazer:** entregar pasta incompleta porque "o próximo vídeo vem na mesma leva"; nem deixar um
+roteiro meio-escrito no repositório — alguém vai ler aquilo como pronto.
+
+---
+
+### Comparar dois negócios com o mesmo ponto de partida, nunca o mesmo negócio em dois anos
+
+**Prática:** no bloco de exemplo, os dois casos são **dois negócios diferentes** com a mesma máquina
+ou cozinha, o mesmo capital, a mesma venda e os mesmos custos de operar. Muda só a **gestão**. A
+mudança de preço de mercado (commodity, fornecedor, concorrente que chega) sai do exemplo e vai ao
+bloco "quando engana", falada como mercado.
+
+**Valor:** foi a correção do Ivan em 11/12/2026 sobre os dois primeiros roteiros. Comparar a mesma
+dona em dois anos troca a variável: o indicador passa a medir **calendário**, e o espectador atribui
+ao indicador uma coisa que o mercado fez. Separando os blocos — bloco 5 compara gestão, bloco 7 compara
+sorte de preço — cada um mede uma coisa só, que é o que o vídeo afirma medir. Também é o que torna o
+caso desfavorável justo: ele continua sendo um negócio real, não um bode expiatório.
+
+**Não fazer:** escrever "no ano seguinte o ingrediente subiu" dentro do bloco de exemplo; nem comparar
+negócios de escala ou estrutura de custo diferentes (o caso caro contra o caso barato). Registro e
+regra em `marketing/producao/recursos/BANCO_EXEMPLOS_MICRONEGOCIOS.md` §4.
+
+---
+
+### O indicador mede o retorno, não o motivo
+
+**Prática:** todo bloco de exemplo fecha dizendo que o número **não vem com explicação**, e que o caso
+desfavorável admite **duas leituras legítimas**: um ano ruim (o ambiente) ou donos ainda aprendendo o
+negócio e pagando caro por esse aprendizado. O vídeo diz isso em vez de fingir que distingue, e escolhe
+o motivo que **pode ser verdade** para o caso ruim — nunca um motivo inventado como certo. Cartela
+recorrente: `MEDE O RETORNO · NÃO O MOTIVO` / `MEDE A FATIA · NÃO O MOTIVO`.
+
+**Valor:** protege as duas linhas invioláveis ao mesmo tempo — não apontar oportunidade (nenhum dos
+lados recebe juízo na tela) e não desqualificar pessoa (descreve-se **método de compra**, nunca caráter).
+Sem a frase, o espectador lê 5% como "negócio ruim" e 35% como "negócio bom", que é exatamente a
+recomendação disfarçada que a série não pode fazer.
+
+**Não fazer:** escrever o caso ruim como erro de caráter, nem fechar o bloco com uma explicação única
+do porquê.
+
+---
+
+### "Pares" precisa ser definido no próprio bloco — senão o espectador entende "concorrente"
+
+**Prática:** no bloco de leitura, dizer que **pares não são concorrentes**: são empresas **parecidas, de
+estrutura de custo parecida**, na régua do app (mesma bolsa → mesmo tipo de ativo → mesma indústria →
+setor). Concorrente aparece só como **causa** de mudança de custo ou de preço, nunca como grupo de
+comparação. Cartela fixa `PARES ≠ CONCORRENTES`.
+
+**Valor:** "comparar contra os pares" é a régua padrão do app e é a frase que o roteiro diz em voz
+alta; sem a definição, o espectador aplica contra quem disputa o mesmo cliente — e conclude que a
+padaria do lado é o par do supermercado, invalidando a comparação inteira que o vídeo acabou de montar.
+
+**Não fazer:** dizer "seus concorrentes", "o setor" ou "a média do mercado" como sinônimo de pares.
+
+---
+
+## Documentação
+
+### Contagem de catálogo se confere contra o código, por script
+
+**Prática:** quando um documento conta itens de um catálogo que o código define (quantos
+indicadores por plano, quantos por família), a contagem é validada por script que lê as duas
+fontes e compara célula por célula — não por `grep` visual. **A onda segue o código:** o
+assinante decide pelo que a tela libera.
+
+**Valor:** as ondas do backlog estavam escritas 17/29/20 a partir dos verbetes do guia; o
+`plano.py` libera **17/28/21**. A divergência é um único indicador (CAGR de 3 anos, P23), e o
+script mostrou que o outlier é o **verbete**, não a ficha rápida. Sem a checagem automatizada,
+66 roteiros sairiam com plano errado na ficha.
+
+**Não fazer:** concluir contagem por soma manual em documento grande, nem "corrigir" o código
+para bater com o documento quando o documento é o espelho.
+
+---
+
+### Doc de plano antigo recebe nota, não reescrita
+
+**Prática:** documento que registrou decisão superada ganha no topo
+"**Desatualizada (AAAA-MM):** <o que mudou e onde está a versão atual>". O corpo fica
+como registro do que se pensava na época.
+
+**Valor:** nota de uma linha diz ao leitor que aquilo é histórico. Reescrever apagaria
+a trilha de por que a feature entrou; apagar o arquivo deixaria alguém implementá-la de
+novo a partir dele.
+
+**Não fazer:** editar doc histórico para parecer que sempre esteve certo.
+
+---
+
+### Divergência entre doc e código é achado a reportar
+
+**Prática:** ao mexer num recurso, confira se o doc descreve o que o código faz.
+Divergência é reportada ao Ivan na entrega, com as duas leituras; a correção vai para o
+lado que a decisão atual determina.
+
+**Valor:** o screener tinha `somente_base` documentado como ativo e o código o mantinha
+desligado. Quem lê o doc programa contra o doc.
+
+**Não fazer:** ajustar o doc em silêncio para casar com o código, nem escolher a direção
+por suposição.
+
+---
+
+### Decisão registrada nos repositórios que a mudança tocou
+
+**Prática:** decisão que muda o que o produto promete entra em `docs/DECISOES.md` com
+número (D31), data, quem decidiu, **por que** e as consequências para o conteúdo. A
+sessão entra em `meetings/AAAA-MM-DD_session.md` e no `HISTORICO.md` de **cada**
+repositório tocado.
+
+**Valor:** a remoção do B.A.S.E. aconteceu em três repositórios e foi decidida em um.
+Sem registro cruzado, o lado de conteúdo perde o motivo — que é justamente o que impede
+a feature de voltar.
+
+**Não fazer:** registrar só no repositório onde o código mudou, nem escrever a decisão
+sem a tabela de problemas que a justificou.
+
+---
+
+## Método
+
+### Remoção de feature: o conteúdo é uma das camadas
+
+**Prática:** a varredura de remoção (grep de nome técnico, função, constante e **rótulo
+dito ao usuário**, nos quatro repositórios) inclui os materiais de conteúdo. No lado do
+código, a feature removida deixa teste de guarda. Ver `veredito-api/docs/PRATICAS.md` →
+*Remoção de Feature e Contrato* e `veredito-front/docs/PRATICAS.md` → *Remoção de Coluna
+de Tabela*.
+
+**Valor:** a remoção do B.A.S.E. tocou entidade, schema, router, ordenação, testes, PRD,
+doc de integração **e o guia de rituais de conteúdo**. Quem trabalha em conteúdo só vê a
+última camada.
+
+---
+
+### ROE armadilha usa juros de R$ 400 para conta honesta (100%, não 140%)
+
+**Prática:** a comparação de retorno em 100% de ROE mostra o mesmo lucro (`1.000 ÷ 1.000 = 100%`) quando o empreendedor retira todo o lucro. O juro de **R$ 400** é colocado na fala para mostrar que o empréstimo reduz o lucro líquido (de R$ 1.400 para R$ 1.000) e justamente **aumenta** o ROE de 140% para 100%. Cartela: "este é o cálculo honesto, não o que mostra a tela".
+
+**Valor:** protege a integridade do conteúdo mostrando o efeito do endividamento na métrica. O número `1.000 ÷ 1.000 = 100%` é o retorno real do empreendedor; o `140%` da tela do ROE antigo era o valor a ganhar se o empréstimo **não existisse**, o que não é o caso.
+
+**Não fazer:** omitir o juros e deixar o espectador ver apenas o número "enganoso" sem explicação.
+
+---
+
+### Corte de 1:55 segue regras por bloco: B2 e B6 cortam, B8 vira cartela, B9 não promete próximo vídeo
+
+**Prática:** o corte de 1:55 é calculado removendo falas que podem virar cartelas (lettering). B2 corta porque "A ESCOLHA DEFINE AS PRIORIDADES" é cartela; B6 corta porque "pares ≠ concorrentes" é cartela; B8 (10s) vira uma cartela fixa; B9 (25s) não entra no corte porque não tem lettering - o próximo vídeo não é prometido.
+
+**Valor:** o corte final dura **1:55**, não o tempo nominal da soma dos blocos. A regra permite calcular o corte antecipadamente ao escrever.
+
+**Não fazer:** cortar bloco 5, 7 ou 9 porque "dão mais tempo" - esses blocos são essenciais e permanecem no corte.
+
+---
+
+### Dividend_cagr_5a → Plano Profissional (não Completo)
+
+**Prática:** `dividend_cagr_5a` foi elevado de COMPLETO para PROFISSIONAL. O mesmo vale para `dividend_momentum`, `crescimento_lucro`, `liq_sca`, e todos os indicadores de crescimento/dividendo. O CAGR 3 anos continua em COMPLETO.
+
+**Valor:** alinha o backend com as premissas do negócio: o CAGR de 5 anos é um filtro de qualidade de dividendos, e não um indicador de "classe A" para análise de valuations. A diferença entre 3 e 5 anos é de **horizonte temporal**, não de complexidade técnica.
+
+**Não fazer:** colocar CAGR 5a no Básico ou Completo - o Profissional tem o conjunto completo de análise fundamentalista de dividendos.

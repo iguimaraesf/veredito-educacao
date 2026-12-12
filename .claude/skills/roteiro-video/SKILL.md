@@ -26,6 +26,11 @@ Base: `../../../marketing/tecnicas-cursos/criação-de-conteúdo/08-a-ordem-do-r
 | **CTA** | ~15 s | Uma ação clara |
 | **Gancho do próximo** | ~10 s | Ponto alto do vídeo seguinte, para maratonar |
 
+> **Exceção — vídeo de indicador (`VIDEOS/IND-*`):** a estrutura é o **ritual de 9 blocos** de
+> `../../../marketing/estrategia/SERIE_INDICADORES.md` §6, e o último bloco **não promete o
+> próximo vídeo**: nomeia indicadores irmãos. Motivo e regra em `../../../docs/DECISOES.md` D32.
+> O formato de 2 colunas abaixo continua o mesmo.
+
 Uma seção = uma função. Se um bloco carrega mais de uma mensagem, quebre — a aula 06
 dos multiplicadores é explícita: estimar tempo **por atividade**, porque no todo
 sempre se subestima.
@@ -49,6 +54,34 @@ sempre se subestima.
 Depois das tabelas, incluir **"Texto corrido para decorar"** — só as falas, em
 sequência, para leitura antes de gravar. Ivan grava falando, não lendo.
 
+## Calibração de fala (medir antes de fechar)
+
+1. Escrever as falas de **cada bloco** e contar as palavras (só a coluna Áudio).
+2. Converter a **150 palavras por minuto** e comparar com o **tempo nominal do bloco**. Registrar a
+   tabela no roteiro (seção *Timing*).
+3. Banda da série dos indicadores: **720–790 palavras** de texto corrido (≈ 4:48–5:16).
+4. Bloco acima do nominal fecha com **uma linha que só o lettering diz** (cartela existe, fala sai),
+   e a ordem de corte é declarada no roteiro. O que nunca sai é a **função** do bloco.
+5. Só depois de todos os blocos medidos escrever o texto corrido. Medir só o total no fim descobre o
+   estouro tarde demais.
+
+## Comparação dentro do bloco de exemplo (`IND-*`)
+
+- Os dois casos comparados são **dois negócios diferentes com o mesmo ponto de partida** — mesma
+  máquina/cozinha, mesmo capital, mesma venda, mesmos custos de operar. Muda só a **gestão**.
+- **Não comparar o mesmo negócio em dois anos:** aí a variável passa a ser o **ano** e o indicador
+  sai medindo calendário.
+- **Mudança de preço de mercado** (commodity, fornecedor, concorrente que chega) não entra no exemplo:
+  vai para o bloco "quando engana", falada como mercado.
+- O caso desfavorável admite **duas leituras** na fala: um ano ruim **ou** donos ainda aprendendo o
+  negócio. O indicador não distingue as duas — dizer isso, em vez de fingir que distingue.
+- Cartelas do bloco: `MESMA MÁQUINA · MESMO CAPITAL` / `MESMA VENDA · MESMO PREÇO` (a igualdade dos
+  dois) e `MEDE O RETORNO · NÃO O MOTIVO` / `MEDE A FATIA · NÃO O MOTIVO` (o fecho). Nenhum dos lados
+  recebe juízo na tela.
+- No bloco "como ler", **definir par**: pares não são concorrentes — são empresas parecidas, de
+  estrutura de custo parecida (cartela `PARES ≠ CONCORRENTES`).
+- Registrar o exemplo consumido em `../../../marketing/producao/recursos/BANCO_EXEMPLOS_MICRONEGOCIOS.md` §4.
+
 ## Regras invioláveis
 
 - Nunca "compra"/"venda" → **favorável/desfavorável**.
@@ -62,5 +95,6 @@ sequência, para leitura antes de gravar. Ivan grava falando, não lendo.
 
 - Gerar/atualizar `CHECKLIST.md` e `NOTAS_EDICAO.md` na mesma pasta.
 - Gerar o bloco de metadados com a skill `metadados-youtube`.
-- Conferir que o gancho final aponta para um vídeo que existe no backlog.
+- Conferir que o gancho final aponta para um vídeo que existe no backlog (**trilhas A/B**). Nos
+  vídeos `IND-*`, conferir que os **irmãos nomeados existem** no `BACKLOG_INDICADORES.md`.
 - Aplicar o teste de 3 perguntas de `../../../marketing/estrategia/LINHA_EDITORIAL.md`.

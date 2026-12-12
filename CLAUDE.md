@@ -16,6 +16,9 @@ Produto técnico: ver `CLAUDE.md` de veredito-api / veredito-front / veredito-or
 | **Business Model Canvas v1.0 (raiz)** | `../docs/BUSINESS_MODEL_CANVAS.md` |
 | **Backlog do credenciamento CNPI (raiz)** | `../docs/BACKLOG_CREDENCIAMENTO_CNPI.md` |
 | Mapa das pastas | `README.md` |
+| **Plano da Série dos Indicadores (66 vídeos)** | `marketing/estrategia/SERIE_INDICADORES.md` |
+| O que um indicador mede, seu plano e sua pegadinha | `marketing/producao/recursos/RITUAIS_INDICADORES_FUNDAMENTALISTAS.md` |
+| Exemplo de micro-negócio para o bloco 5 do vídeo | `marketing/producao/recursos/BANCO_EXEMPLOS_MICRONEGOCIOS.md` |
 | Evidência sobre o público | `pesquisa/README.md` |
 | O que pode e o que não pode ser dito | `marketing/estrategia/LINHA_EDITORIAL.md` |
 | O que o produto é | `produto/README.md` |
@@ -43,6 +46,8 @@ Invocar antes de produzir o artefato correspondente:
 8. Afirmação sobre o público só com fonte em `pesquisa/` (n=19). Sem fonte, hipótese.
 9. Nenhum preço dito em voz alta em vídeo. Só o Básico (R$ 19,90) é cobrável hoje.
 9. Métricas medem compreensão e uso — **nunca o lucro do usuário**.
+10. **Preço atual (12/12/2026):** Básico = R$ 49,90/mês ou R$ 499/ano. Profissional = R$ 79,90 ou R$ 799. Completo = R$ 89,90 ou R$ 899. Verificar em `produto/PRD.md` antes de qualquer conteúdo que mencione preço.
+11. **Tiers de indicadores (12/12/2026):** CAGR 3a = Completo, CAGR 5a = Profissional, Amplitude Anual = Profissional. Nomes na tela: Básico / Profissional / Completo (IA → Completo, Gratuito → Básico desde 11/12/2026).
 
 ## Duas trilhas — não misturar
 

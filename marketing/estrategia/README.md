@@ -11,6 +11,7 @@ qualquer roteiro, passe por aqui.
 | `BRIEFING_ESTRATEGICO.md` | Contexto, promessa, concorrentes, obrigatoriedades | ✅ |
 | `SEO_E_METADADOS.md` | Palavras-chave, título, descrição, tags, thumbnail | ✅ v1 |
 | `ESTRATEGIA_SERIE.md` | Por que série e não vídeos soltos | ✅ |
+| `SERIE_INDICADORES.md` | **Plano da Série dos Indicadores** (66 vídeos, um por indicador): ritual de 9 blocos, ondas, nomenclatura | ✅ v1 — plano, nenhum roteiro escrito |
 | `ESTRATEGIA_100_VIDEOS.md` | As 10 técnicas e a distribuição | ✅ |
 | `KPIS.md` | O que medir e com que meta | ⚠️ metas a revisar |
 
@@ -36,3 +37,8 @@ Este repositório contém **duas** frentes de conteúdo, e elas não são a mesm
 
 Não misture: um vídeo do canal aberto que vira tutorial do app perde o topo de funil;
 uma aula do curso que vira pitch perde a função didática. Ver `../../docs/DECISOES.md`.
+
+**Exceção registrada (D32):** a **Série dos Indicadores** é Trilha A com função de ativação
+(ensina a escolher o que a tela mede). Ela tem numeração própria (`VIDEOS/IND-*`), não
+pertence ao curso, e a regra de não misturar continua válida para os demais vídeos —
+`SERIE_INDICADORES.md` §7.

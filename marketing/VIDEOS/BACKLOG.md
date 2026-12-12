@@ -2,8 +2,12 @@
 
 Status de produção. **Documento vivo** — atualizar conforme os vídeos avançam.
 
-Última atualização: 27/08/2026. Os quatro primeiros passaram por auditoria de
+Última atualização: 10/12/2026. Os quatro primeiros passaram por auditoria de
 conformidade independente e reauditoria (`../../docs/DECISOES.md` D14).
+
+> **A Série dos Indicadores não mora nesta tabela.** São 66 vídeos, um por indicador, com
+> numeração e backlog próprios: `BACKLOG_INDICADORES.md`, plano editorial em
+> `../estrategia/SERIE_INDICADORES.md`. Ela **não consome** os números `01..16` deste backlog.
 
 ---
 
@@ -32,6 +36,7 @@ em um: aula 0 = vídeo 01.
 | 15 | 14 | Acompanhando e revisando a estratégia | B | 7:00 | ❌ | ❌ | ❌ | Backlog |
 | 16 | 15 | Seu plano em uma página | B | 9:00 | ❌ | ❌ | ❌ | Template pronto |
 | 17+ | — | Trilha A pura (canal aberto) | A | var. | ❌ | ❌ | ❌ | Ver abaixo |
+| — | — | **Série dos Indicadores (66 vídeos)** | A (com função de B) | 5:00 + 2:00 | ❌ | ❌ | ❌ | **Backlog próprio:** `BACKLOG_INDICADORES.md` |
 
 **Total da trilha B: 1h56 (116 min).** Os 4 primeiros somam 30 min.
 
@@ -62,6 +67,9 @@ O vídeo 04 promete **uma** coisa do 05: abrir a conta ao vivo mostrando o que r
 dá para configurar. A resposta do Ivan ao teste dos 30% é revelada no próprio vídeo 04
 (B9) — antes ficava devendo, e duas promessas pendentes é uma a mais do que se paga.
 
+⚠️ **A cadeia não se aplica à Série dos Indicadores.** Lá o vídeo é independente de propósito:
+o app entrega o vídeo pelo indicador, não pela ordem publicada. Ver `../estrategia/SERIE_INDICADORES.md` §2.
+
 ⚠️ **O roteiro do 05 depende da P8** (`../../docs/DECISOES.md`): o app hoje só permite
 editar nome. Se a personalização por objetivo/prazo/risco não for construída, o vídeo
 05 é sobre criar conta e conhecer o que existe — não sobre configurar perfil.
@@ -73,6 +81,10 @@ editar nome. Se a personalização por objetivo/prazo/risco não for construída
 Vídeos que não fazem parte do curso e existem para atrair quem ainda não conhece o
 produto. Fonte: `../estrategia/ESTRATEGIA_100_VIDEOS.md` (10 técnicas) e a seção
 "Sequencia de videos" de `../../produto/PERFIL_CRIADOR.md`.
+
+> A **Série dos Indicadores** também é Trilha A, mas tem plano, backlog e numeração próprios:
+> `../estrategia/SERIE_INDICADORES.md` + `BACKLOG_INDICADORES.md`. Os candidatos abaixo não
+> incluem os 66 vídeos da série.
 
 Candidatos já identificados:
 
@@ -97,6 +109,12 @@ VIDEOS/NN-NOME/
 ├── ROTEIRO.md         Técnico, 2 colunas — use a skill `roteiro-video`
 ├── CHECKLIST.md       Preparação, blocos, publicação
 └── NOTAS_EDICAO.md    Só o específico. O geral está em ../../producao/GUIA_EDICAO.md
+```
+
+Vídeos da Série dos Indicadores usam pasta própria e **não** consomem a numeração acima:
+
+```
+VIDEOS/IND-F<família>-<nn>-<NOME_DO_INDICADOR>/   ex.: IND-F1-05-LIQUIDEZ-CORRENTE/
 ```
 
 ## Checklist para abrir um vídeo novo
@@ -129,11 +147,31 @@ VIDEOS/NN-NOME/
 - [ ] Tarefa da aula + autoavaliação + recurso no comentário fixado (se trilha B)
 ```
 
+## Checklist para abrir um vídeo da Série dos Indicadores
+
+Substitui o checklist acima nos vídeos `IND-*` (eles não têm aula, Bloom, CH nem herança de
+gancho):
+
+```markdown
+- [ ] Verbete do indicador conferido contra o app (RITUAIS_INDICADORES_FUNDAMENTALISTAS.md)
+- [ ] Plano lido na tela (Básico / Profissional / Completo) — sem `[a definir]`
+- [ ] Nome do indicador = nome da tela (SERIE_INDICADORES.md §4)
+- [ ] Tipo (A–F) e micro-negócio escolhidos (BANCO_EXEMPLOS_MICRONEGOCIOS.md)
+- [ ] Metas ✔/✘ preenchidas da tabela §5
+- [ ] Skill `roteiro-video` invocada; **9 blocos do ritual §6**, 5 min
+- [ ] Corte de 2 min derivado do mesmo roteiro (nunca nova gravação)
+- [ ] Bloco 8 com disclaimer de não-recomendação
+- [ ] Menção ao app uma vez, no bloco 9
+- [ ] Soma dos blocos = 5:05 (tolerância ±0:15)
+- [ ] Status atualizado em `BACKLOG_INDICADORES.md`
+```
+
 ---
 
 ## Referências
 
 - Estratégia e técnicas — `../estrategia/ESTRATEGIA_100_VIDEOS.md`
+- Série dos Indicadores (plano e backlog) — `../estrategia/SERIE_INDICADORES.md`, `BACKLOG_INDICADORES.md`
 - Linha editorial — `../estrategia/LINHA_EDITORIAL.md`
 - Tom e posicionamento — `../estrategia/POSICIONAMENTO_E_TOM.md`
 - Templates de roteiro — `../producao/ROTEIROS_PADRAO.md`
