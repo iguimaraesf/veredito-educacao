@@ -19,7 +19,7 @@ Educacao, videos, marketing e posicionamento. Sem código de aplicação.
 | Dependência | Tipo | O que fornece | Criticidade |
 |---|---|---|---|
 | Advogado / Compliance (leitura regulatória) | Externo - regulatório | **Consulta pontual**, não credenciamento. Confirmar que "o critério é do usuário, o processo é determinístico" não configura distribuição de análise (ver D29). | Media - risco legal residual, sem travar a publicação |
-| YouTube | Externo - canal | Canal de distribuicao dos videos. Metadados e SEO. | Media - canal principal |
+| YouTube | Externo - canal | Canal de distribuicao dos videos. Metadados e SEO. **A conta ainda não existe:** criar canal, handle, logo, banner e a sessão `Escolha de Carteira` é pré-requisito de qualquer publicação (`marketing/producao/GUIA_CRIACAO_CANAL.md`). | **Alta - trava a publicação do IND-F3-01, já montado** |
 | Pesquisa de publico (n=19) | Interno - evidencia | Única base empírica sobre o publico. Afirmacao sem essa fonte é hipótese. | Media - limita afirmacoes |
 | veredito-front / veredito-api | Interno | Produto que o conteúdo referência. Mencao no máximo 1x por video. | Baixa |
 

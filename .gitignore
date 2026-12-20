@@ -1,5 +1,12 @@
 *.mp4
 *.ogg
-*.png
-*.jpg
 *.log
+*.csv
+
+# Imagens do NightCafe: versionar apenas os .png renomeados
+!marketing/VIDEOS/*/data/*.png
+!marketing/VIDEOS/*/IMAGENS.md
+
+# Temporários do NightCafe (originais e exportação): não versionar
+marketing/VIDEOS/*/data.csv
+marketing/VIDEOS/*/data/*.jpg

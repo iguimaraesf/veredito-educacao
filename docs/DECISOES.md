@@ -1051,8 +1051,8 @@ e skill `roteiro-video`):
 3. "Comparação contra os pares" é definida no próprio bloco: **pares ≠ concorrentes** (empresas
    parecidas, de estrutura de custo parecida).
 
-**Consequência nos dois roteiros:** ROE reescrito como **Ana × Beto** (35% × 5%; armadilha da mesma
-Ana no mesmo ano → `1.000 ÷ 1.000 = 100%`, com o juro de R$ 400 descontado do lucro); Margem
+**Consequência nos dois roteiros:** ROE reescrito como **Catarina × Bruno** (35% × 5%; armadilha da mesma
+Catarina no mesmo ano → `1.000 ÷ 1.000 = 100%`, com o juro de R$ 400 descontado do lucro); Margem
 Operacional reescrita como **Duda × Léo** (30% × 20%; o caso 10% sai do bloco 5 e o 30% → 40% do cacau
 sobrevive só no bloco 7). O aviso "1 ano não é tendência" deixou de ser falado e virou cartela — dizê-lo
 em voz alta reintroduziria "ano" como variável no bloco que acabou de bani-la.
@@ -1110,10 +1110,15 @@ Fonte canônica: `produto/PRD.md` §4.6 e Stripe (`vereditoinvest.com.br`).
 
 ### 5. Apagar `docs/temp/`
 
-**Status:** **Não apagar ainda**. Os 3 arquivos (`00-contexto.md`, `01-liquidez.md`, `02-roi-roic.md`) são drafts
-que precisam ser convertidos para o formato final de 2 colunas antes de qualquer ação. Registrado como
-pendente até que os três roteiros finais existam. Quando todos os 66 verbetes forem escritos no formato
-canônico, `docs/temp/` pode ser movido para `_arquivo/` ou deletado.
+**Status (atualizado 12/12/2026):** reduzido de 3 para 2 arquivos.
+
+| Arquivo | Situação |
+|---|---|
+| `00-contexto.md` | **Apagado.** O conteúdo útil (banco de micro-negócios) já está consolidado em `BANCO_EXEMPLOS_MICRONEGOCIOS.md`; o resto é pré-história do produto (o "app XPTO" de swing-trade). `RASCUNHOS_ORIGINAIS.md`, cópia dele em `marketing/estrategia/`, apagado junto. |
+| `01-liquidez.md` | **Draft vivo.** Falta converter ao formato canônico de 2 colunas quando `IND-F2-01-LIQUIDEZ` entrar na fila de escrita. |
+| `02-roi-roic.md` | **Corrigido sob D35 em 12/12/2026** (5 min + 2 min). Falta converter ao formato de 2 colunas quando `IND-F3-16-ROIC` entrar na fila. |
+
+`docs/temp/` permanece até os roteiros correspondentes existirem; depois vai para `_arquivo/`.
 
 ### 6. Pendências P23/P24 (atualizado)
 
@@ -1133,6 +1138,223 @@ canônico, `docs/temp/` pode ser movido para `_arquivo/` ou deletado.
 
 ---
 
+## D35 — Vídeo educativo não explica o mecanismo do produto. E a calibração de fala era errada.
+
+**Sessão de 12/12/2026.** Duas correções que nasceram da mesma reescrita do
+`../marketing/VIDEOS/IND-F3-01-ROE/ROTEIRO.md`.
+
+### 1. O que o app calcula depois do indicador não é conteúdo de vídeo
+
+**Contradição.** O roteiro v1 do ROE ensinava quatro coisas que o produto faz **depois** de medir o
+indicador: como o valor vira **direção**, como a **convicção** é calculada, contra quem o ativo é
+comparado (**pares** = bolsa → tipo de ativo → indústria → setor) e como a **macroeconomia** entra
+no conjunto. Estavam no bloco 6, como se fossem leitura do indicador.
+
+**Contra manter** — essas quatro coisas são o que diferencia o Veredito de uma planilha de
+indicadores, e explicá-las em vídeo aumenta a percepção de valor do app.
+**Contra revelar** — são exatamente o que um concorrente copia. Um vídeo de 5 min que ensina o
+critério de comparação (indústria antes de setor) e a régua de convicção entrega a especificação
+funcional do produto, para sempre, sem login, indexável no YouTube. E o público do vídeo não precisa
+disso para entender o ROE: ele precisa entender o indicador.
+
+**Decisão:** ensinar **o mecanismo do indicador** (o que mede, como se calcula, quando engana);
+**nunca o mecanismo do produto** (direção, convicção, critério de comparação, camada macro).
+Registrado como tabela canônica em `../marketing/estrategia/SERIE_INDICADORES.md` §6.1, e como
+checklist em `SKILL_NIGHTCAFE_IMAGES.md`. A dúvida que sobra no espectador ("contra o quê?",
+"com o quê combina?") é respondida **no app** — o bloco 9 leva a pessoa até lá.
+
+**Consequência editorial derivada:** a régua falada passa a ser **"abaixo / mediana / acima"**, sem
+nomear o grupo de comparação. O termo **"Lista de Ativos"** sai da fala — não por sigilo, mas porque
+estava **conceitualmente errado**: o indicador entra na **lista de indicadores**; os ativos são
+**ranqueados** por eles. "Irmãos" vira **"indicadores complementares"**.
+
+**Subproduto a vigiar:** `IND-F3-02-MARGEM-OPERACIONAL` foi escrito antes desta decisão e contém
+convicção, pares, abstenção e "Lista de Ativos". **Precisa ser reescrito antes de gravar.**
+
+### 2. A calibração de 150 ppm não previa a duração real
+
+**Contradição.** A banda declarada era 720–790 palavras a 150 ppm ≈ 4:48–5:16. O roteiro do ROE
+tinha **749** palavras — "dentro da banda" — e fechou **6:15** na leitura real.
+
+**Causa.** 150 ppm é leitura corrida. Locução gravada respira, deixa o número do infográfico ser
+lido e segura a cartela de lettering: **~120 ppm efetivos**. A régua de escrita media uma coisa e o
+estúdio produzia outra, e o erro só aparecia depois de gravado.
+
+**Decisão:** banda recalibrada para **520–640 palavras faladas** ≈ **4:20–5:20 reais**, com as duas
+taxas declaradas lado a lado na §6 da série. O roteiro passa a trazer a contagem de palavras **por
+bloco** na tabela de *Timing*, e bloco acima do nominal fecha com linha que só o lettering diz.
+Medir por bloco **antes** de escrever o texto corrido.
+
+**Densidade como decisão editorial, não como sobra de tempo:** o corte veio de conteúdo que o
+público não pediu. O bloco de régua passou de quatro ideias em 45 s para **uma ideia em 20 s**.
+A regra nova é essa: **bloco curto carrega uma ideia, nunca três.** É o que o roteiro precisa
+respeitar para quem assiste em feed, com a atenção disputada.
+
+**Derivada da mesma calibração:** os tempos da tabela de blocos da série deixaram de ser distribuídos
+de cima para baixo e passaram a ser **palavras do bloco ÷ ~120 ppm**, arredondadas a múltiplos de 5 s.
+Com isso, bloco 4 (0:40 → 0:25), bloco 5 (1:05 → 1:15) e bloco 9 (0:25 → 0:50) mudam, e cada roteiro
+passa a trazer a coluna **palavras/60 s** por bloco — a linha que denuncia o bloco que não cabe na boca.
+
+### 3. "Contra o quê o ativo é comparado?" continua sem resposta no vídeo
+
+A pergunta voltou a aparecer na revisão (dizer "dentro da indústria, depois do setor, depois todos os
+ativos do Brasil" resolveria a dúvida do espectador na hora). **Decidido: não entra.** O vídeo mostra a
+**lista ranqueada** e a **posição**; o critério que produziu a posição é exatamente o item da §6.1 que a
+D35 protege. A resposta existe — na documentação do produto (a cascata está registrada acima, na decisão
+da régua setorial) e nos planos pagos — e o bloco 9 é a ponte até ela. Registrar aqui para a pergunta não
+reabrir a cada roteiro. Reforçado na linha editorial do canal: `LINHA_EDITORIAL.md` §2 (o mecanismo do
+produto entra na lista do que o canal **não** fala) e nova pergunta 4 do teste de publicação.
+
+**Arquivos alterados:** `SERIE_INDICADORES.md` (§3 nota, §6 tabela de blocos e calibração, §6.1 nova,
+§6.2 nova, §8 passo de imagens), `IND-F3-01-ROE/ROTEIRO.md` (v2), `IND-F3-01-ROE/IMAGENS.md`,
+`docs/SKILL_NIGHTCAFE_IMAGES.md`, `marketing/estrategia/PROMPT_BASE_NIGHTCAFE.md` (novo),
+`marketing/estrategia/LINHA_EDITORIAL.md`, `marketing/estrategia/README.md`, `CLAUDE.md`, `.gitignore`.
+
+**Status:** ✅ decidido. ❌ `IND-F3-02-MARGEM-OPERACIONAL` ainda não reescrito.
+
+---
+
 ## Pendências que dependem do Ivan
 
 | # | Pergunta | Estado |
+
+---
+
+## D36 — Formato 2 minutos é o padrão definitivo para todos os vídeos da Série dos Indicadores
+
+**Sessão de 12/12/2026.** Após teste com leigo (pessoa que não sabe o que é ROE), o roteiro de 5 min soava como explicação para vender produto. O roteiro de 2 min passa por cima e foca no indicador.
+
+**Decisão:** o **formato 2 minutos (1:40–2:05)** é o padrão definitivo para todos os 66 vídeos da série. O 5 min não será mais produzido como versão canônica.
+
+**Consequências:**
+1. Todos os roteiros passam a ser escritos diretamente no formato 2 min, sem versão 5 min intermediária
+2. O B3 (exemplo) não usa B-roll de impressora 3D - o lettering sobrevive sem
+3. O gancho (B1) não tem armadilha prometida - a armadilha (ROE alto por divida) aparece no B4, sem ser prometida no B1
+4. O B5 é fim seco, sem menção ao app (regra 6 permite uma; aqui são zero)
+
+**Calibração de fala:**
+- Faixa: **150–160 palavras** (75 ppm) para caber em 2 min
+- Silêncio obrigatório: 2-3 s após CADA número
+- Cartela fixa B5: \EDUCAÇÃO · NÃO RECOMENDAÇÃO\ (não falada) 6 s
+
+**Novo paradigma: 'Por objetivo':**
+A partir do ROE, a categorização no front-end passa a ser **Por objetivo** (não apenas por família). O ROE é o primeiro da família Rentabilidade, mas serve para o objetivo de entender **qualidade de gestão** e **apertos financeiros**. Essa distinção ajuda o espectador a escolher o indicador certo para o que ele quer avaliar.
+
+**Nome do personagem:**
+Substituir 'Ana' por alternativa que não crie cacofonia com 'ano'. Usar 'Catarina × Bruno' ou similar.
+
+---
+
+## D37 — O canal abre com uma sessão; a playlist do canal é a sessão, não a família
+
+**Sessão de 20/12/2026.** O `marketing/producao/GUIA_CRIACAO_CANAL_COMPLETO.md` (v1, 24/06/2026)
+prescrevia **6 playlists** (SOU OU NÃO SOU · FUNDAMENTOS · COMO USAR · CASOS REAIS · VIESES ·
+MERCADO) e 13 roteiros de pessoa. Esse guia é anterior a D1 (duas trilhas), D23/D29 (o vídeo nunca
+recomenda, não haverá CNPI), D32 (Série dos Indicadores) e D36 (formato 2 min), e sobreviveu 6
+meses porque o `producao/README.md` o mantinha "como referência". Consequência prática: quem
+abrisse o canal em 2026-12 pelo guia criaria 6 playlists, quatro delas sem vídeo, e uma playlist
+"CASOS REAIS — PETR4/VALE3" que a linha editorial §2 proíbe hoje.
+
+**Decisão:** o canal abre com **uma sessão em produção** e cresce por sessão.
+
+| Sessão | Status | Conteúdo |
+|---|---|---|
+| **`Escolha de Carteira — fundamentalistas`** | **ativa — criar no dia da primeira publicação** | Série dos Indicadores: onda 1 (Básico, 17), depois Profissional (28) e Completo (21) |
+| **`Reversão e Momento — indicadores técnicos`** | planejada — `[A CONFIRMAR]`, criar só quando existir o primeiro vídeo técnico editado | famílias técnicas do app: Tendência · Osciladores e Momentum · Volatilidade · Volume · Estrutura de Preço (Renko) · Sentimento |
+| Vieses e erros | candidata, `[A CONFIRMAR]` | depois das duas sessões de indicadores em produção |
+
+**Por que sessão e não família como unidade do canal:**
+
+1. **A família é grouping do app, não promessa do espectador.** "Rentabilidade" nomeia onde o
+   indicador mora na tela; o que o espectador procura é *o que eu preciso saber para escolher o que
+   medir*. A sessão nomeia a função (montar a própria seleção), a família nomeia a ordem interna.
+2. **Playlist vazia é custo de credibilidade.** Seis playlists das quais quatro não têm vídeo
+   dizem ao visitante que o catálogo é promessa não cumprida. Uma sessão cheia é lida como canal
+   que entrega.
+3. **É o que o app aponta.** A tela entrega o vídeo pelo indicador (D32); um nome de sessão é mais
+   legível como destino do que nove playlists de família ainda em construção.
+
+**Refinamento de D32 (não revogação):** D32 dizia "playlists por família". Passa a valer: **sessão
+= playlist do canal; família = ordem interna da sessão**. Quando a sessão passar de ~15 vídeos
+publicados, abre-se a sub-playlist por família (`Escolha de Carteira · Rentabilidade`, …) e a
+sessão-mãe passa a listar as sub-playlists — decisão a tomar com número, e registrar aqui.
+Roteiros já escritos que dizem "vídeo próprio, na playlist da família" (`IND-F3-02`) leem-se como
+"na sessão Escolha de Carteira": o link da descrição aponta para a sessão.
+
+**O que sai do guia v1, e para onde:**
+
+| Item do v1 | Destino |
+|---|---|
+| 6 playlists | substituídas pelas sessões acima |
+| Roteiros de pessoa (TEA, "por que não vendo curso", "Aposta vs Investimento") | zona cinzenta `LINHA_EDITORIAL.md` §3 — um vídeo "quem é o Veredito Invest" quando houver massa crítica, fora de sessão |
+| CASOS REAIS (PETR4, VALE3) | **excluído**: análise de ativo real como oportunidade é vetada (`LINHA_EDITORIAL.md` §2) |
+| COMO USAR VEREDITO | Trilha B (`plano-de-aulas/`); tutorial de tela no canal é vídeo fora de sessão |
+| Templates de título/descrição/tags | `../estrategia/SEO_E_METADADOS.md` + skill `metadados-youtube` |
+| Cronograma de 12 semanas, métricas | `FUNIL_CONTEUDO.md` + `KPIS.md` |
+| Identidade visual (logo, banner, paleta, tipografia) | **conservada** no novo guia — é o que continua verdade |
+
+**Ação documental:** `GUIA_CRIACAO_CANAL_COMPLETO.md` **excluído** (não arquivado) e substituído por
+`marketing/producao/GUIA_CRIACAO_CANAL.md` v2.0, que abre com "o que o canal é" (calculadora,
+regra inviolável 1, descarga oficial transcrita de `veredito-front/src/lib/produto/definicaoOficial.ts`)
+antes de qualquer configuração de conta. Justificativa de exclusão, não de arquivamento: o v1 não é
+história a consultar — é instrução que ainda seria lida como instrução, e é exatamente o mecanismo
+pelo qual decisão aposentada volta ("cartela aposentada volta por doc antigo", licao de 12/12).
+O `producao/README.md` passa a apontar o alvo novo e registra a exclusão.
+
+**Também registrado:** pacote de publicação do primeiro vídeo criado como artefato por vídeo —
+`marketing/VIDEOS/IND-F3-01-ROE/PUBLICACAO.md` (export 1080×1920, timestamps conferidos contra o
+corte final de 1:48, tags, gates e o que medir em 24 h). O roteiro fecha, o vídeo é editado, e o
+que faltava era o documento do "publicar".
+
+**Correção de 20/12/2026 (noite):** o projeto canônico do corte é `IND-F3-01-ROE/tratamento/IND-F3-01-ROE.mlt`
+(montagem refeita por completo; export `bruto/IND-F3-01-ROE.mp4` saiu dele — save 00:21, export 00:26).
+A pasta `IND-F3-01-ROE-projeto-montado/` (com `Reparado.mlt`, `legendas.srt` de 42 cues) é versão
+intermediária abandonada — **excluída em 20/12/2026** (decisão: apagar; nunca foi versionada; o que
+restava de válido — frases fora do corte, música e final — está em `IND-F3-01-ROE/LEIA-ME.md` e
+`musica/dawn of change.md`); as legendas que vão ao ar são as cues embutidas no mlt de `tratamento/`
+(50 cues, fim 1:42,560), já queimadas e em faixa `mov_text` no export.
+
+**Divergência doc × prática, registrada e não resolvida (20/12/2026):** `GUIA_EDICAO.md` descreve a
+montagem em **CapCut** e a estrutura `GRAVACOES_BRUTAS/ · AUDIO_LIMPO/ · EDICAO/ · PUBLICACAO/`; a
+montagem real do IND-F3-01-ROE foi em **Shotcut** (`.mlt`, pastas `bruto/ · data/ · overlays/ ·
+tratamento/` — a intermediária `IND-F3-01-ROE-projeto-montado/` foi excluída em 20/12/2026 —, com
+legendas queimadas na saída e palco por filtro de opacidade — ver o `LEIA-ME.md` de
+`IND-F3-01-ROE/`). Não se corrige o guia de edição no mesmo movimento
+que se exclui um guia obsoleto: é decisão própria, com custo (o guia tem o passo a passo do CapCut
+em §4). Pendência para decidir com o Ivan: ou o fluxo da série passa a ser Shotcut e o guia é
+reescrito, ou o CapCut continua o padrão e a montagem da série volta a ele.
+
+---
+
+## D38 — O guia do canal passa a declarar propósito (funil de assinaturas), princípio (sem jargão) e passo a passo com arte
+
+**Sessão de 20/12/2026.** O `GUIA_CRIACAO_CANAL.md` v2.0 definia identidade, sessões e abertura,
+mas três verdades do canal não estavam escritas nele: (a) o propósito — o canal é **funil de
+aquisição de assinaturas** do Veredito Invest, com educar primeiro e ser **sincero quando a
+pessoa não está pronta para investir**; (b) "um vídeo por indicador" valendo para **as duas
+séries de hoje** (fundamentalistas e técnicas), que o guia listava em §3 mas não declarava no
+texto da descrição do canal; (c) "sem jargão técnico" como **princípio** da identidade, não
+apenas como frase da descrição. O passo a passo de abertura (antigo §4, 9 passos sem arte) não
+cobre os prompts de geração da arte nem os layouts de família.
+
+**Decisão:** `GUIA_CRIACAO_CANAL.md` v2.1 adiciona:
+
+| Seção | Conteúdo |
+|---|---|
+| §1.1 | Propósito: funil de assinaturas — educar primeiro; sinceridade com quem não está pronto (exemplo canônico: M7/M8, que o app não mede e o vídeo diz em vez de prometer); a conversão é produto (link com UTM), nunca canal |
+| §1.2 | Sem jargão técnico como princípio: fórmula na tela / tradução na fala, termo do nome definido em uma linha, vocabulário do mecanismo do produto veta (§6.1 da série); a identidade do canal obedece o mesmo |
+| §2.2 | Nota: "um vídeo por indicador" vale para as duas séries de hoje (fundamentalistas §3.1, técnicas §3.2) e se estende a cada série nova sem reescrever a descrição |
+| §3 | Nota das duas séries + terceira sessão só depois das duas em produção |
+| §4.1 | **Nova**: arte do canal antes da conta — prompts inline (§2.3 logo, §2.4 banner), prompt base NightCafe repetido para os layouts de thumbnail de família (um por família, nome do indicador na edição, não no prompt), checklist da arte |
+| §4.2–§4.5 | Passos renumerados e abertos: conta (com verificação para capa de Short), sessões, publicação (ROE), 24 h e o gatilho das sub-playlists por família |
+
+**O que não muda:** o conteúdo de cada vídeo continua em `estrategia/` e `VIDEOS/` (regra de
+precedência do guia, intacta); o passo a passo de publicação do ROE continua apontando para
+`VIDEOS/IND-F3-01-ROE/PUBLICACAO.md`; a regra de "uma sessão em produção" de D37 continua
+valendo — §4.3 apenas a torna um checklist numerado. M7/M8 seguem sem vídeo (decisão da
+`SERIE_INDICADORES.md` §5, não desta decisão).
+
+**Referência:** `GUIA_CRIACAO_CANAL.md` v2.1; precedentes: D37 (sessão como unidade do
+canal), D36 (2 min), D35 (mecanismo do produto fora da fala), `FUNIL_CONTEUDO.md`
+(estágio 3, link com UTM), `SEO_E_METADADOS.md` §5 (thumbnail), `PROMPT_BASE_NIGHTCAFE.md`
+(prompt base das artes).

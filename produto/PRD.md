@@ -21,8 +21,9 @@ Contato legal: `legal@vereditoinvest.com.br`.
 ### 1.1 O que o produto É
 
 - Uma ferramenta de leitura e interpretação de indicadores técnicos e fundamentalistas.
-- Um "tradutor" de sinais de mercado para um veredito simples: **COMPRA**, **COMPRA FORTE**,
-  **VENDA** ou **AGUARDAR**.
+- Um "tradutor" de sinais de mercado em um veredito descritivo: **ALERTA FORTE FAVORÁVEL**,
+  **ALERTA FAVORÁVEL**, **AGUARDAR**, **ALERTA DESFAVORÁVEL** ou **ALERTA FORTE DESFAVORÁVEL**.
+  Nenhum rótulo é verbo de ordem — o app informa convergência, não manda comprar ou vender.
 - Uma camada de transparência: todo cálculo (score, totais de carteira, ganho/perda) é
   exibido de forma explícita, nunca apenas o resultado final.
 
@@ -35,11 +36,13 @@ Contato legal: `legal@vereditoinvest.com.br`.
 
 ### 1.3 Princípio central
 
-> O Veredito é ferramenta informacional. Não constitui recomendação de investimento.
-> Abra operações na sua corretora.
+> O Veredito Invest é uma ferramenta informacional, uma calculadora de indicadores técnicos e
+> fundamentalistas de mercado. Não constitui recomendação de investimento nem aconselhamento
+> financeiro. Abra operações na sua corretora.
 
 Este texto é obrigatório, **exatamente como está**, em toda tela de análise (componente
-`<Disclaimer />`).
+`<Disclaimer />`). As três frases vêm de `src/lib/produto/definicaoOficial.ts` e são as mesmas
+em `/onboarding`, `/terms` e `/metodologia`.
 
 ---
 
@@ -171,11 +174,11 @@ flowchart TD
     SCORE --> NEUTRO{Score entre -20 e +20?}
     NEUTRO -->|sim| AGUARDAR[Badge AGUARDAR<br/>oculta o sinal composto]
     NEUTRO -->|não| VARIANTE[Classifica variante]
-    VARIANTE --> BADGE[COMPRA / COMPRA FORTE / VENDA]
+    VARIANTE --> BADGE[ALERTA FAVORÁVEL / ALERTA FORTE FAVORÁVEL /<br/>ALERTA DESFAVORÁVEL / ALERTA FORTE DESFAVORÁVEL]
 ```
 
 - Quando o score cai na faixa neutra (-20 a +20), o sistema exibe apenas o badge
-  "AGUARDAR" em amarelo — não força um veredito de compra ou venda artificial.
+  "AGUARDAR" em amarelo — não força um veredito direcional artificial.
 - Indicadores fora do plano do usuário aparecem com um ícone de cadeado, em vez do score,
   sinalizando que aquele dado é exclusivo de planos superiores.
 - A tela "Análise" lista, sem parâmetro, todos os ativos da carteira com seu veredito;
@@ -323,7 +326,7 @@ performance, comparação com benchmarks como o Ibovespa).
 | RF-02 | O sistema deve permitir adicionar, editar e remover ativos da carteira do usuário. |
 | RF-03 | O sistema deve bloquear a edição de um ativo da carteira para um ticker já presente em outro item do mesmo usuário. |
 | RF-04 | O sistema deve calcular e exibir, por ativo, o total médio investido, o total atual de mercado e o ganho/perda (R$ e %). |
-| RF-05 | O sistema deve calcular um veredito consolidado (COMPRA/COMPRA FORTE/VENDA/AGUARDAR) por ativo, a partir do score técnico médio. |
+| RF-05 | O sistema deve calcular um veredito consolidado (ALERTA FORTE FAVORÁVEL / ALERTA FAVORÁVEL / AGUARDAR / ALERTA DESFAVORÁVEL / ALERTA FORTE DESFAVORÁVEL) por ativo, a partir do score técnico médio. |
 | RF-06 | O sistema deve ocultar o veredito composto quando o score estiver na faixa neutra, exibindo apenas "AGUARDAR". |
 | RF-07 | O sistema deve restringir indicadores e mercados de acordo com o plano de assinatura do usuário. |
 | RF-08 | O sistema deve permitir contratar, consultar e gerenciar (ativar/desativar renovação) uma assinatura. |

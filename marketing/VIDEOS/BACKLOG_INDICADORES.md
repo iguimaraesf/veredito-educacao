@@ -22,9 +22,10 @@ VIDEOS/IND-F<família>-<nn>-<NOME_DO_INDICADOR>/
 `F1..F9` são as famílias do app (a mesma agrupação que a tela mostra — não inventamos
 agrupamento). O `nn` é a ordem **de gravação** dentro da família, não de publicação.
 
-**Legenda de status:** ⚪ não escrito · 🟡 roteiro pronto, a gravar · (gravado e publicado entram
-quando houver). Na coluna "Roteiro": ❌ não escrito · ✅ roteiro completo (ROTEIRO + CHECKLIST +
-NOTAS_EDICAO).
+**Legenda de status:** ⚪ não escrito · 🟡 roteiro pronto, a gravar · 🟠 montado, a publicar ·
+(publicado entra quando houver). Na coluna "Roteiro": ❌ não escrito · ✅ roteiro completo (ROTEIRO + CHECKLIST +
+NOTAS_EDICAO). O pacote de publicação (`PUBLICACAO.md`) fecha o vídeo: export, legendas, metadados,
+sessão do canal e gates antes de publicar.
 
 ---
 
@@ -52,8 +53,8 @@ por último).
 
 | # | Vídeo | Família | Meta atendida | Exemplo recomendado | Roteiro | Status |
 |--:|---|---|---|---|:--:|---|
-| 1 | `IND-F3-01-ROE` | Rentabilidade | M2 qualidade | **impressora 3D (C)** — consumido em **dupla** (Ana × Beto), ver banco §4 | ✅ | 🟡 roteiro pronto, a gravar |
-| 2 | `IND-F3-02-MARGEM-OPERACIONAL` | Rentabilidade | M2 | **bolo de pote na faculdade (B)** — reservado, em **dupla** (Duda × Léo), ver banco §4 | ✅ | 🟡 roteiro pronto, a gravar |
+| 1 | `IND-F3-01-ROE` | Rentabilidade | M2 qualidade | **impressora 3D (C)** — consumido em **dupla** (Catarina × Bruno), ver banco §4 | ✅ | 🟠 **montado (1:48, 19/12)** — pacote de publicação pronto (`IND-F3-01-ROE/PUBLICACAO.md`), a publicar |
+| 2 | `IND-F3-02-MARGEM-OPERACIONAL` | Rentabilidade | M2 | **bolo de pote na faculdade (B)** — reservado, em **dupla** (Duda × Léo), ver banco §4 | ✅ | 🟡 roteiro pronto, a gravar (formato 2 min sob D35) |
 | 3 | `IND-F3-03-MARGEM-BRUTA` | Rentabilidade | M2 | revenda de capinha (A) | ❌ | ⚪ |
 | 4 | `IND-F3-04-MARGEM-LIQUIDA` | Rentabilidade | M2 | marido de aluguel (D) | ❌ | ⚪ |
 | 5 | `IND-F3-05-MARGEM-EBITDA` | Rentabilidade | M2 | transportador com frota própria ou financiada (C) | ❌ | ⚪ |
@@ -115,7 +116,7 @@ por último).
 
 | # | Vídeo | Família | Meta | Exemplo recomendado |
 |--:|---|---|---|---|
-| 46 | `IND-F3-16-ROIC` | Rentabilidade | M2 | food truck metade financiado (C) — **draft em `docs/temp/02-roi-roic.md`, a refundir** |
+| 46 | `IND-F3-16-ROIC` | Rentabilidade | M2 | food truck metade financiado (C) — **draft em `docs/temp/02-roi-roic.md`, corrigido sob D35 em 12/12/2026; falta converter ao formato de 2 colunas** |
 | 47 | `IND-F3-17-INTENSIDADE-DE-CAPITAL-HUMANO` | Rentabilidade | M2 | marido de aluguel que contrata ajudante (D) |
 | 48 | `IND-F5-09-EV-FCF` | Valuation | M4 | comprar o negócio inteiro pagando à vista (C) |
 | 49 | `IND-F5-10-VALOR-INTRINSECO-DCF` | Valuation | M4 | quantos anos de bolo de pote justificam comprar a marca (B) |
@@ -147,8 +148,9 @@ não explicaria o que a nota juntou (é a mesma razão do peso zero das notas na
 
 Mantém o que já está em `../estrategia/FUNIL_CONTEUDO.md` (terça e quinta 18h) e na onda 1:
 intercalar família para não virar lista exaustiva de margens — a cada vídeo de Rentabilidade,
-um de Valuation ou de Endividamento. A playlist é organizada **por família**, então a
-publicação alternada não prejudica quem maratona.
+um de Valuation ou de Endividamento. A sessão do canal (`Escolha de Carteira — fundamentalistas`)
+é organizada **por família**, então a publicação alternada não prejudica quem maratona
+(D37, `../../producao/GUIA_CRIACAO_CANAL.md` §3.1).
 
 ---
 

@@ -5,13 +5,14 @@ qualquer roteiro, passe por aqui.
 
 | Arquivo | Responde | Estado |
 |---|---|---|
-| `LINHA_EDITORIAL.md` | O que o canal fala e o que nunca fala | ✅ v1 |
+| `LINHA_EDITORIAL.md` | O que o canal fala e o que nunca fala | ✅ v1.1 — revisado 12/12/2026 (D35) |
 | `POSICIONAMENTO_E_TOM.md` | Identidade, tom de voz, frases-âncora | ✅ |
 | `FUNIL_CONTEUDO.md` | Curioso → visitante → lead → cliente → fã | ✅ |
 | `BRIEFING_ESTRATEGICO.md` | Contexto, promessa, concorrentes, obrigatoriedades | ✅ |
 | `SEO_E_METADADOS.md` | Palavras-chave, título, descrição, tags, thumbnail | ✅ v1 |
 | `ESTRATEGIA_SERIE.md` | Por que série e não vídeos soltos | ✅ |
-| `SERIE_INDICADORES.md` | **Plano da Série dos Indicadores** (66 vídeos, um por indicador): ritual de 9 blocos, ondas, nomenclatura | ✅ v1 — plano, nenhum roteiro escrito |
+| `SERIE_INDICADORES.md` | **Plano da Série dos Indicadores** (66 vídeos, um por indicador): ritual de 9 blocos, ondas, nomenclatura, termos proibidos (§6.1), calibração de fala | ✅ v1.1 — revisado 12/12/2026 (D35) |
+| `PROMPT_BASE_NIGHTCAFE.md` | Estilo visual canônico das imagens da série (paleta, traço, formato 4:5) | ✅ v1 |
 | `ESTRATEGIA_100_VIDEOS.md` | As 10 técnicas e a distribuição | ✅ |
 | `KPIS.md` | O que medir e com que meta | ⚠️ metas a revisar |
 

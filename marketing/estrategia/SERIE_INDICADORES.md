@@ -3,9 +3,9 @@
 Uma explicação em vídeo por indicador fundamentalista. Nasce do modelo de `docs/temp/`
 (formato) e do catálogo real do app (conteúdo), e é o plano de produção dos 66 vídeos.
 
-**Status: v1 — plano aprovado em 2026-12-10. Roteiros escritos: `IND-F3-01-ROE` e
-`IND-F3-02-MARGEM-OPERACIONAL` (`../VIDEOS/`), ambos a gravar. A escrita segue **um vídeo por
-vez, sob pedido** (o lote é de gravação, não de escrita).**
+**Status: v1.2 — plano aprovado em 2026-12-10; calibração de fala revisada em 2026-12-12 (D35).** Roteiros escritos: `IND-F3-01-ROE` (v2, reescrito sob D35, 153 palavras / 2:00) e `IND-F3-02-MARGEM-OPERACIONAL` (v2, reescrito sob D35, ~160 palavras / 2:00).
+(`../VIDEOS/`), ambos a gravar. A escrita segue **um vídeo por vez, sob pedido** (o lote é de
+gravação, não de escrita).**
 
 > `docs/temp/` é **referência de formato**, não fonte canônica: ele usa "XPTO", "screener",
 > plano `[a definir]` e exemplos de indicadores que não existem no catálogo. O que vale é
@@ -35,7 +35,7 @@ próximo. Esta série **não faz isso**, e a exceção é deliberada:
 | | Série de aulas (trilha B) | Série dos indicadores |
 |---|---|---|
 | Ordem | linear, 0→15 | livre, entrada pelo indicador que a pessoa escolheu |
-| Gancho final | promete o próximo vídeo | nomeia **indicadores irmãos** ("a liquidez seca também tem vídeo aqui na tela") |
+| Gancho final | promete o próximo vídeo | nomeia **indicadores complementares** ("a liquidez seca também tem vídeo aqui na tela") |
 | Continuidade | narrativa | **repetição do ritual** — mesma ordem de blocos em todo vídeo |
 | onde mora a série | playlist do curso | playlist por família + link dentro do app |
 
@@ -63,6 +63,11 @@ canônica, ajustada ao que o produto **tem hoje**:
 | **2** | Ordenar a Lista de Ativos pelos indicadores escolhidos e montar a lista que você acompanha | existe | Sim |
 | **3** | Escolher os indicadores técnicos que disciplinam a entrada e a saída no que você já escolheu — e ver como essa escolha teria se comportado | existe — a tela se chama **Simulação** (`/simulacao`), janela de 1 a 5 anos | Sim, com o limite do próximo bloco |
 | **4** | Ver os sinais do dia e operar na corretora, em ~15 minutos | existe | Sim |
+
+> **Como o fluxo é dito em vídeo** (12/12/2026, D35): os nomes desta tabela são nomes do **produto**,
+> usados aqui para planejar. Na fala do vídeo, os passos 1 e 2 viram **"você escolhe os indicadores.
+> Os ativos aparecem ranqueados por eles."** — sem "Lista de Ativos", sem coluna, sem pontuação.
+> O que a pessoa precisa saber para escolher um indicador cabe nessa frase.
 
 ### O passo 3 existe — mas é técnico, e o vídeo fundamentalista não pode se apropriar dele
 
@@ -156,36 +161,52 @@ Ivan e o que vira marca para quem assiste.
 | 1 | **Gancho** | Uma pergunta do dia a dia que o indicador responde | 0:15 | 0:10 |
 | 2 | **Recap do passo** | Situa o indicador no passo 1 do fluxo (§3) | 0:15 | — corta |
 | 3 | **Ficha** | Nome + família + plano + fórmula em linguagem simples + metas ✔/✘ | 0:45 | 0:25 |
-| 4 | **O que responde** | A pergunta única do indicador, e o que ele não responde | 0:40 | 0:20 |
-| 5 | **Exemplo** | **Dois micro-negócios comparáveis** (mesmo ponto de partida, gestão diferente), com números redondos na tela | 1:05 | 0:30 |
-| 6 | **Como ler** | Faixa / posição entre pares (**pares ≠ concorrentes**) + aviso de setor | 0:45 | — funde no exemplo |
-| 7 | **Quando engana** | Setor em que não vale, número que maquia, por que nunca sozinho | 0:40 | 0:10 |
+| 4 | **O que responde** | A pergunta única do indicador, e o que ele não responde | 0:25 | 0:20 |
+| 5 | **Exemplo** | **Dois micro-negócios comparáveis** (mesmo ponto de partida, gestão diferente), com números redondos na tela | 1:15 | 0:30 |
+| 6 | **Como aparece na tela** | A lista de ativos ranqueada pelo indicador escolhido, e a posição de cada um: **abaixo / mediana / acima** | 0:20 | — funde no exemplo |
+| 7 | **Quando engana** | O número que maquia (dívida, contabilidade, um ano bom) + por que um indicador sozinho não basta | 0:50 | 0:10 |
 | 8 | **Aviso** | "conteúdo educativo, não recomendação de investimento" | 0:10 | texto na tela |
-| 9 | **Fechamento** | Uma frase + Lista de Ativos + indicador irmão pelo nome | 0:25 | 0:20 |
-| | | **Total (soma dos blocos)** | **5:00** | **1:55** |
+| 9 | **Fechamento** | Uma frase + **indicadores complementares** pelo nome + playlist | 0:50 | 0:20 |
+| | | **Total (soma dos blocos)** | **5:05** | **1:55** |
 
-**Regra de corte do 2 min:** perde recap (2), leitura detalhada (6) e detalhamento das falhas
-(7). Nunca cortar gancho (1), exemplo (5) e fechamento (9).
+**Regra de corte do 2 min:** perde recap (2), régua (6) e detalhamento das falhas
+(7). Nunca cortar gancho (1), ficha+fórmula (3), exemplo (5) e fechamento (9).
 
-> **Correção de 10/12/2026:** a tabela declarava total 5:05 / 2:00, mas a **soma dos tempos por
-> bloco é 5:00 / 1:55**. O total passa a ser a soma (é o número que o roteiro precisa bater); a
-> publicação fecha em ~5:05 e ~2:00 com pausas e cartaz, e isso é tolerância de edição, não
-> tempo de bloco. Primeiro roteiro escrito pela tabela (ROE) conferiu a soma:
-> `../VIDEOS/IND-F3-01-ROE/ROTEIRO.md`.
+> **Correção de 10/12/2026:** o total publicado (~5:05 / ~2:00) não é soma de bloco — soma de bloco
+> é o nominal que o roteiro precisa bater; a publicação fecha um pouco acima com pausas e cartaz, e
+> isso é tolerância de edição.
+>
+> **Correção de 12/12/2026 (D35):** os tempos por bloco passaram a ser derivados das **palavras do
+> bloco ÷ ~120 ppm** (a taxa real medida na locução), arredondados a múltiplos de 5 s, e não mais
+> distribuídos de cima para baixo. O que mudou: bloco 4 (0:40 → 0:25, a pergunta única não precisa de
+> 40 s), bloco 5 (1:05 → 1:15, é onde o exemplo carrega os números) e bloco 9 (0:25 → 0:50 — 25 s para
+> três indicadores + fecho forçava o nome deles a ser lido em cima da fala). Conferir no primeiro
+> roteiro reescrito: `../VIDEOS/IND-F3-01-ROE/ROTEIRO.md`, seção *Timing*.
 
 ### Calibração de fala (régua obrigatória, desde 11/12)
 
-- **Banda da série: 720–790 palavras** de texto corrido. A **150 palavras por minuto** isso dá
-  ≈ 4:48–5:16 — dentro da tolerância de publicação. Abaixo de ~700 o vídeo fica curto; acima de
-  ~790 estoura.
+- **Banda da série (recalibrada em 12/12/2026): 520–640 palavras faladas.** Duas taxas, e a
+  confusão entre elas é o que fez o primeiro roteiro parecer estourado:
+
+  | Taxa | O que é | O que mede |
+  |---|---|---|
+  | **150 ppm** | leitura corrida, sem pausa | texto puro — régua de escrita |
+  | **≈120 ppm** | **locução real gravada**: respiração, cartela segurando o lettering, infográfico deixando o número ser lido | o tempo que o vídeo tem na publicação |
+
+  O `IND-F3-01-ROE` v1 media **749 palavras** e fechou **6:15 na leitura real** (≈119 ppm). A banda
+  antiga (720–790 a 150 ppm) estava certa no papel e errada no estúdio. A banda nova — **520–640
+  palavras** ≈ **4:20–5:20 reais** — é a que o roteiro precisa bater.
 - **Medir por bloco, antes de escrever o texto corrido:** escrever as falas do bloco, contar as
-  palavras, converter a 150 ppm e conferir contra o **tempo nominal do bloco**. Quem escreve o texto
-  corrido no fim e só então mede o total descobre o estouro tarde demais.
+  palavras, converter e conferir contra o **tempo nominal do bloco**. Quem escreve o texto corrido no
+  fim e só então mede o total descobre o estouro tarde demais.
 - **Bloco acima do nominal fecha com uma linha que só o lettering diz** (a cartela existe, a fala
   sai). A ordem de corte é declarada no roteiro, e o que nunca sai é a **função** do bloco.
-- Modelo medido nos dois primeiros roteiros: `IND-F3-01-ROE` (**749** palavras ≈ 5:00) e
-  `IND-F3-02-MARGEM-OPERACIONAL` (**754** ≈ 5:01), cada um com a tabela de fala por bloco na seção
-  *Timing* do roteiro.
+- **Modelo de referência:** `IND-F3-01-ROE` v2 (**578 palavras faladas**, nominal **5:05**), com a
+  contagem por bloco na tabela de *Timing* do roteiro — é o modelo a copiar. O v1 do mesmo vídeo
+  (**749 palavras**, nominal 5:00 na tabela, **6:15 na leitura real**) é o contra-exemplo: texto bom,
+  duração errada.
+- **Densidade por bloco** (o que a banda distribui): exemplo (5) e ficha (3) levam ~45% das palavras;
+  gancho (1), régua (6) e aviso (8) somam menos de 15%. Bloco curto tem **uma** ideia, não três.
 
 ### Fixos obrigatórios da ficha (bloco 3)
 
@@ -196,33 +217,70 @@ Ivan e o que vira marca para quem assiste.
 | Plano | Básico / Profissional / Completo — `veredito-api/.../auth/plano.py`. **Sempre dizer o plano**: é a fronteira do vídeo com o produto, e dizer o plano não é oferta |
 | Fórmula | em linguagem simples, **com o nome contábil ao lado em letra menor** |
 | Metas ✔/✘ | da tabela §5 — o ✘ é tão importante quanto o ✔ |
-| Régua | "posição entre os pares do mesmo grupo" é a régua padrão do app; só cite número absoluto quando o indicador tem escala própria (Payout, Altman, Notas 0-100) |
+| Régua | **"abaixo / mediana / acima"** — a régua é o que aparece na tela, sem dizer contra o quê ela compara (ver §6.1); só cite número absoluto quando o indicador tem escala própria (Payout, Altman, Notas 0-100) |
+
+### 6.1 Termos que não entram na fala (segredo do produto)
+
+Registrado em 12/12/2026 (D35). O que o app calcula **depois** do indicador — como o valor vira
+direção, como a convicção é medida, contra quem o ativo é comparado, como o macro entra no
+conjunto — **não é conteúdo de vídeo educativo**. Ensinar o mecanismo do indicador é a série;
+ensinar o mecanismo do produto não é.
+
+| Não dizer | Motivo | Dizer no lugar |
+|---|---|---|
+| **convicção** | é cálculo interno (evidência do dado) | omitir — nem o termo, nem o conceito |
+| **direção** (do indicador) | é transformação interna do valor | omitir; falar **alto / baixo** do indicador, não do ativo |
+| **pares** · **pares de mercado** · a cadeia bolsa→tipo→indústria→setor · "compara com a indústria", "depois com o setor", "com todos os ativos do Brasil" | revela o critério de comparação do app | régua falada: **"abaixo / mediana / acima"**; mostra a **lista ranqueada** sem dizer como ela foi ordenada por dentro |
+| **macroeconomia** · **índices macro** · avaliação conjunta | é camada de decisão do produto | omitir; "cada indicador responde uma pergunta" |
+| **"sem dado ≠ zero"** (abstenção) | é comportamento interno do indicador | omitir do vídeo |
+| **"Lista de Ativos"** como lugar onde o indicador "entra" | conceitualmente errado | **"você escolhe os indicadores. Os ativos aparecem ranqueados por eles."** |
+| **"irmãos"** do indicador | tom de produto | **"indicadores complementares"** |
+| **screener** | termo inglês do app | "a tela" · "os ativos ranqueados" |
+| **"sem número mágico"** | corrigir crença não é função da série | omitir — a régua resolve sem dizer isso |
+
+**Onde a dúvida do espectador é respondida:** "contra o quê?", "quanto vale?", "com o quê
+combina?" — a resposta está no app (planos pagos), não no vídeo. O bloco 9 leva a pessoa até lá.
+
+### 6.2 Postura editorial da série
+
+- **Público:** quem sempre teve medo de renda variável pela complexidade aparente. A função da
+  série é **simplificar o complexo** — não exibir domínio técnico.
+- **Fórmula na tela, tradução na fala.** `LUCRO DO ANO ÷ PATRIMÔNIO LÍQUIDO` aparece grande no
+  infográfico; a fala diz "o lucro do ano dividido pelo dinheiro dos donos que está na empresa".
+  O nome contábil existe **na tela**, não como vocabulário exigido do espectador.
+- **Todo termo técnico do nome do indicador é definido na fala, uma linha, em linguagem comum**
+  (ex.: "patrimônio líquido é quanto os donos colocaram, mais o lucro que foi ficando lá dentro").
+  Definir não é economês; usar o termo sem definir é.
+- **Fluidez acima de completude:** nenhuma pausa explicativa longa entre blocos. Se uma linha não
+  cabe no tempo do bloco, ela sai do áudio e entra no lettering. O espectador não pode ter de
+  voltar o vídeo para acompanhar.
+- **Comparação se mostra, não se defende:** números redondos na tela. Nunca dizer "a comparação é
+  justa", "compare sempre com" — o espectador conclui pelos números.
+- **Números do exemplo são de personagens inventados.** Nunca calcular quanto o espectador
+  renderia.
 
 ### Convenções de linguagem (não negociáveis)
 
 - **favorável / desfavorável** — nunca compra/venda (regra inviolável 1 do `CLAUDE.md`).
-- **"Sem dado" não é zero** — o indicador se abstém; o vídeo precisa dizer isso quando o
-  indicador se abstém por tipo de ativo (FII, BDR, ETF).
-- **"Lista de Ativos", nunca "screener"** (convenção fixa do guia, D27).
+- **indicador alto / baixo**, **ativo ranqueado** — nunca "direção do ativo", nunca "o indicador
+  aponta compra".
 - Menção ao app **uma vez**, no bloco 9, como onde ver o sinal — nunca como oferta.
 - Nenhum número de retorno prometido, nenhum ativo real como oportunidade, nenhum preço.
 - Exemplo de ativo nominal só dentro da zona cinzenta da linha editorial (§3), como exemplo
   de leitura, com aviso explícito.
-- **Estado do indicador, não qualidade da empresa:** convicção mede evidência, direção mede o
-  modelo comparado aos pares.
-- **"Pares" ≠ "concorrentes" — definir no bloco 6.** Par é empresa **parecida, de estrutura de
-  custo parecida** (a régua do app: mesma bolsa → mesmo tipo de ativo → mesma indústria → setor).
-  Concorrente é quem disputa o mesmo cliente, e ele só pode aparecer como **causa** de mudança de
-  custo ou preço, nunca como grupo de comparação. Cartela fixa `PARES ≠ CONCORRENTES`.
+- **Concorrente pode aparecer só como causa** (de mudança de custo ou preço), nunca como grupo de
+  comparação — e o grupo de comparação não é nomeado (§6.1).
 - **O bloco 5 compara dois negócios diferentes, nunca o mesmo negócio em dois anos.** Ver a regra de
   comparabilidade no §4 do `../producao/recursos/BANCO_EXEMPLOS_MICRONEGOCIOS.md`. Mudança de preço de
   mercado (commodity, fornecedor, concorrente que chega) **sai do bloco 5 e vai ao bloco 7**.
-- **Cartela recorrente do bloco 5:** `MEDE O RETORNO · NÃO O MOTIVO` (ROE),
+- **Cartela recorrente do bloco 5:** `MEDE O RETORNO · NÃO O MOTIVO` (retornos),
   `MEDE A FATIA · NÃO O MOTIVO` (margens) — a mesma ideia em toda a série. O caso desfavorável admite
   **duas leituras** na fala: um ano ruim **ou** donos ainda aprendendo o negócio; o indicador não
   distingue as duas, e o vídeo diz isso.
-- **Bloco 2:** dizer que a escolha dos indicadores **define as prioridades** da tela. O subtexto "nem
-  todo indicador serve todo objetivo" não é falado em voz alta.
+- **Bloco 2:** dizer que **você escolhe os indicadores** e os ativos aparecem ranqueados por eles.
+  O subtexto "nem todo indicador serve todo objetivo" não é falado em voz alta.
+- **Bloco 9:** "um indicador sozinho nunca conta a história inteira" + os complementares pelo nome
+  da tela.
 
 ---
 
@@ -237,6 +295,11 @@ registrada**, e a exceção é estreita:
 | Acesso | público, sem login | não substitui as aulas 6–10 do curso |
 | Numberação | pasta própria `VIDEOS/IND-F*` (ver backlog) | não consome os números `01..16` das trilhas existentes |
 | Entrega | YouTube + playlist por família + link na tela do app | não é material de aula (não tem CH, não tem Bloom, não tem avaliação) |
+
+> **Refinamento de 2026-12-20 (D37):** a unidade do canal passou a ser a **sessão** — hoje
+> `Escolha de Carteira — fundamentalistas`, que contém a série inteira. A família continua sendo a
+> **ordem interna** da sessão e a base do layout de thumbnail. Identidade, sessões e passo a passo
+> de abertura do canal: `../producao/GUIA_CRIACAO_CANAL.md`.
 
 **O que a série entrega que a Trilha B não entrega:** o indicador **escolhido pela pessoa**.
 A Trilha B ensina a usar a tela; esta série ensina a escolher **o que** a tela vai medir. Por
@@ -257,8 +320,9 @@ curso **não** pode assumir que a pessoa viu o vídeo do indicador. Cada texto s
 | 3 | Conferir a linha editorial antes de escrever | `LINHA_EDITORIAL.md` + gancho contra `../../pesquisa/concorrentes/README.md` |
 | 4 | Escrever os roteiros de 5 min e 2 min no formato de 2 colunas | skill `roteiro-video` |
 | 5 | Gravar **os dois na mesma sessão** (o 2 min é corte do 5 min, não nova gravação) | `../producao/GUIA_EDICAO.md` |
-| 6 | Thumbnail no padrão da família + título e descrição SEO | `SEO_E_METADADOS.md` + skill `metadados-youtube` |
-| 7 | Publicar e registrar o status no backlog | `../VIDEOS/BACKLOG_INDICADORES.md` |
+| 6 | Gerar as imagens do vídeo e processar a exportação | prompt base `PROMPT_BASE_NIGHTCAFE.md` + skill `SKILL_NIGHTCAFE_IMAGES.md` (`../../docs/`) → `VIDEOS/{IND-CODE}/data/*.png` + `IMAGENS.md` |
+| 7 | Thumbnail no padrão da família + título e descrição SEO | `SEO_E_METADADOS.md` + skill `metadados-youtube` |
+| 8 | Publicar e registrar o status no backlog | `../VIDEOS/BACKLOG_INDICADORES.md` |
 
 **Regra de gravação em lote:** gravar por família, não por ordem de publicação. Uma sessão por
 família fecha de 3 a 8 indicadores seguidos, cada um com os dois cortes — é o que faz 66 vídeos

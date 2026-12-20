@@ -373,23 +373,24 @@ Paid Subscriber
 
 | Campo | Valor |
 |---|---|
-| **Data da revisao** | 2026-12-05 |
-| **Estado** | Ativo |
+| **Data da revisao** | 2026-12-20 |
+| **Estado** | Ativo — branch `feature/roe` |
 | **Versão** | v1.0 (documental) |
-| **Ultima atividade datada** | 2026-12-05 — commit de documentação pendente: Referência Global no CLAUDE.md (lições 2026-11-04) + seção Próximos Passos no PRD (auditoria 2026-09-17) |
-| **Próximo marco** | Validação de cobrança (Opção 2 Business Case — 5 pagantes desconhecidos em 90 dias) |
+| **Ultima atividade datada** | 2026-12-20 — pacote de publicação do IND-F3-01-ROE (`PUBLICACAO.md`, artefato novo por vídeo) + reescrita do guia do canal em sessões (D37, guia v2.0); commit `9d7df5f` versionou a estrutura do projeto; tree ainda sujo (arquivos do pacote de publicação do ROE, ver meeting) |
+| **Próximo marco** | Publicar IND-F3-01-ROE (QA de legendas + canal no YouTube) e validar cobrança (Opção 2 Business Case — 5 pagantes desconhecidos em 90 dias) |
 
 ### Riscos & Bloqueadores
 
 - 🔴 **CRITICO** — Credenciamento CNPI sem definicao juridica. Enquanto não houver, conteúdo que analisa ativo específico não pode ser publicado. Bloqueia o roadmap inteiro de conteúdo. Responsável: jurídico externo. **Sem data-alvo definida** (só após abr/2027 por conflito Santander).
+- 🟠 **ALTO** — Publicação do IND-F3-01-ROE (já montado) bloqueada por: (a) QA das legendas (cue 14 "Veridito", cues 33–35 truncadas, cue 38 "pegou a emprestado"); (b) canal/handle/playlist no YouTube (Ivan — criticidade Alta em `stakeholders.md`). Sem (b), o vídeo não sai.
 - 🟡 **MEDIO** — A secao 7 (Unit Economics) deste PRD contem erros já identificados (MRR 5x superestimado). Não usar esses números — ver aviso no topo do arquivo.
 - 🟢 **RESOLVIDO** — Projeto versionado em git (`git init` + primeiro commit em 57ffe67). Histórico rastreável ativo.
 
 ### Próximos Passos
 
-> Preenchido no `end-day-closure` de 2026-12-05.
+> Preenchido no `end-day-closure` de 2026-12-20.
 
-- **Imediato:** Commit das mudanças pendentes (`git add CLAUDE.md docs/PRD.md && git commit -F commitme.log`); gravar os 4 vídeos roteirizados; resolver R1 (liberar teste real no plano gratuito)
+- **Imediato:** (1) QA das legendas do ROE (corrigir cue 14 / 33–35 / 38, reexportar bruto e regenerar `tratamento/legendas.srt`); (2) canal/handle/playlist no YouTube (Ivan, crítica); (3) capa do ROE (descargo? layout da família?); (4) commit do pacote de publicação ainda sujo no tree (`PUBLICACAO.md`, `LEIA-ME.md`, `tratamento/`, `overlays/`, `musica/`, rename `bancada-impressora-catarina.png`)
 - **Curto prazo (90 dias):** Aplicar gate da Opção 2 — ≥5 assinantes pagantes desconhecidos, ≥1 via conteúdo, 0 churn no 1º mês; se passar, liberar 90h da trilha B completa
 - **Dependências:** Credenciamento CNPI (jurídico externo, sem data); redução custo contabilidade R$ 180/mês (confirmar com contadora); Brapi — mapear alternativa antes de ter cliente pagante (R7)
 
@@ -398,6 +399,6 @@ Paid Subscriber
 | Preciso de… | Arquivo |
 |---|---|
 | O que mudou ao longo do tempo | [`docs/HISTORICO.md`](HISTORICO.md) |
-| O detalhe da ultima sessão de trabalho | [`meetings/2026-12-05_session.md`](../meetings/2026-12-05_session.md) |
+| O detalhe da ultima sessão de trabalho | [`meetings/2026-12-20_session.md`](../meetings/2026-12-20_session.md) |
 | O que depende de terceiros | [`stakeholders.md`](../stakeholders.md) |
 | Como implementar | `CLAUDE.md` |

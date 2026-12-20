@@ -9,6 +9,127 @@ Linha do tempo do projeto. Entrada mais recente no topo.
 
 ---
 
+## 2026-12-20 - sessão: pacote de publicação do ROE + canal por sessões (D37)
+
+### O que foi feito
+
+1. **`marketing/VIDEOS/IND-F3-01-ROE/PUBLICACAO.md`** (novo): pacote de publicação do primeiro
+   vídeo da série — export (1080×1920, 30 fps, projeto `IND-F3-01-ROE/tratamento/IND-F3-01-ROE.mlt`,
+   1:48; save do mlt às 00:21, export `bruto/IND-F3-01-ROE.mp4` às 00:26), timestamps conferidos
+   contra a legenda embutida no mlt (50 cues, fim 1:42,560), tags, disclaimer transcrito da
+   descarga oficial do produto, atribuição da música, gates antes de publicar e o que medir em 24 h.
+   A pasta `IND-F3-01-ROE-projeto-montado/` (Reparado.mlt + `legendas.srt` de 42 cues) é versão
+   intermediária, superada pela remontagem em `tratamento/` (pasta excluída em 20/12/2026; conteúdo
+   válido em `IND-F3-01-ROE/LEIA-ME.md` e `musica/dawn of change.md`).
+   Ficha conferida contra o front: `nomesIndicadores.ts` → `Retorno sobre Patrimônio Líquido (ROE)`,
+   família **Rentabilidade**, plano **Básico** (`dados.ts`). Contagem: 167 palavras (banda 140-180) ✅.
+
+2. **`marketing/producao/GUIA_CRIACAO_CANAL.md` v2.0** (novo, substitui o guia v1): identidade do
+   canal (nome, handle, descrição com a descarga oficial transcrita, logo, banner, paleta,
+   tipografia), estrutura por **sessões**, passo a passo de abertura em 2 dias e as 10 regras
+   permanentes.
+
+3. **`GUIA_CRIACAO_CANAL_COMPLETO.md` excluído** (v1, 24/06/2026, ~45 KB). As 6 playlists e os 13
+   roteiros de pessoa estavam em contradição com D1/D23/D29/D32/D36; a playlist "CASOS REAIS —
+   PETR4/VALE3" era explicitamente vetada pela linha editorial §2.
+
+4. **Registro de D37** (`docs/DECISOES.md`): o canal abre com **uma sessão em produção** —
+   `Escolha de Carteira — fundamentalistas` (Série dos Indicadores, onda 1 → 3); a sessão de
+   técnicos, `Reversão e Momento`, fica planejada `[A CONFIRMAR]` e só é criada quando existir o
+   primeiro vídeo técnico editado. Refinamento de D32: sessão = playlist do canal; família = ordem
+   interna da sessão (sub-playlist por família só depois de ~15 vídeos publicados).
+
+5. **Sincronização:** `producao/README.md` (tabela, fluxo por vídeo com a etapa `PUBLICACAO.md`,
+   Shotcut no lugar de CapCut, nota de exclusao do v1); `SERIE_INDICADORES.md` §7 (nota D37);
+   `VIDEOS/BACKLOG_INDICADORES.md` (novo status 🟠 montado a publicar, legenda de status, ordem de
+   publicação lida pela sessão); `IND-F3-01-ROE/ROTEIRO.md` (campos "Sessão do canal" e "Publicação").
+
+### Pendências
+
+- **Ação do Ivan (fora deste repo):** criar o canal (logo, banner, handle, "Sobre") e a playlist
+  `Escolha de Carteira — fundamentalistas`, depois publicar o ROE seguindo o `PUBLICACAO.md`.
+- `[A CONFIRMAR]` nome e corte de famílias da sessão `Reversão e Momento` — decidir depois dos 5
+  primeiros vídeos da onda 1 e registrar em `docs/DECISOES.md`.
+- `IND-F3-02-MARGEM-OPERACIONAL` ainda diz "playlist da família" no bloco 9 e na descrição: ler como
+  sessão `Escolha de Carteira` quando o vídeo chegar à publicação.
+- Próximo roteiro a escrever sob D35: `IND-F3-03-MARGEM-BRUTA`.
+- **QA de legendas (bloqueia publicação):** as cues embutidas em `tratamento/IND-F3-01-ROE.mlt`
+  (que estão queimadas + `mov_text` no export) têm erros — cue 14 "Veridito Invest"
+  (0:21,9–0:23,5), cues 33–35 "O ROE mede o retorno / motivo desse retorno vai se tornar
+  notícias." (1:01,6–1:08,6, frase truncada; o roteiro diz "pode estar nas notícias") e cue 38
+  "pegou a emprestado" (1:13,6–1:15,0). **Decidido em 20/12/2026: corrigir e reexportar** —
+  corrigir no painel de Legendas do Shotcut, reexportar o bruto e regenerar
+  `tratamento/legendas.srt` (`tools/export_mlt_srt.py`).
+- **Divergência doc × prática a decidir:** `GUIA_EDICAO.md` §4 manda montar em CapCut e estrutura
+  `GRAVACOES_BRUTAS/AUDIO_LIMPO/EDICAO/PUBLICACAO/`; a montagem do ROE foi em Shotcut (`.mlt`,
+  `IND-F3-01-ROE/{bruto,overlays,tratamento,musica}/` — projeto canônico em `tratamento/`).
+  Registrar a decisão em D37 quando for tomada — não se reescreve o guia de edição junto da
+  exclusão deste guia.
+
+### Lições da sessão
+
+- **Doc que instrui e não história é o que reintroduz decisão extinta.** O guia v1 sobrevivia como
+  "referência" e era instrução literal: quem o abrisse hoje criaria 4 playlists vazias e uma de
+  análise de ativo real. Exclusão, não arquivamento, com o destino de cada item registrado em D37.
+- **O pacote de publicação é um artefato, e faltava.** Roteiro + checklist + notas de edição fecham
+  o vídeo até a montagem; o "publicar" (export, legenda, timestamps do corte final, tags, gates,
+  sessão) não tinha lugar. `PUBLICACAO.md` passa a existir em todo vídeo da série.
+- **Timestamps se conferem contra o corte final, não contra o roteiro nominal.** O ROE fecha em 1:48
+  (nominal 2:00): os stamps do pacote vêm da legenda real (`legendas.srt`), não da tabela de blocos.
+
+---
+
+## 2026-12-12 - sessão: D35 aplicado à série + commit editorial
+
+### O que foi feito
+
+1. **IND-F3-01-ROE (já concluído):**
+   - ROTEIRO.md: v2 — 578 palavras / 5:05, segredos removidos, fórmula na tela + tradução
+   - NOTAS_EDICAO.md: reconciliado com v2
+   - CHECKLIST.md: atualizado para 5:05, avisos "Não produzir" para cartelas aposentadas
+   - 16 PNGs renomeados em `data/`, JPGs e CSV excluídos
+
+2. **IND-F3-02-MARGEM-OPERACIONAL (reescritura sob D35):**
+   - ROTEIRO.md: v2 — 620 palavras / 5:10 nominal, sem convicção, pares, abstenção, "lista de
+     ativos", "sem número mágico", "a comparação é justa" (o v1 media 755 palavras / 6:18)
+   - CHECKLIST.md: atualizado com teste de 4 perguntas e tabela de cartelas aposentadas
+   - NOTAS_EDICAO.md: reescrito — timing recalibrado, infográficos e corte de 1:45
+   - Título: **Margem Operacional: o que sobra antes de juros e impostos** (55 car.)
+
+3. **`marketing/estrategia/PROMPT_BASE_NIGHTCAFE.md`:** criado como base global de prompts visuais
+   da série
+
+4. **Rascunhos obsoletos excluídos:** `docs/temp/00-contexto.md` e
+   `marketing/estrategia/RASCUNHOS_ORIGINAIS.md` — o conteúdo (perfil do criador e contexto antigo
+   do "app XPTO" de swing-trade) é pré-história do produto e não orienta mais nada
+
+5. **docs/SKILL_NIGHTCAFE_IMAGES.md:** workflow completo de processamento das imagens do NightCafe
+
+6. **tools/count_indicator_words.py:** mede palavras faladas por bloco no roteiro canônico (2
+   colunas) e em rascunho, e deriva a duração a ~120 ppm com teto de 130 ppm por bloco
+
+### Decisões D35 aplicadas
+
+- **Convicção removida**: não existe no vídeo em nenhum momento
+- **Pares reformulados**: régua diz apenas "abaixo / mediana / acima"
+- **Cartelas aposentadas** (D35, `docs/DECISOES.md`): `SEM NÚMERO MÁGICO`, `INDÚSTRIA→SETOR→BOLSA`, `PARES≠CONCORRENTES`, `SEM DADO≠ZERO`, `CONVICÇÃO`, `LISTA DE ATIVOS`, `A COMPARAÇÃO É JUSTA`
+- **Indicadores complementares**: "irmãos" deixa de ser usado; o termo é **indicadores complementares**
+
+### Pendências
+
+- `docs/temp/02-roi-roic.md` corrigido sob D35 em 12/12/2026 (v5 min + v2 min) — falta converter ao
+  formato canônico de 2 colunas quando o ROIC entrar na fila de escrita
+- Exemplos já registrados no §4 do `BANCO_EXEMPLOS_MICRONEGOCIOS.md`: ROE (impressora 3D, Catarina × Bruno)
+  e Margem Operacional (bolo de pote, Duda × Léo), ambos sob D35
+- Próximo roteiro a escrever sob D35: `IND-F3-03-MARGEM-BRUTA`
+- O corte dos arquivos de exportação do Telegram (`pesquisa/exports-telegram/*/images|photos`) é do
+  usuário, fora deste commit
+- **Formato curto de 2 min:** testado com pessoa que não conhece ROE. O vídeo de 5 min tinha 150+
+  palavras e soava "explicação para vender produto". Criado `ROTEIRO_2MIN.md` como teste. Se a
+  reação for positiva, D36: padronizar 2 min para todos os 66 vídeos; se não, descartar.
+
+---
+
 ## 2026-12-11 - sessão: cinco correções editoriais nos dois roteiros escritos (Ivan)
 
 - **Correções pedidas e aplicadas** em `IND-F3-01-ROE` e `IND-F3-02-MARGEM-OPERACIONAL`:
@@ -33,9 +154,9 @@ Linha do tempo do projeto. Entrada mais recente no topo.
   e passa ao bloco 7**, falada como mercado. Bloco 5 compara gestão; bloco 7 compara sorte de preço.
   Registrada em `BANCO_EXEMPLOS_MICRONEGOCIOS.md` §4.
 - **Exemplos reescritos em dupla:**
-  - **ROE:** Ana e Beto, mesma impressora 3D, mesmos R$ 4.000 dos donos. Ana organiza a venda antes de
-    comprar → lucro R$ 1.400 → **35%**; Beto compra primeiro, anúncio que não converte → lucro R$ 200
-    → **5%**. A armadilha passa a ser **a mesma Ana, no mesmo ano**: R$ 1.000 do bolso + R$ 3.000 do
+  - **ROE:** Catarina e Bruno, mesma impressora 3D, mesmos R$ 4.000 dos donos. Catarina organiza a venda antes de
+    comprar → lucro R$ 1.400 → **35%**; Bruno compra primeiro, anúncio que não converte → lucro R$ 200
+    → **5%**. A armadilha passa a ser **a mesma Catarina, no mesmo ano**: R$ 1.000 do bolso + R$ 3.000 do
     banco, entra o juro de R$ 400, lucro vai a R$ 1.000 e o ROE sobe a **100%** (`1.000 ÷ 1.000`). A
     conta falsa (1.400 ÷ 1.000 = 140%) está nomeada no roteiro como a aritmética a evitar. O aviso
     "1 ano não é tendência" deixou de ser falado e virou **cartela muda** no B7 — falá-lo reintroduziria

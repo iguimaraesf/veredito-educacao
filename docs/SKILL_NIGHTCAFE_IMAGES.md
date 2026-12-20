@@ -2,101 +2,193 @@
 
 ## Propósito
 
-Processar exportações do NightCafe Studio para uso em roteiros de vídeo. Converte `data.csv` em:
-1. Tabela markdown (`IMAGENS.md`) com metadados
-2. Arquivos de imagem com nomes descritivos
+Processar exportações do NightCafe Studio para uso em roteiros de vídeo da Série dos Indicadores.
 
-## Uso
+Converte `data.csv` em:
+1. Tabela markdown (`IMAGENS.md`) com mapeamento imagem × bloco do roteiro
+2. Arquivos de imagem `.png` com nomes descritivos em kebab-case
 
-```bash
-cd marketing/VIDEOS/IND-F3-01-ROE/data
-python process_images.py --csv data.csv --output-dir .
-```
+**O `data.csv` e os `.jpg` originais são descartados após a conversão.**
 
-## Opções
+---
 
-| Opção | Padrão | Descrição |
-|-------|--------|-------------|
-| `--csv` | `data.csv` | Caminho para o arquivo export CSV |
-| `--output-dir` | `.` | Diretório de saída para imagens |
-| `--dry-run` | off | Apenas simular, não copiar arquivos |
-
-## Estrutura de Pastas Esperada
+## Workflow
 
 ```
-VIDEOS/IND-F3-01-ROE/
-├── ROTEIRO.md
-├── NOTAS_EDICAO.md
-├── CHECKLIST.md
-└── data/
-    ├── data.csv              # Export do NightCafe
-    ├── process_images.py     # Este script
-    ├── IMAGENS.md            # Tabela gerada
-    └── *.png                 # Imagens renomeadas
+1. Gerar imagens no NightCafe (prompt base em PROMPT_BASE_NIGHTCAFE.md)
+2. Exportar data.csv + images
+3. Colocar data.csv na pasta data/ do vídeo
+4. Copiar imagens .jpg para data/
+5. Renomear imagens com nomes descritivos
+6. Criar IMAGENS.md no nível do vídeo (não dentro de data/)
+7. Adicionar coluna "Imagem" em cada bloco do ROTEIRO.md
+8. git add data/*.png IMAGENS.md
+9. Limpar: rm data.csv, rm data/*.jpg
 ```
 
-## Prompt Base (NightCafe)
+---
 
-Copie este prompt no início de todo prompt no NightCafe:
+## Prompt Base
+
+Ver `marketing/estrategia/PROMPT_BASE_NIGHTCAFE.md`.
 
 ```
 minimalist flat cartoon illustration, thick uniform navy outlines (#1F2A37), flat solid fills, no gradients, no texture, single flat offset shadow, limited palette of five colors max (off-white #F5F3EE, navy #1F2A37, gold #D4AF37, blue #2563EB, warm grey #D8D5CE), simple geometric shapes with rounded corners, one clear focal object, generous empty space, centered composition, 4:5 portrait, no text.
 ```
 
-## Mapeamento Padrão de Nomes
+---
 
-| ID (8 chars) | Nome do Arquivo | Uso no Roteiro |
-|--------------|-----------------|----------------|
-| `0sVLVh78` | `card-ficha-branco.png` | Título do vídeo |
-| `7VTE35H` | `barra-tendencia.png` | Comparação ROI × renda fixa |
-| `9Wajor4j` | `bancada-impressora-ana.png` | Exemplo Ana |
-| `Eq5oGvh1` | `bloco-diferenca.png` | Bloco da armadilha |
-| `HBxh97c3` | `mao-escolhendo-cartao.png` | Gancho inicial |
-| `LtOQHLfG` | `moeda-dobrar.png` | Moeda caindo/turbinando |
-| `aAemJhe` | `placas-iguais.png` | Placas ✔/✘ da ficha |
-| `oDAvbn4` | `padrao-diamantes.png` | Padrão de fundo |
-| `rmbY3v4` | `engrenagens.png` | Indicador/processo |
-| `sfgdFk0` | `alavanca-pesar.png` | Alavancagem |
-| `GkcVMIQ` | `moeda-trapando.png` | Dívida inflando ROE |
-| `NIzUjHt` | `selo-livro.png` | Selo de qualidade |
-| `OAqJxqM` | `impressora-3d.png` | Imagem principal |
-| `cNXGeCI` | `painel-dados.png` | Painel de dados |
-| `fmRm5Kn` | `caixa-cash.png` | Caixa de caixa |
-| `rLnb9D9` | `icones-indicadores.png` | Ícones dos irmãos |
+## Convenção de nomes
+
+| Regra | Exemplo | Motivo |
+|-------|---------|--------|
+| kebab-case, tudo minúsculo | `card-ficha-branco.png` | Legível em qualquer SO |
+| Descreve o que aparece na imagem | `moeda-trapando.png` | Localiza a cena sem abrir o arquivo |
+| 1 arquivo = 1 conceito | `alavanca-pesar.png` | Não usar `image01.png` |
+| Sufixo `.png` (converter de `.jpg`) | `barra-tendencia.png` | Permite versionar no GitHub |
+
+---
+
+## Regras editoriais que este checklist cobra
+
+**Fonte canônica:** `marketing/estrategia/SERIE_INDICADORES.md` §6.1 (termos que não entram na
+fala) e §6.2 (postura editorial). Decisão registrada em `DECISOES.md` D35 (12/12/2026).
+
+Esta skill **não duplica** a tabela — ela é o lugar onde a tabela vira conferência prática, porque
+é aqui que o roteiro fecha com as imagens. Se a tabela mudar, mude na série e não aqui.
+
+| Conferência | O que olhar no roteiro escrito |
+|---|---|
+| Fórmula | `X ÷ Y` aparece **como infográfico** na coluna Vídeo do bloco 3, e a fala traduz |
+| Termo técnico do nome | definido em **uma linha** de fala (ex.: patrimônio líquido) |
+| Segredos do produto | nenhum dos termos da §6.1 na coluna Áudio: convicção, direção, pares, macro, abstenção, "Lista de Ativos", "irmãos", screener, "número mágico" |
+| Régua do bloco 6 | só **"abaixo / mediana / acima"** — e isso é o que `barra-tendencia.png` sustenta visualmente |
+| Contagem de fala | **520–640 palavras faladas** no total, medida **por bloco** antes de fechar o texto corrido (150 ppm = régua de escrita; ~120 ppm = locução real) |
+| Densidade | bloco curto carrega **uma** ideia; a segunda ideia vira cartela de lettering |
+| Imagem por bloco | todo bloco declara sua imagem em negrito, e cada arquivo tem bloco atribuído no `IMAGENS.md` |
+
+---
+
+## IMAGENS.md — template
+
+```markdown
+# Imagens do Vídeo — {IND-CODE} {INDICADOR}
+
+## Prompt Base
+
+Ver `../../estrategia/PROMPT_BASE_NIGHTCAFE.md`.
+
+---
+
+## Tabela de Imagens
+
+| Arquivo | Descrição | Bloco do roteiro |
+|---------|-----------|------------------|
+| `arquivo.png` | Descrição visual | **Bn** — Nome do bloco |
+
+---
+
+## Mapeamento por bloco
+
+```
+B1  →  arquivo1.png + arquivo2.png
+B3  →  arquivo3.png → arquivo4.png
+...
+```
+
+---
+
+## Limpeza pós-processamento
+
+```bash
+cd marketing/VIDEOS/{IND-CODE}/data
+rm *.jpg *.csv
+```
+```
+
+---
+
+## Mapeamento do vídeo ROE (referência para novos vídeos)
+
+| Arquivo | Bloco |
+|---------|-------|
+| `mao-escolhendo-cartao.png` | B1 |
+| `card-ficha-branco.png` | B1, B3 |
+| `selo-livro.png` | B3 |
+| `placas-iguais.png` | B3 |
+| `padrao-diamantes.png` | B4 |
+| `impressora-3d.png` | B5 |
+| `bancada-impressora-catarina.png` | B5 |
+| `barra-tendencia.png` | B6 |
+| `alavanca-pesar.png` | B7 |
+| `moeda-dobrar.png` | B7 |
+| `moeda-trapando.png` | B7 |
+| `bloco-diferenca.png` | Suporte |
+| `caixa-cash.png` | Suporte |
+| `painel-dados.png` | Suporte |
+| `engrenagens.png` | Suporte |
+| `icones-indicadores.png` | B9 |
+
+---
 
 ## Configurando Git para Versionamento
 
-O `.gitignore` deve ter estas exceções:
+O `.gitignore` na raiz do repo:
 
 ```gitignore
 *.mp4
 *.ogg
 *.log
+*.csv
 
-# Imagens do NightCafe - versionar separadamente por pasta
+# Imagens do NightCafe: versionar apenas os .png renomeados
 !marketing/VIDEOS/*/data/*.png
-!marketing/VIDEOS/*/data/*.jpg
 !marketing/VIDEOS/*/IMAGENS.md
 
-# Arquivos temporários do NightCafe (não versionar)
+# Temporários do NightCafe (originais e exportação): não versionar
 marketing/VIDEOS/*/data.csv
+marketing/VIDEOS/*/data/*.jpg
 ```
 
-## Passos Posteriores
+**Verificar com:**
+```bash
+git check-ignore -v marketing/VIDEOS/{IND-CODE}/data/{arquivo}.png
+# → deve retornar o padrão !marketing/VIDEOS/*/data/*.png
+```
 
-1. Adicionar imagens ao commit: `git add marketing/VIDEOS/IND-F3-01-ROE/data/*.png`
-2. Atualizar `.gitignore` se nova pasta
-3. Atualizar `ROTEIRO.md` com referências às imagens
+---
 
-## Reutilização em Outros Indicadores
+## Checklist por vídeo
 
-Copie a pasta `data/` e ajuste:
-1. Atualize `ID_TO_FILENAME` em `process_images.py` conforme os novos prompts
-2. Gere novo `IMAGENS.md`
-3. Commit as novas imagens
+**Imagens**
+- [ ] `data.csv` e `data/*.jpg` gerados pelo NightCafe
+- [ ] Imagens renomeadas em kebab-case dentro de `data/`
+- [ ] `IMAGENS.md` criado no nível do vídeo
+- [ ] Coluna "Imagem" adicionada em cada bloco do ROTEIRO.md
+- [ ] `git add data/*.png IMAGENS.md` (sem `.jpg`, sem `.csv`)
+- [ ] Commit feito
+- [ ] `rm data/*.jpg data.csv` (limpeza local)
+- [ ] `git status` mostra apenas `.png` e `.md` no staging
+
+**Roteiro (o que a tabela §6.1/§6.2 da série cobra na prática)**
+- [ ] Fórmula técnica aparece **na tela** (infográfico), não só falada
+- [ ] Fala traduz a fórmula em linguagem do dia a dia
+- [ ] Definição de termos técnicos do nome do indicador (ex.: "patrimônio líquido") é falada, não pulada
+- [ ] Nenhum uso de **"convicção"**
+- [ ] Nenhum uso de **"direção"** (do indicador)
+- [ ] Nenhum uso de **"pares"** — régua diz só "abaixo / mediana / acima"
+- [ ] Nenhuma menção a **"sem dado ≠ 0"** (abstenção)
+- [ ] Nenhuma menção a **macroeconomia**
+- [ ] Nenhuma menção a **"Lista de Ativos"** — usar "você escolhe indicadores, ativos se ranqueiam"
+- [ ] **"Indicadores complementares"** (não "irmãos")
+- [ ] Numeração dos blocos com imagem associada
+- [ ] Contagem de fala por bloco antes de fechar: **520–640 palavras** no total
+
+---
 
 ## Referências
 
-- ROTEIRO.md: Estrutura de roteiro oficial
-- LINHA_EDITORIAL.md: Diretrizes de conteúdo
-- SERIE_INDICADORES.md: Padrões da série
+- `marketing/estrategia/SERIE_INDICADORES.md` §6 — ritual de 9 blocos · §6.1 — termos proibidos · §6.2 — postura editorial
+- `marketing/estrategia/PROMPT_BASE_NIGHTCAFE.md` — prompt visual da série
+- `docs/DECISOES.md` D35 — por que os termos saíram da fala e por que a calibração mudou
+- `docs/SKILL_NIGHTCAFE_IMAGES.md` — este arquivo

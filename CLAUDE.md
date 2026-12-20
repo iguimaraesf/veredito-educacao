@@ -16,7 +16,9 @@ Produto técnico: ver `CLAUDE.md` de veredito-api / veredito-front / veredito-or
 | **Business Model Canvas v1.0 (raiz)** | `../docs/BUSINESS_MODEL_CANVAS.md` |
 | **Backlog do credenciamento CNPI (raiz)** | `../docs/BACKLOG_CREDENCIAMENTO_CNPI.md` |
 | Mapa das pastas | `README.md` |
+| **Criar e organizar o canal — identidade, sessões (playlists), regras permanentes** | `marketing/producao/GUIA_CRIACAO_CANAL.md` |
 | **Plano da Série dos Indicadores (66 vídeos)** | `marketing/estrategia/SERIE_INDICADORES.md` |
+| Fechar um vídeo para publicar (export, legenda, metadados, gates) | `marketing/VIDEOS/IND-*/PUBLICACAO.md` |
 | O que um indicador mede, seu plano e sua pegadinha | `marketing/producao/recursos/RITUAIS_INDICADORES_FUNDAMENTALISTAS.md` |
 | Exemplo de micro-negócio para o bloco 5 do vídeo | `marketing/producao/recursos/BANCO_EXEMPLOS_MICRONEGOCIOS.md` |
 | Evidência sobre o público | `pesquisa/README.md` |
@@ -32,6 +34,7 @@ Invocar antes de produzir o artefato correspondente:
 | `roteiro-video` | Criar ou revisar `marketing/VIDEOS/NN-*/ROTEIRO.md` |
 | `plano-de-aula` | Mexer em `marketing/plano-de-aulas/`, aulas, objetivos, duração |
 | `metadados-youtube` | Título, descrição, tags, thumbnail, SEO |
+| `SKILL_NIGHTCAFE_IMAGES.md` (`docs/`) | Processar exportação do NightCafe: `data/*.png` renomeados + `IMAGENS.md`. Contém a tabela de termos proibidos do roteiro (§ Regras editoriais) |
 
 ## Regras invioláveis
 

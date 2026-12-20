@@ -94,14 +94,17 @@ que permite gravar oito de uma vez e maratonar por família.
 
 ### Fala se mede bloco por bloco, antes de escrever o texto corrido
 
-**Prática:** terminado o bloco, contar as palavras da coluna Áudio, converter a **150 palavras por
-minuto** e conferir contra o **tempo nominal do bloco**; registrar a tabela no roteiro. Bloco que
-passa do nominal fecha com **uma linha que só o lettering diz** (a cartela existe, a fala sai), e a
-ordem de corte é declarada no roteiro. Banda da série: **720–790 palavras** de texto corrido
-(≈ 4:48–5:16).
+**Prática:** terminado o bloco, contar as palavras da coluna Áudio (**`py tools/count_indicator_words.py
+<ROTEIRO.md>`**) e conferir a **duração derivada** — palavras ÷ **~120 palavras/minuto**, arredondada a
+5 s — contra o tempo nominal do bloco; registrar a tabela (com a coluna **Palavras/60 s**) no roteiro.
+**150 ppm é régua de escrita, não taxa de locução:** o take real do ROE v1 deu 749 palavras em 6:15
+(≈119 ppm), e foi por isso que a série estourou 5 min. Bloco acima de **130 palavras nos seus 60 s**
+fecha com **uma linha que só o lettering diz** (a cartela existe, a fala sai), e a ordem de corte é
+declarada no roteiro. Bloco curto **é uma ideia**, não duas. Banda da série recalibrada (D35,
+12/12/2026): **520–640 palavras faladas** ≈ 4:20–5:20 reais.
 
-**Valor:** os dois primeiros roteiros medidos assim fecharam 749 e 754 palavras (≈ 5:00 e 5:01) e
-cada bloco apertado (B2, B6, B7) tem exatamente uma cartela que sustenta a ideia sem fala. O rascunho
+**Valor:** o ROE reescrito sob essa régua fechou **578 palavras / 5:05 nominal** com as nove funções
+de bloco intactas. O roteiro v1, medido a 150 ppm, aparentava caber em 5:00 e gravou 6:15. O rascunho
 apagado de `IND-F3-03-MARGEM-BRUTA` media só o total, no fim — é o momento em que o estouro aparece e
 a única saída disponível é cortar função de bloco, que é o que o ritual não permite. Registrar a
 tabela também dá a folga explícita onde ela é necessária: o bloco de exemplo tem números a ler na tela.
@@ -202,18 +205,28 @@ do porquê.
 
 ---
 
-### "Pares" precisa ser definido no próprio bloco — senão o espectador entende "concorrente"
+### O grupo de comparação não entra na fala — a régua diz só "abaixo / mediana / acima"
 
-**Prática:** no bloco de leitura, dizer que **pares não são concorrentes**: são empresas **parecidas, de
-estrutura de custo parecida**, na régua do app (mesma bolsa → mesmo tipo de ativo → mesma indústria →
-setor). Concorrente aparece só como **causa** de mudança de custo ou de preço, nunca como grupo de
-comparação. Cartela fixa `PARES ≠ CONCORRENTES`.
+> **Reversão de 12/12/2026 (D35).** Esta prática já foi escrita ao contrário — "definir pares no
+> próprio bloco" — e funcionava enquanto o critério de comparação era tratado como conteúdo de vídeo.
+> Ele não é.
 
-**Valor:** "comparar contra os pares" é a régua padrão do app e é a frase que o roteiro diz em voz
-alta; sem a definição, o espectador aplica contra quem disputa o mesmo cliente — e conclude que a
-padaria do lado é o par do supermercado, invalidando a comparação inteira que o vídeo acabou de montar.
+**Prática:** no bloco 6, dizer apenas que **você escolhe o indicador** e **aparece a lista de ativos
+ranqueada por ele**, e que cada ativo fica **abaixo da mediana, na mediana ou acima**. Não nomear o
+grupo: nem "pares", nem "o setor", nem "a média do mercado", nem "todos os ativos do Brasil", nem a
+cadeia bolsa→tipo→indústria→setor — em fala ou em cartela. Concorrente continua aparecendo só como
+**causa** de mudança de custo ou de preço, nunca como grupo de comparação.
 
-**Não fazer:** dizer "seus concorrentes", "o setor" ou "a média do mercado" como sinônimo de pares.
+**Valor:** o critério de comparação é uma das coisas que o Veredito faz **depois** de medir o
+indicador — é especificação funcional do produto. Um vídeo de 5 min que o explica entrega o método
+para sempre, sem login, indexável no YouTube. E o espectador não precisa dele para entender o
+indicador: precisa entender o que o número mede e quando engana. A régua de posição ensina a ler sem
+entregar o critério, e a dúvida ("contra o quê?") é respondida no app, no bloco 9.
+
+**Não fazer:** dizer "seus concorrentes", "o setor", "a média do mercado" ou "todos os ativos do
+Brasil" como grupo de comparação; e **não reaproveitar a cartela `PARES ≠ CONCORRENTES`** — se ela
+voltar num roteiro novo é **regressão** (quem leu documentação antiga), não retomada. Fonte da regra:
+`DECISOES.md` D35 e `SERIE_INDICADORES.md` §6.1.
 
 ---
 
@@ -247,6 +260,45 @@ a trilha de por que a feature entrou; apagar o arquivo deixaria alguém implemen
 novo a partir dele.
 
 **Não fazer:** editar doc histórico para parecer que sempre esteve certo.
+
+---
+
+### Doc que instrui se exclui; doc que registra recebe nota
+
+> Complementa a prática acima, decidido em 20/12/2026 (D37). A linha divisória é **o que o arquivo
+> é lido para fazer**, não a idade dele.
+
+**Prática:** antes de aposentar um documento, classifique: (a) **registro** — diz o que se pensava
+(`DECISOES.md`, `meetings/`, `HISTORICO.md`): ganha nota de desatualização e o corpo fica;
+(b) **instrução** — alguém abre e executa (guia de criação do canal, checklist, template): **exclui**
+e reescreve o vigente, registando no DECISOES **o destino de cada item** do antigo (o que virou o quê,
+o que foi vetado, o que foi conservado).
+
+**Valor:** o guia de criação do canal de jun/2026 tinha nota implícita ("mantido como referência") e
+era instrução literal: seis playlists, quatro sem vídeo, e uma ("CASOS REAIS — PETR4/VALE3") vetada
+pela linha editorial §2. É o mesmo mecanismo da cartela aposentada que volta por doc antigo — com
+custo maior, porque playlist e handle são decisões difíceis de desfazer.
+
+**Não fazer:** manter guia obsoleto "como referência"; nem excluir um doc de instrução sem registrar
+para onde foi cada item dele — exclusão sem mapa faz alguém recriar o item a partir da memória.
+
+---
+
+### Publicar é um artefato: `PUBLICACAO.md` por vídeo
+
+**Prática:** quando o vídeo está montado, fecha-se `marketing/VIDEOS/IND-*/PUBLICACAO.md` com: arquivo
+de export a publicar (e quais exports de fase anterior **não** publicar), resolução e duração real
+conferidas no projeto, timestamps **do corte final** (lidos da legenda, não da tabela nominal de
+blocos), título, thumbnail, descrição com a descarga oficial transcrita do produto, tags, legenda,
+sessão/playlist do canal, gates antes de publicar e o que medir em 24 h.
+
+**Valor:** ROTEIRO + CHECKLIST + NOTAS_EDICAO cobrem até a montagem. O "publicar" é onde a
+conformidade aparece (disclaimer, sem compra/venda, sem promessa) e onde o trabalho já feito se perde
+se não estiver num lugar só: no ROE, o vídeo estava montado em 19/12 e os metadados ainda viviam na
+cabeça e num roteiro cujo timing nominal (2:00) já não batia com o corte (1:48).
+
+**Não fazer:** publicar a partir dos metadados do roteiro, nem publicar um `.mp4` de pasta de
+tratamento sem conferir qual projeto gerou o corte final.
 
 ---
 
@@ -308,7 +360,7 @@ doc de integração **e o guia de rituais de conteúdo**. Quem trabalha em conte
 
 ### Corte de 1:55 segue regras por bloco: B2 e B6 cortam, B8 vira cartela, B9 não promete próximo vídeo
 
-**Prática:** o corte de 1:55 é calculado removendo falas que podem virar cartelas (lettering). B2 corta porque "A ESCOLHA DEFINE AS PRIORIDADES" é cartela; B6 corta porque "pares ≠ concorrentes" é cartela; B8 (10s) vira uma cartela fixa; B9 (25s) não entra no corte porque não tem lettering - o próximo vídeo não é prometido.
+**Prática:** o corte de 1:55 é calculado removendo falas que podem virar cartelas (lettering). B2 corta porque "A ESCOLHA DEFINE AS PRIORIDADES" é cartela; B6 sai do corte do 2 min (regra da série: régua funde no exemplo); B8 (10s) vira uma cartela fixa; B9 entra no corte só com os nomes dos complementares.
 
 **Valor:** o corte final dura **1:55**, não o tempo nominal da soma dos blocos. A regra permite calcular o corte antecipadamente ao escrever.
 
