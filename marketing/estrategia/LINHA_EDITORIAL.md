@@ -4,7 +4,8 @@
 > *"o primeiro passo é montar a nossa linha editorial: uma lista de assuntos que serão
 > e não serão abordados."* Sem ela, o roteiro escorrega para o tom dos concorrentes.
 
-Status: **v1 — proposta**. Revisar após os 5 primeiros vídeos publicados.
+Status: **v1.1** — revisado 12/12/2026 (D35: mecanismo do produto sai da lista do §2 e entra o teste
+4 no §5). Revisar novamente após os 5 primeiros vídeos publicados.
 
 ---
 
@@ -37,6 +38,7 @@ Status: **v1 — proposta**. Revisar após os 5 primeiros vídeos publicados.
 | Cripto como tese de investimento | Fora do escopo do app |
 | Conteúdo que desqualifique consultor financeiro | Conformidade CADE (`../../produto/PERFIL_CRIADOR.md` § Minha proteção) |
 | Assuntos pessoais fora do enquadre profissional | Religião, política, diagnóstico — aparecem só se o Ivan escolher, nunca como tema |
+| **O mecanismo do produto, em vídeo educativo** — convicção, direção do indicador, critério de comparação (pares / indústria / setor / "todos os ativos do Brasil"), camada macro | É a especificação funcional do Veredito: um vídeo aberto entrega isso para sempre, sem login, indexável. **Fonte canônica da lista:** `SERIE_INDICADORES.md` §6.1 (D35, 12/12/2026). Não confunda com o eixo **Método** acima: ensinar *como o indicador é calculado* é a série; ensinar *como o app transforma o indicador em decisão* não é. Tutorial de tela mostra onde o sinal aparece — não como ele foi produzido. |
 
 ## 3. Zona cinzenta — pode, com regra
 
@@ -56,8 +58,11 @@ Status: **v1 — proposta**. Revisar após os 5 primeiros vídeos publicados.
 - "Não prometemos acertos. Prometemos evidências."
 - "Se o plano mais barato resolve pra você, pega o mais barato."
 
-## 5. Teste de 3 perguntas antes de publicar
+## 5. Teste de 4 perguntas antes de publicar
 
 1. Alguém consegue ler isto como uma recomendação de compra ou venda? → refazer.
 2. Se eu tirar o gancho, o conteúdo ainda entrega o que o título promete? → se não, é clickbait.
 3. Esta fala apareceria igual num vídeo do `../pesquisa/concorrentes/` marcado ❌? → refazer.
+4. **Esta fala explica como o app transforma o indicador em decisão?** → sai do vídeo.
+   Se a resposta for "contra o quê?", "com o quê combina?" ou "quanto pesa?", a resposta está no
+   produto, e o bloco 9 é o caminho até lá (§6.1 da `SERIE_INDICADORES.md`, D35).

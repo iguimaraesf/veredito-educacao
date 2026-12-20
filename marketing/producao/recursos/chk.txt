@@ -1,0 +1,8 @@
+total linhas: 1014
+verbetes: 66
+3-exemplos (favoravel): 66
+3-exemplos (neutro): 66
+3-exemplos (desfavoravel): 66
+top-level favoravel (deve ser 0): 0
+  TROPA: retem
+fim

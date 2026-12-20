@@ -1,0 +1,200 @@
+1
+00:00:00,000 --> 00:00:01,000
+Você colocou dinheiro no
+
+2
+00:00:01,066 --> 00:00:02,533
+negócio?
+
+3
+00:00:02,600 --> 00:00:04,340
+Quanto ele rendeu lá dentro?
+
+4
+00:00:04,340 --> 00:00:05,670
+Essa é a pergunta que o
+
+5
+00:00:05,670 --> 00:00:07,520
+indicador fundamentalista,
+
+6
+00:00:07,520 --> 00:00:09,380
+ROE, responde.
+
+7
+00:00:09,380 --> 00:00:11,660
+Ficha dele:
+
+8
+00:00:11,660 --> 00:00:13,640
+Retorno sobre patrimônio
+
+9
+00:00:13,640 --> 00:00:15,740
+líquido, conhecido como
+
+10
+00:00:15,740 --> 00:00:17,040
+ROE, é um indicador
+
+11
+00:00:17,040 --> 00:00:18,180
+fundamentalista.
+
+12
+00:00:18,180 --> 00:00:20,230
+A família de rentabilidade
+
+13
+00:00:20,230 --> 00:00:21,920
+fica no plano básico do
+
+14
+00:00:21,920 --> 00:00:23,560
+Veridito Invest.
+
+15
+00:00:23,560 --> 00:00:25,730
+A conta é essa: lucro do
+
+16
+00:00:25,730 --> 00:00:28,700
+ano dividido pelo patrimônio
+
+17
+00:00:28,700 --> 00:00:30,120
+líquido. O patrimônio líquido
+
+18
+00:00:30,120 --> 00:00:32,440
+é o dinheiro dos donos que
+
+19
+00:00:32,440 --> 00:00:33,920
+está na empresa.
+
+20
+00:00:33,920 --> 00:00:35,766
+Ele não diz se o preço é
+
+21
+00:00:35,800 --> 00:00:36,250
+justo.
+
+22
+00:00:37,000 --> 00:00:38,940
+Por exemplo, impressão de
+
+23
+00:00:38,940 --> 00:00:40,880
+peças personalizadas.
+
+24
+00:00:40,880 --> 00:00:42,360
+Duas pessoas investiram
+
+25
+00:00:42,360 --> 00:00:43,920
+quatro mil reais cada uma
+
+26
+00:00:43,920 --> 00:00:45,400
+numa impressora 3D.
+
+27
+00:00:45,400 --> 00:00:47,233
+Catarina teve um lucro de
+
+28
+00:00:47,233 --> 00:00:49,200
+R$ 1400,00
+
+29
+00:00:49,833 --> 00:00:51,673
+35%
+
+30
+00:00:52,800 --> 00:00:55,200
+Bruno teve lucro de R$ 200,
+
+31
+00:00:55,366 --> 00:00:57,916
+5%, mesma
+
+32
+00:00:58,630 --> 00:01:01,640
+máquina mesmo capital.
+
+33
+00:01:01,640 --> 00:01:04,270
+O ROE mede o retorno
+
+34
+00:01:04,270 --> 00:01:06,480
+motivo desse retorno vai se
+
+35
+00:01:06,480 --> 00:01:08,640
+tornar notícias.
+
+36
+00:01:08,640 --> 00:01:11,480
+O que o ROE não mostra?
+
+37
+00:01:11,480 --> 00:01:13,640
+Vamos supor a mesma Catarina,
+
+38
+00:01:13,640 --> 00:01:15,033
+mas agora ela pegou a emprestado
+
+39
+00:01:15,100 --> 00:01:17,280
+três mil reais do banco.
+
+40
+00:01:17,866 --> 00:01:19,206
+Ela teve lucro de mil,
+
+41
+00:01:19,580 --> 00:01:21,230
+porque pagou 400
+
+42
+00:01:21,230 --> 00:01:22,040
+de juros.
+
+43
+00:01:22,040 --> 00:01:24,866
+Então, o dinheiro dos donos
+
+44
+00:01:24,966 --> 00:01:29,656
+é mil e o ROE ficou 100%
+
+45
+00:01:31,560 --> 00:01:34,066
+ela ganhou menos e o ROE
+
+46
+00:01:34,100 --> 00:01:35,570
+subiu.
+
+47
+00:01:35,900 --> 00:01:37,450
+Antes de comemorar um
+
+48
+00:01:37,830 --> 00:01:39,750
+número alto, questione
+
+49
+00:01:39,750 --> 00:01:41,500
+quanto dele é dinheiro
+
+50
+00:01:41,500 --> 00:01:42,560
+emprestado.
+
