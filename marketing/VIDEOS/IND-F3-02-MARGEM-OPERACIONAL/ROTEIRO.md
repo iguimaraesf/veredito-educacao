@@ -50,6 +50,8 @@
 
 ## B3 — FICHA (0:35 – 1:20)
 
+Vamos abrir o capô desse indicador.
+
 **Função:** nome, família, plano, a conta em linguagem simples, o que serve e o que não serve.
 
 | Áudio | Vídeo |
@@ -87,6 +89,9 @@
 ---
 
 ## B5 — EXEMPLO: Duda e Léo, o mesmo bolo de pote (2:10 – 3:20)
+
+Quando ele funciona:
+- exemplos absurdos
 
 **Função:** o indicador acontecendo em **dois micro-negócios comparáveis**, com números redondos na tela. É o bloco que mostra para que serve comparar margens: só faz sentido quando a venda, o preço e as despesas de operar são iguais nos dois.
 
@@ -131,6 +136,9 @@ sendo lido na tela)
 ---
 
 ## B7 — QUANDO A MARGEM ENGANA (3:45 – 4:35)
+
+Quando ele engana.
+- o que ninguém te conta:
 
 **Função:** a pegadinha do verbete (preço de commodity) e o limite estrutural do indicador.
 

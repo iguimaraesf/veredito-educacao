@@ -114,6 +114,25 @@ aula de violão ou reforço de matemática · personal trainer de condomínio
 Caricatura na praça · camiseta estampada sob demanda · velas aromáticas e sabonete na feira hippie ·
 convite de casamento feito no Canva · edição de vídeo para criador
 
+### 2.9 Profissões novas (adicionadas 12/2026)
+
+| Profissão | Tipo | Categoria | O que ela tem de didático |
+|---|---|---|---|
+| **Dentista autônomo** | serviço pessoal | D | agenda própria, consulta por hora, cancelamentos afetam faturamento · compara com RSI: "o paciente some e o indicador reage" |
+| **Instalador de painéis solares** | serviço técnico | A/B | orçamento por projeto, sazonalidade de verão vs inverno · compara com estocástico: "sinal antes do clássico" |
+| **Barbeiro na garagem de casa** | serviço pessoal | D | agenda por cortes, cliente recorrente, sazonalidade de fim de semana · já está no §2.6 |
+| **Vendedora de capinha de celular** | revenda | A | estoque rápido (capinhas), rota de reposição diária, compara com RSI cutler: "memória curta" |
+| **Bike messenger** | entrega | C | moto própria ou da empresa, entregas por app, comissão alta, pico em horário comercial · já citado em Connors |
+| **Revendedor de móveis usados** | revenda | A | estoque variado (peças únicas), venda por OLX/Marketplace, margem alta em peça rara · já citado em Connors |
+| **Caçamba de entulho** | frete avulso | C | poucos eventos por mês (fim de semana), custo fixo (combustível), receita irregular · já citado em Connors |
+| **Personal trainer de condomínio** | serviço pessoal | D | pacote de alunos, renovação mensal, compare com Laguerre: "4 estágios, reage rápido" |
+| **Vendedor de milho na orla** | ambulante | F | sazonal (verão/estevo), clima afeta venda, compara com Fisher: "virada curta importa" |
+| **Passeador de cachorro** | serviço pessoal | D | agenda por passeios, fidelidade de cliente, compare com Fisher: "2 dias vazios, 3 cheios" |
+| **Locador de kit festa** | aluguel de bem | E | contrato sazonal (aniversário, datas comemoráveis), reserva com antecedência, compare com QQE: "bandas móveis" |
+| **Van escolar** | transporte | C | contrato fixo (volta às aulas), agenda cheia em período, compara com QQE: "regime favorável" |
+| **Piscina de bolinha** | aluguel de bem | E | sazonal (verão), equipamento de baixo custo, alta rotação · já citado em QQE |
+| **Vendedor de água no semáforo** | ambulante | F | clima e horário definem venda, irrregularidade total, compara com estocástico: "apita antes" |
+
 ### 2.8 Revenda / bairro  *(tipo A)*
 
 Brechó de roupas no Instagram · cosméticos por catálogo · suculentas na feira · banca de figurinhas ·
@@ -210,6 +229,14 @@ outro da categoria.
 |---|---|---|---|
 | **ROE** | impressora 3D sob encomenda (C) — **dupla**: Catarina e Bruno, a mesma máquina | capital dos donos R$ 4.000 para os dois · Catarina (organizou a venda antes de comprar): lucro R$ 1.400 → **35%** · Bruno (comprou primeiro, anúncio que não converteu): lucro R$ 200 → **5%** · armadilha: **a mesma Catarina, no mesmo ano**, põe R$ 1.000 do bolso e R$ 3.000 do banco; entra o juro de R$ 400, lucro vai a R$ 1.000 e o ROE sobe a **100%** | `IND-F3-01-ROE` ✅ roteiro 2026-12-10, comparativo refeito 2026-12-11 |
 | **Margem Operacional** | bolo de pote na faculdade (B) — **dupla**: Duda e Léo, a mesma cozinha | venda R$ 12.000 (800 × R$ 15) e operar R$ 3.600 **iguais nos dois** · Duda (compra o mês no atacado): produto R$ 4.800 → **30%** · Léo (compra aos poucos no mercado do bairro): produto R$ 6.000 → **20%** · armadilha (no B7): na Duda, o cacau barateia (R$ 4.800 → R$ 3.600) e a margem sobe a **40%** sem ela fazer nada | `IND-F3-02-MARGEM-OPERACIONAL` ✅ roteiro 2026-12-10, comparativo refeito 2026-12-11, reescrito sob D35 2026-12-12 |
+| **RSI de Cutler** | dentista autônomo (D) — **dupla**: mesma clínica, dois agendamentos | 3 dias seguidos de consultas canceladas → virada no dia 3 · Clássico só no dia 15 | `IND-T2-02-RSI-CUTLER` ✅ roteiro 2026-12-21, exemplo inédito |
+| **RSI Estocástico** | capinha de celular no metrô (A) — **dupla**: mesma localização, duas vendedoras | 5 → 20 unidades em 3 dias: índice de 0,15 a 0,85 · apitou antes do Clássico | `IND-T2-03-RSI-ESTOCASTICO` ✅ roteiro 2026-12-21, exemplo inédito |
+| **RSI de Connors** | bike messenger (C) — **dupla**: mesma rota, dois ciclistas | 10 dias seguidos de queda → alinhamento das 3 peças · sinal raro | `IND-T2-04-RSI-CONNORS` ✅ roteiro 2026-12-21, exemplo inédito |
+| **RSI de Laguerre** | personal trainer de condomínio (D) — **dupla**: mesmo profissional, duas gestões | agenda esvaziou em 3 dias → Laguerre viu queda no dia 3 · Clássico ficou parado | `IND-T2-05-RSI-LAGUERRE` ✅ roteiro 2026-12-21, exemplo inédito |
+| **Fisher Transform** | vendedor de milho na orla (F) — **dupla**: dois dias, dois vendedores | 2 dias vazios, 3 cheios → primeira inflexão no dia 2 · confirmado no dia 3 | `IND-T2-06-RSI-FISHER` ✅ roteiro 2026-12-21, exemplo inédito |
+| **QQE** | locador de kit festa (E) — **dupla**: mesma locadora, duas datas | contrato fixo: 3 semanas de volta às aulas · QQE confirmou regime no dia 12 | `IND-T2-07-RSI-QQE` ✅ roteiro 2026-12-21, exemplo inédito |
+| **RSI Clássico** | motoboy em chuva (A) — **dupla**: mesmo motoboy, dois dias | quando funciona: pointer "Ver `NOTAS_EDICAO.md` nesta pasta" · quando falha: mesma chuva, sinal atrasado | `IND-T2-01-RSI-CLASSICO` ✅ roteiro anterior, já consumido |
+| **Família RSI** | quiosque de trocas diversas (A) — **dupla**: mesmo quiosque, dois indicadores | Bloco B3/B4 mostram quando a família funciona/falha | `IND-T2-00-FAMILIA-RSI` ✅ roteiro 2026-12-21, overview |
 
 > **Regra de comparabilidade (Ivan, 11/12):** num mesmo vídeo, os dois casos comparados são **dois
 > negócios diferentes com o mesmo ponto de partida** — a mesma máquina ou a mesma cozinha, a mesma

@@ -107,10 +107,10 @@ Lista completa em `docs/BUSINESS_CASE.md` §9 (riscos) e `marketing/estrategia/L
 - Pacote de publicação passa a ser artefato por vídeo (`VIDEOS/IND-*/PUBLICACAO.md`)
 
 ### Correções recentes (12/12)
-- `dividend_cagr_5a` → **Plano Profissional** (não Completo)
-- `amplitude_anual` → **Plano Profissional**
+- `dividend_cagr_5a` → **Plano Avançado** (não Completo)
+- `amplitude_anual` → **Plano Avançado**
 - Preço Básico = **R$ 49,90** (mensal) / R$ 499 (anual)
-- Nomes na tela: **Básico / Profissional / Completo** (IA → Completo, Gratuito → Básico)
+- Nomes na tela: **Básico / Avançado / Completo** (IA → Completo, Gratuito → Básico)
 
 ---
 

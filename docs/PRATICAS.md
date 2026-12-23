@@ -368,10 +368,10 @@ doc de integração **e o guia de rituais de conteúdo**. Quem trabalha em conte
 
 ---
 
-### Dividend_cagr_5a → Plano Profissional (não Completo)
+### Dividend_cagr_5a → Plano Avançado (não Completo)
 
-**Prática:** `dividend_cagr_5a` foi elevado de COMPLETO para PROFISSIONAL. O mesmo vale para `dividend_momentum`, `crescimento_lucro`, `liq_sca`, e todos os indicadores de crescimento/dividendo. O CAGR 3 anos continua em COMPLETO.
+**Prática:** `dividend_cagr_5a` foi elevado de COMPLETO para PROFISSIONAL (hoje **AVANCADO** — o nome do degrau mudou em 20/12/2026, ver `docs/renomeacao-plano-avancado.md`). O mesmo vale para `dividend_momentum`, `crescimento_lucro`, `liq_sca`, e todos os indicadores de crescimento/dividendo. O CAGR 3 anos continua em COMPLETO.
 
 **Valor:** alinha o backend com as premissas do negócio: o CAGR de 5 anos é um filtro de qualidade de dividendos, e não um indicador de "classe A" para análise de valuations. A diferença entre 3 e 5 anos é de **horizonte temporal**, não de complexidade técnica.
 
-**Não fazer:** colocar CAGR 5a no Básico ou Completo - o Profissional tem o conjunto completo de análise fundamentalista de dividendos.
+**Não fazer:** colocar CAGR 5a no Básico ou Completo - o Avançado tem o conjunto completo de análise fundamentalista de dividendos.

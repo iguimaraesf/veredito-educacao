@@ -34,7 +34,7 @@ sessão do canal e gates antes de publicar.
 | Onda | Critério | Vídeos | Roteiros | Status |
 |---|---|--:|--:|---|
 | 1 | indicadores do plano **Básico** — o assinante consegue usar hoje | 17 | 2 | 🟡 2 roteiros prontos, a gravar |
-| 2 | indicadores do plano **Profissional** | 28 | 0 | ⚪ a escrever |
+| 2 | indicadores do plano **Avançado** | 28 | 0 | ⚪ a escrever |
 | 3 | indicadores do plano **Completo** (inclui as Notas Compostas) | 21 | 0 | ⚪ a escrever |
 | | **Total** | **66** | **2** | |
 
@@ -77,7 +77,7 @@ por último).
 
 ---
 
-## Onda 2 — Profissional (28)
+## Onda 2 — Avançado (28)
 
 | # | Vídeo | Família | Meta | Exemplo recomendado |
 |--:|---|---|---|---|
@@ -121,7 +121,7 @@ por último).
 | 48 | `IND-F5-09-EV-FCF` | Valuation | M4 | comprar o negócio inteiro pagando à vista (C) |
 | 49 | `IND-F5-10-VALOR-INTRINSECO-DCF` | Valuation | M4 | quantos anos de bolo de pote justificam comprar a marca (B) |
 | 50 | `IND-F4-05-CAGR-DIVIDENDOS-3-ANOS` | Dividendos | M3 | a janela que separa evento único de tendência — **Completo** |
-| 51 | `IND-F4-06-CAGR-DIVIDENDOS-5-ANOS` | Dividendos | M3 | o ritmo que atravessa ciclo — **Profissional (corrigido em 12/12)** |
+| 51 | `IND-F4-06-CAGR-DIVIDENDOS-5-ANOS` | Dividendos | M3 | o ritmo que atravessa ciclo — **Avançado (corrigido em 12/12)** |
 | 52 | `IND-F4-07-INTERVALO-ENTRE-DIVIDENDOS` | Dividendos | M3 | contrato mensal vs pagamento às cegas (D) |
 | 53 | `IND-F4-08-REGULARIDADE-NO-INTERVALO` | Dividendos | M3 | disciplina do calendário (D) |
 | 54 | `IND-F4-09-REGULARIDADE-NO-VALOR` | Dividendos | M3 | o investidor de renda odeia surpresa |
@@ -156,7 +156,7 @@ um de Valuation ou de Endividamento. A sessão do canal (`Escolha de Carteira �
 
 ## Pendências abertas (a escrita do primeiro roteiro não as resolve)
 
-- [ ] `[A CONFIRMAR]` **nome exato dos planos na tela** (Básico / Profissional / Completo) e o
+- [ ] `[A CONFIRMAR]` **nome exato dos planos na tela** (Básico / Avançado / Completo) e o
       tier de CAGR de 3 anos e os apelidos de liquidez — aberto em D27/D28. Sem isso, o campo
       "Plano" da ficha fica `[a definir]` em 66 roteiros.
 - [ ] `[A CONFIRMAR]` se a tela do app já tem o **link do vídeo por indicador** (premissa da
@@ -165,7 +165,7 @@ um de Valuation ou de Endividamento. A sessão do canal (`Escolha de Carteira �
 - [ ] Reconfirmar o guia do catálogo contra o app antes da onda 1 (`chk.txt` é scratch e deve
       ser versionado com `gitignore` ou apagado).
 - [ ] `[A CONFIRMAR]` **preço e nome dos planos com checkout ativo hoje.** `produto/PRD.md` §4.6
-      (modificação ainda não commitada) traz Básico R$ 49,90 / Profissional R$ 79,90 / Completo
+      (modificação ainda não commitada) traz Básico R$ 49,90 / Avançado R$ 79,90 / Completo
       R$ 89,90; `docs/BUSINESS_CASE.md` e D11 registram o Básico a R$ 19,90. Não há preço em vídeo
       (regra 9), mas a **divergência entre planos do PRD e o tiers do `plano.py`** precisa ser
       confirmada antes de qualquer material que diga "o plano X libera Y".

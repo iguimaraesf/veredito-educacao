@@ -38,7 +38,7 @@ realista de ano 1 substitui a renda CLT — e o caso não depende disso para se 
 
 | | Estado |
 |---|---|
-| Produto | No ar. Plano Gratuito e Básico com checkout; Profissional e IA **EM BREVE** |
+| Produto | No ar. Plano Gratuito e Básico com checkout; Avançado e IA **EM BREVE** |
 | Receita | **R$ 0.** Nenhuma cobrança validada |
 | Custo | ~R$ 832/mês, saindo do bolso do Ivan |
 | Aquisição | Nenhuma. Zero conteúdo publicado |
@@ -302,7 +302,7 @@ alguém desconhecido paga.
 | R1 | **O plano gratuito não cobre os ativos que a pessoa tem**, então ela não consegue fazer o teste que exige antes de pagar | Alta | Alto | Ver §9.1 — é o risco mais acionável do documento |
 | R2 | Aversão à perda: o usuário concorda com o sinal "desfavorável" e não age | Alta | Médio | Não medir sucesso por "seguiu o sinal". Carlos nunca vendeu nada, nem com 99% de prejuízo |
 | R3 | O concorrente real é **gratuito** (Status Invest) e a âncora de preço é R$ 0 | Alta | Alto | Não competir em dados; competir em síntese. É o que o Status Invest não faz |
-| R4 | Profissional e IA em "EM BREVE" — o mix de três planos não existe | Certa | Médio | Todo cálculo usa só o Básico. Não prometer os outros em vídeo |
+| R4 | Avançado e IA em "EM BREVE" — o mix de três planos não existe | Certa | Médio | Todo cálculo usa só o Básico. Não prometer os outros em vídeo |
 | R5 | Tempo do Ivan é o gargalo, e ele é CLT | Alta | Alto | Gate de 90 dias antes das 90 horas. Aulas 0–3 já prontas |
 | R6 | Regulatório — atuar sem CNPI | Baixa | **Muito alto** | Linguagem favorável/desfavorável, disclaimer em todo vídeo, encaminhamento a profissional habilitado. Já implementado em `../marketing/estrategia/LINHA_EDITORIAL.md` |
 | R7 | Brapi é fornecedor único de dados | Média | Alto | Mapear alternativa antes de ter assinante pagante |
@@ -337,7 +337,7 @@ que este Business Case não pôde sustentar:
 |---|---|---|
 | 1 | *"LTV:CAC = ∞ (sem CAC; 100% orgânico)"* | Falso. O CAC é o tempo do Ivan — ~90 h, ou 2,1 h por assinante no cenário base. Tratar como zero esconde o único recurso escasso |
 | 2 | Ticket médio **R$ 600** | Inconsistente com a própria projeção (R$ 30k ÷ 250 = R$ 120/mês) e impossível hoje: só o Básico (R$ 19,90) tem checkout |
-| 3 | Mix de planos 30/40/30 | Profissional e IA estão **EM BREVE** (`../produto/visao.md`) |
+| 3 | Mix de planos 30/40/30 | Avançado e IA estão **EM BREVE** (`../produto/visao.md`) |
 | 4 | Conteúdos de **40–45 min** | Contradiz a regra de 5–10 min fechada no plano de aula §4 |
 | 5 | Discord/Telegram, TikTok, influencers | Contradiz a decisão YouTube-first (D18) |
 | 6 | Break-even no mês 4 | Com R$ 2.500/mês de custo declarado e 10 assinantes no mês 3, a conta não fecha |
@@ -363,7 +363,7 @@ relatórios de análise. Vale revisar com a entrevista em mãos.
 | Câmbio ~R$ 5,50/US$ | Custo varia ±R$ 50/mês. Não muda a decisão |
 | 3 h de produção por vídeo | Se forem 6 h, o custo em tempo dobra para 180 h. **Mudaria a recomendação** |
 | Conversão grátis→pago de 2% | A 1%, o break-even exige o dobro de audiência. **Mudaria o prazo, não a decisão** |
-| Só o Básico é cobrável | Se Profissional entrar no ar, o break-even cai muito (42 → ~9 assinantes) |
+| Só o Básico é cobrável | Se Avançado entrar no ar, o break-even cai muito (42 → ~9 assinantes) |
 | O Ivan tem ~6 h/semana disponíveis | Se cair para 2 h, a trilha B leva 11 meses em vez de 4 |
 | Ninguém entrevistado é representativo | Possível. n=19, e 2 são conhecidos do Ivan |
 
@@ -521,7 +521,7 @@ esforço de aquisição relevante leva cerca de um ano para se pagar.** Três im
    no mês 12. O ganho real é **caixa** (dinheiro na mão em vez de gotejando) e **12 meses
    travados sem chance de churn** — não um payback curto. Ainda assim, vale priorizar a
    venda anual.
-2. O **Profissional (R$ 97)** é o que muda a conta de verdade: payback de **2,5 meses**
+2. O **Avançado (R$ 97)** é o que muda a conta de verdade: payback de **2,5 meses**
    contra 12 no Básico. Enquanto ele estiver "EM BREVE", a economia do produto fica
    presa no plano de recuperação mais lenta — e isso é um argumento de negócio para
    priorizar o checkout dele, não só de produto.

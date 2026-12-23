@@ -54,7 +54,7 @@ em `/onboarding`, `/terms` e `/metodologia`.
    múltiplos números desconectados.
 3. Construir confiança através de transparência radical: mostrar o cálculo (ex:
    "10 ações × R$ 30,00 = R$ 300,00"), nunca apenas o resultado.
-4. Sustentar o produto via assinatura em camadas (Básico → Profissional → Completo),
+4. Sustentar o produto via assinatura em camadas (Básico → Avançado → Completo),
    cada nível liberando mais mercados, indicadores e inteligência artificial.
 5. Expandir progressivamente a cobertura de mercados: B3 hoje; Nasdaq, Europa, Japão e
    criptomoedas nos planos superiores.
@@ -206,15 +206,15 @@ falhar, a tela mostra apenas um estado de carregamento, nunca um valor fictício
 | Plano | Mensal | Anual | Resumo |
 |---|---|---|---|
 | 🔵 Básico | R$ 49,90 | R$ 499 (2 meses grátis) | Todos os ativos da B3, 16 indicadores técnicos + 20 fundamentalistas de 1ª passada (P/L, P/VP, ROE, ROIC, Margens, Dívida, DY, Beta, Liquidez) |
-| 🟣 Profissional ⭐ Mais Popular | R$ 79,90 | R$ 799 (2 meses grátis) | Tudo do Básico + Nasdaq + indicadores avançados: Crescimento (Receita, EBITDA, Lucro), Valuation (EV/EBITDA, EV/Receita, FCF Yield, Graham, PEG), Solvência profunda |
-| 🟡 Completo | R$ 89,90 | R$ 899 (2 meses grátis) | Tudo do Profissional + Scores compostos (Futuro, Dividendo, Qualidade), DCF, Sentimento de notícias (LLM), Keltner, ADX, Ichimoku, Vacância FII |
+| 🟣 Avançado ⭐ Mais Popular | R$ 79,90 | R$ 799 (2 meses grátis) | Tudo do Básico + Nasdaq + indicadores avançados: Crescimento (Receita, EBITDA, Lucro), Valuation (EV/EBITDA, EV/Receita, FCF Yield, Graham, PEG), Solvência profunda |
+| 🟡 Completo | R$ 89,90 | R$ 899 (2 meses grátis) | Tudo do Avançado + Scores compostos (Futuro, Dividendo, Qualidade), DCF, Sentimento de notícias (LLM), Keltner, ADX, Ichimoku, Vacância FII |
 
 > Os preços exibidos acima são a referência de copy original. **O preço real vem do banco
 > de dados em tempo real** — ver decisão técnica em `CLAUDE.md`, seção "Preços dinâmicos".
 
 #### Tabela de recursos por plano
 
-| Recurso | Básico | Profissional | Completo |
+| Recurso | Básico | Avançado | Completo |
 |---|:---:|:---:|:---:|
 | Termômetro de oportunidade | ✅ | ✅ | ✅ |
 | Força da oportunidade | ✅ | ✅ | ✅ |
@@ -276,7 +276,7 @@ sequenceDiagram
 #### Status
 
 Funcional para o plano **Básico** — checkout real via Asaas (Cartão de Crédito,
-recorrente) integrado em `/subscription` e `/planos`. **Profissional** e **Completo** seguem
+recorrente) integrado em `/subscription` e `/planos`. **Avançado** e **Completo** seguem
 como "Em breve" (botão de assinatura desabilitado) até a precificação/escopo desses
 planos ser finalizado.
 

@@ -29,6 +29,8 @@
 
 ## B2 — FICHA (0:15 – 0:45)
 
+Vamos abrir o capô desse indicador.
+
 **Imagens:** `card-ficha-branco.png` → `selo-livro.png` → `placas-iguais.png`
 
 | Áudio | Vídeo |
@@ -47,6 +49,9 @@
 
 ## B3 — A CONTA DE DOIS NEGÓCIOS (0:45 – 1:15)
 
+Quando ele funciona:
+- exemplos absurdos
+
 Por exemplo, impressão de peças personalizadas:
 
 **Imagens:** `bancada-impressora-catarina.png`
@@ -64,6 +69,9 @@ Por exemplo, impressão de peças personalizadas:
 ---
 
 ## B4 — O QUE ELE NÃO MOSTRA (1:15 – 1:45)
+
+Quando ele engana.
+- o que ninguém te conta:
 
 **Imagens:** `alavanca-pesar.png` · `moeda-dobrar.png`
 

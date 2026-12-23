@@ -121,7 +121,7 @@
 |-------|-------|
 | Indicador | ROIC (Retorno sobre o Capital Investido) |
 | Categoria | Rentabilidade |
-| Plano no app | Profissional |
+| Plano no app | Avançado |
 | Metas que atende | Ter empresas de qualidade, defender-se de crises (eficiência do negócio, não do dono) |
 | Metas que NÃO atende | Renda mensal, especulação de curto prazo |
 | Fórmula na tela | "lucro operacional ÷ capital investido" (Lucro Operacional ÷ Capital Total × 100) |
@@ -148,7 +148,7 @@
 
 **Tela:** ficha do indicador (nome, família, plano, fórmula, metas ✔/✘).
 
-**Fala:** "Ficha: Retorno sobre o Capital Investido, o ROIC. Família Rentabilidade. Plano Profissional. A fórmula é essa: lucro operacional dividido por capital investido. Traduzindo: o lucro do negócio dividido por tudo o que trabalha ali — o dinheiro dos donos mais o dinheiro emprestado. O que ele serve: ver se o negócio rende de verdade, não só turbinado por dívida. O que ele não serve: dizer se o preço está justo, se vai pagar dividendo, se é hora de entrar ou sair."
+**Fala:** "Ficha: Retorno sobre o Capital Investido, o ROIC. Família Rentabilidade. Plano Avançado. A fórmula é essa: lucro operacional dividido por capital investido. Traduzindo: o lucro do negócio dividido por tudo o que trabalha ali — o dinheiro dos donos mais o dinheiro emprestado. O que ele serve: ver se o negócio rende de verdade, não só turbinado por dívida. O que ele não serve: dizer se o preço está justo, se vai pagar dividendo, se é hora de entrar ou sair."
 
 ### 4. O que ele olha — 0:25
 
@@ -196,7 +196,7 @@
 
 **Tela:** ficha do indicador (fórmula e metas como texto na tela).
 
-**Fala:** "ROIC — retorno sobre capital investido, família rentabilidade, plano Profissional. Lucro do negócio dividido por tudo o que trabalha ali: o dinheiro do dono mais o emprestado. Mede o negócio, não o bolso do dono."
+**Fala:** "ROIC — retorno sobre capital investido, família rentabilidade, plano Avançado. Lucro do negócio dividido por tudo o que trabalha ali: o dinheiro do dono mais o emprestado. Mede o negócio, não o bolso do dono."
 
 ### 5. Exemplo fundido — 0:35
 

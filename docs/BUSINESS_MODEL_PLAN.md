@@ -19,7 +19,7 @@
 
 ## 📊 Executive Summary
 
-**Veredito Educação** é um programa de **conteúdo educacional GRATUITO** que funciona como **acquisition funnel** para as assinaturas pagas do Veredito Invest (Básico, Profissional, IA).
+**Veredito Educação** é um programa de **conteúdo educacional GRATUITO** que funciona como **acquisition funnel** para as assinaturas pagas do Veredito Invest (Básico, Avançado, IA).
 
 **Tese:** Pessoas que perderam dinheiro, não têm tempo, ou têm medo de excesso de informação NÃO usam educação tradicional (Suno, Midbuy, Infomoney). Elas precisam de:
 1. Conteúdo PEQUENO e assertivo (não paralisa)

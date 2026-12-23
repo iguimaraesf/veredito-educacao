@@ -22,7 +22,7 @@ gravação, não de escrita).**
 | 1 | **Um vídeo por indicador, independente.** Não existe episódio anterior nem próximo | A tela do app tem o link do vídeo em cada indicador; a pessoa chega em qualquer ordem. Retenção vem da playlist, não do cliffhanger |
 | 2 | **Vídeo duplo: 5 min (completo) e 2 min (corte)** gravados na mesma sessão | O 2 min serve ao feed vertical; o 5 min serve à playlist e à busca |
 | 3 | **Nome do indicador é o do app**, não o do modelo de `docs/temp` | Nada de "ROI", "giro de estoque", "sazonalidade" como título: mapear para o nome da tela (ver §4) |
-| 4 | **66 indicadores planejados, gravados em 3 ondas** pelo plano que libera o indicador | Onda 1 = Básico (17) · Onda 2 = Profissional (28) · Onda 3 = Completo (21) |
+| 4 | **66 indicadores planejados, gravados em 3 ondas** pelo plano que libera o indicador | Onda 1 = Básico (17) · Onda 2 = Avançado (28) · Onda 3 = Completo (21) |
 | 5 | **A série é Trilha A (canal aberto) com função de Trilha B** | Ensina um indicador (aquisição) e entrega o uso na Lista de Ativos (ativação). É a única exceção registrada ao "não misturar trilhas" de D1 — ver §7 |
 
 ---
@@ -214,7 +214,7 @@ Ivan e o que vira marca para quem assiste.
 |---|---|
 | Nome | `nomesIndicadores.ts` (a tela) — ver §4 |
 | Família | a que a tela mostra (as 9 famílias do guia D27) |
-| Plano | Básico / Profissional / Completo — `veredito-api/.../auth/plano.py`. **Sempre dizer o plano**: é a fronteira do vídeo com o produto, e dizer o plano não é oferta |
+| Plano | Básico / Avançado / Completo — `veredito-api/.../auth/plano.py`. **Sempre dizer o plano**: é a fronteira do vídeo com o produto, e dizer o plano não é oferta |
 | Fórmula | em linguagem simples, **com o nome contábil ao lado em letra menor** |
 | Metas ✔/✘ | da tabela §5 — o ✘ é tão importante quanto o ✔ |
 | Régua | **"abaixo / mediana / acima"** — a régua é o que aparece na tela, sem dizer contra o quê ela compara (ver §6.1); só cite número absoluto quando o indicador tem escala própria (Payout, Altman, Notas 0-100) |

@@ -135,7 +135,7 @@ sobre o ritmo do preço.
 > gráfico. Serve para descrever a saúde do negócio, não o momento do preço.
 >
 > ⚠️ **Ainda não disponíveis.** As análises fundamentalistas estão previstas para o
-> plano Profissional, que `../../../produto/visao.md` marca como `EM BREVE` — só o Básico
+> plano Avançado, que `../../../produto/visao.md` marca como `EM BREVE` — só o Básico
 > tem checkout hoje. **Não gravar a aula 7 descrevendo estas análises como
 > disponíveis** enquanto não estiverem. Conferir antes de gravar.
 

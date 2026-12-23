@@ -437,7 +437,7 @@ Prioridade máxima.
 
 ---
 
-## Profissional
+## Avançado
 
 Status:
 
@@ -475,7 +475,7 @@ EM BREVE
 
 - Gratuito
 - Básico
-- Profissional (EM BREVE)
+- Avançado (EM BREVE)
 - IA (EM BREVE)
 
 ---

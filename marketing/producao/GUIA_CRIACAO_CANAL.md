@@ -161,7 +161,7 @@ mesmo objeto.
 | | |
 |---|---|
 | Função | ensinar **o quê** medir: a pessoa escolhe os indicadores que combinam com a meta dela |
-| Conteúdo | Série dos Indicadores — onda 1 (17 vídeos do plano **Básico**), depois ondas 2 (Profissional) e 3 (Completo) |
+| Conteúdo | Série dos Indicadores — onda 1 (17 vídeos do plano **Básico**), depois ondas 2 (Avançado) e 3 (Completo) |
 | Formato | 2 min vertical, ritual de 5 blocos (B1 gancho · B2 ficha · B3 exemplo · B4 o que não mostra · B5 aviso), silêncio de 2-3 s após cada número (D36) |
 | Entrada | livre — cada vídeo se basta; o link do app leva pelo indicador, não pela ordem |
 | Ordem na playlist | **por família** (Rentabilidade, Valuation, Dividendos, Endividamento e Solvência, Liquidez e Negociação, Caixa e Investimento, Tributos e Retenção, FII — Portfólio, Notas Compostas). A **publicação** intercala família para a sessão não virar lista exaustiva de margens |
@@ -296,7 +296,7 @@ Regras da arte (repetir do `PROMPT_BASE_NIGHTCAFE.md`, porque é aqui que ela vi
 5. Menção ao app no máximo **uma vez** por vídeo, como onde ver o sinal — não como oferta.
 6. Nenhum dito em vídeo que explique **como o app transforma o indicador em decisão**
    (convicção, direção, pares, camada macro) — lista canônica em `SERIE_INDICADORES.md` §6.1.
-7. Nenhum preço dito em voz alta. Dizer o **plano** da ficha (Básico / Profissional / Completo) é
+7. Nenhum preço dito em voz alta. Dizer o **plano** da ficha (Básico / Avançado / Completo) é
    fronteira do vídeo com o produto, não oferta.
 8. Não desqualificar consultor financeiro (conformidade CADE).
 9. Métricas medem compreensão e uso, nunca o lucro do usuário.

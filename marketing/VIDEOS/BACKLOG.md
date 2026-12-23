@@ -154,7 +154,7 @@ gancho):
 
 ```markdown
 - [ ] Verbete do indicador conferido contra o app (RITUAIS_INDICADORES_FUNDAMENTALISTAS.md)
-- [ ] Plano lido na tela (Básico / Profissional / Completo) — sem `[a definir]`
+- [ ] Plano lido na tela (Básico / Avançado / Completo) — sem `[a definir]`
 - [ ] Nome do indicador = nome da tela (SERIE_INDICADORES.md §4)
 - [ ] Tipo (A–F) e micro-negócio escolhidos (BANCO_EXEMPLOS_MICRONEGOCIOS.md)
 - [ ] Metas ✔/✘ preenchidas da tabela §5

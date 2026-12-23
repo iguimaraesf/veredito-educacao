@@ -277,7 +277,7 @@ respondem cada uma delas.
 - **Pegadinha:** O indicador compara lucro **operacional** com juros. Em economia de juros altos, uma empresa que ia bem no trimestre anterior pode entrar na faixa crítica sem que nada da operação tenha mudado.
 
 ### Dívida sobre EBITDA
-**Plano:** Profissional · **Família:** Endividamento e Solvência · **Bom para:** traduzir dívida em "anos de trabalho" para quitá-la
+**Plano:** Avançado · **Família:** Endividamento e Solvência · **Bom para:** traduzir dívida em "anos de trabalho" para quitá-la
 
 - **O que é:** Quantos anos da geração de caixa operacional da empresa seriam necessários para quitar toda a dívida, mantendo tudo mais igual.
 - **Na vida real:**
@@ -287,7 +287,7 @@ respondem cada uma delas.
 - **Pegadinha:** É o número que analistas de crédito mais olham, mais que dívida/patrimônio. E é justamente por isso que ele **abstém** quando o EBITDA é zero ou negativo: empresa que queima caixa operacionalmente tem um problema mais grave que alavancagem, e a razão perderia o sentido.
 
 ### Dívida Líquida sobre EBITDA
-**Plano:** Profissional · **Família:** Endividamento e Solvência · **Bom para:** ver a dívida real, descontando o caixa que a empresa já tem
+**Plano:** Avançado · **Família:** Endividamento e Solvência · **Bom para:** ver a dívida real, descontando o caixa que a empresa já tem
 
 - **O que é:** A mesma medida acima, mas descontando do total devido o dinheiro que a empresa já tem parado no balanço. É o número que credor e comitê de investimento realmente olham.
 - **Na vida real:**
@@ -297,7 +297,7 @@ respondem cada uma delas.
 - **Pegadinha:** Os dois indicadores de dívida **coexistem porque a diferença entre eles é a informação**: dívida bruta alta com líquida baixa é perfil de empresa defensiva, que capta dinheiro antecipadamente e guarda. As duas altas juntas é alavancagem de verdade.
 
 ### Liquidez Corrente
-**Plano:** Profissional · **Família:** Endividamento e Solvência · **Bom para:** saber se a empresa paga as contas dos próximos meses
+**Plano:** Avançado · **Família:** Endividamento e Solvência · **Bom para:** saber se a empresa paga as contas dos próximos meses
 
 - **O que é:** Compara tudo o que vira dinheiro em curto prazo (caixa, recebíveis, estoque) com as contas que vencem no curto prazo.
 - **Na vida real:**
@@ -307,7 +307,7 @@ respondem cada uma delas.
 - **Pegadinha:** O número usa **régua setorial** — o que é folga numa indústria é aperto na outra. E ele inclui estoque, que não paga boleto de fornecedor se estiver encalhado. Por isso existe a Liquidez Seca.
 
 ### Liquidez Seca
-**Plano:** Profissional · **Família:** Endividamento e Solvência · **Bom para:** a versão desconfiada da liquidez — sem estoque na conta
+**Plano:** Avançado · **Família:** Endividamento e Solvência · **Bom para:** a versão desconfiada da liquidez — sem estoque na conta
 
 - **O que é:** A mesma comparação da liquidez corrente, mas tirando o estoque do lado dos recursos. Só entra no cálculo o que é dinheiro ou está perto disso.
 - **Na vida real:**
@@ -317,7 +317,7 @@ respondem cada uma delas.
 - **Pegadinha:** Compara com a Liquidez Corrente do mesmo ativo. Os dois bons = folga real. Corrente boa e seca ruim = folga de estoque.
 
 ### Altman Z-Score
-**Plano:** Profissional · **Família:** Endividamento e Solvência · **Bom para:** um exame consolidado do risco de insolvência — a empresa não ter como pagar o que deve na data
+**Plano:** Avançado · **Família:** Endividamento e Solvência · **Bom para:** um exame consolidado do risco de insolvência — a empresa não ter como pagar o que deve na data
 
 - **O que é:** Uma fórmula clássica de 1968 (Edward Altman) que combina cinco índices do balanço numa nota só, para estimar risco de problemas financeiros graves em até dois anos. Bancos e agências de rating usam variantes dela até hoje.
 - **Na vida real:**
@@ -378,7 +378,7 @@ equivalentes, não para colocar um ativo melhor para trás.
 - **Pegadinha:** Duas, e as duas importam. Beta mede **oscilação de preço**, não risco de falência da empresa. E a direção aqui reflete uma escolha de filosofia do app, não uma lei: quem busca ganho maior aceitando volatilidade deve ler "desfavorável" como *mais arriscado*, não como *errado*. Beta próximo de 1 é sinal ambíguo — o app dá convicção baixa nesse caso.
 
 ### Amplitude Anual
-**Plano:** Profissional · **Família:** Liquidez e Negociação · **Bom para:** ver quanto o preço oscilou nos últimos doze meses
+**Plano:** Avançado · **Família:** Liquidez e Negociação · **Bom para:** ver quanto o preço oscilou nos últimos doze meses
 
 - **O que é:** A distância entre a máxima e a mínima do último ano, medida como proporção do piso: `(máxima − mínima) ÷ mínima`.
 - **Na vida real:**
@@ -489,7 +489,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** EBITDA **ignora capex**, e capex é caixa que sai de verdade. Margem EBITDA alta com fluxo de caixa livre cronicamente negativo é o padrão de empresa que "gera caixa" até a conta do imobilizado chegar. Cruzar com FCF Yield e Qualidade do Lucro.
 
 ### Retorno sobre Ativo (ROA)
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** medir quanto lucro a empresa tira do que ela possui
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** medir quanto lucro a empresa tira do que ela possui
 
 - **O que é:** O lucro gerado em relação a tudo o que a empresa tem: fábricas, estoques, equipamentos, caixa.
 - **Na vida real:**
@@ -499,7 +499,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** Compara com **pares do setor** ou não compara nada. Banco opera com retorno de 1-2% sobre ativos e isso é normal; software passa de 15%. O número absoluto diz pouco.
 
 ### Giro do Ativo
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** entender COMO a empresa chega ao retorno, não só quanto ela chegou
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** entender COMO a empresa chega ao retorno, não só quanto ela chegou
 
 - **O que é:** Quantos reais de receita a empresa produz para cada real que tem no balanço. É a velocidade do motor do negócio.
 - **Na vida real:**
@@ -519,7 +519,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** Se a empresa emite muitas ações novas para levantar dinheiro, o lucro total pode subir enquanto o lucro **por ação** cai — diluição. É o caso clássico de "a empresa cresceu e você não".
 
 ### Qualidade do Lucro
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** checar se o lucro do relatório virou dinheiro no caixa
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** checar se o lucro do relatório virou dinheiro no caixa
 
 - **O que é:** Compara o lucro contábil com o caixa que a operação de fato gerou no mesmo período. Lucro é uma opinião (depende de estimativas, provisões, critérios de reconhecimento de receita); caixa é um fato.
 - **Na vida real:**
@@ -529,7 +529,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** Empresa em expansão acelerada pode ter atraso temporário entre registrar a venda e receber, e isso precisa se normalizar. E há um caso atípico que o app trata separado: prejuízo contábil com caixa positivo, comum em negócio com muita depreciação — sinal levemente positivo, com convicção reduzida.
 
 ### Previsibilidade de Lucro
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** saber se o lucro é linha reta ou montanha-russa
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** saber se o lucro é linha reta ou montanha-russa
 
 - **O que é:** Mede quão estável foi o lucro por ação ao longo dos últimos períodos. Quanto menor a variação em relação à média, mais previsível.
 - **Na vida real:**
@@ -539,7 +539,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** Previsibilidade tem preço. Empresas muito previsíveis costumam negociar a múltiplos mais altos, e as imprevisíveis parecem "baratas" justamente no pico do ciclo. E o indicador exige pelo menos três períodos de histórico — menos que isso ele não fala.
 
 ### Crescimento do Lucro
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** ver se o negócio está expandindo o resultado
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** ver se o negócio está expandindo o resultado
 
 - **O que é:** A variação percentual do lucro entre o período mais recente e o anterior.
 - **Na vida real:** Sua empresa lucrou R$ 100 mil no ano passado e R$ 120 mil neste: crescimento de 20%.
@@ -549,7 +549,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** Lucro pode subir por corte de custo, reversão de provisão, crédito tributário, venda de ativo ou mudança de critério contábil. Nenhuma dessas coisas se repete indefinidamente. Por isso este indicador convive com Crescimento da Receita.
 
 ### Crescimento da Receita
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** medir expansão de verdade, na linha menos manipulável do relatório
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** medir expansão de verdade, na linha menos manipulável do relatório
 
 - **O que é:** A variação percentual do faturamento entre o período mais recente e o anterior. Receita é a linha menos manipulável da demonstração de resultado.
 - **Na vida real:** A empresa faturou R$ 1 milhão no ano passado e R$ 1,2 milhão este ano: 20% de crescimento na receita.
@@ -559,7 +559,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** O diagnóstico está na **comparação com o lucro**: lucro crescendo mais que receita é ganho de margem (bom, mas com teto); receita crescendo mais que lucro é expansão comprando participação de mercado com margem — pode ser investimento deliberado ou destruição de valor, e só as margens dizem qual; receita caindo com lucro subindo é a combinação que mais frequentemente antecede uma reversão.
 
 ### Crescimento do EBITDA
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** medir expansão limpa de dívida, imposto e depreciação
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** medir expansão limpa de dívida, imposto e depreciação
 
 - **O que é:** O crescimento da geração operacional de caixa, descontadas as três decisões que não são operacionais: financiamento, regime tributário e investimento passado.
 - **Na vida real:** Sua frota gera mais caixa por caminhão, mesmo que você tenha trocado financiamento caro por barato no meio do caminho.
@@ -569,7 +569,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** É o degrau do meio entre receita e lucro — e é a linha que sobrevive a uma reestruturação de capital. Empresa que troca dívida cara por barata melhora o lucro sem melhorar nada da operação; o EBITDA não se deixa enganar. Quando o lucro anterior era negativo, o indicador **não calcula**: sair de −100 para −50 é "melhora de 50%", e sair de −100 para +50 daria "−150%" apesar de ser a melhor notícia possível. O app abstém em vez de projetar um número sem sentido.
 
 ### Crescimento do Patrimônio Líquido
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** ver se a base da empresa está crescendo ou sendo consumida
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** ver se a base da empresa está crescendo ou sendo consumida
 
 - **O que é:** A taxa média anual de variação do patrimônio líquido entre o balanço mais antigo e o mais recente disponível.
 - **Na vida real:** O patrimônio da família que cresce ano após ano porque sobra e é reinvestido, versus o que encolhe porque as despesas superam a renda.
@@ -579,7 +579,7 @@ moram aqui — crescimento é a prova de que a rentabilidade não foi sorte de u
 - **Pegadinha:** Crescimento patrimonial muito alto pode vir de **emissão de novas ações ou cotas**, não de geração de valor orgânica — este indicador não distingue as duas causas. E para fundo imobiliário ele se abstém hoje: o app não recebe balanço patrimonial de FII do fornecedor de dados. Não é limitação do indicador, é ausência de fonte.
 
 ### Taxa de Crescimento Sustentável
-**Plano:** Profissional · **Família:** Rentabilidade · **Bom para:** saber quanto a empresa pode crescer só com o que ela mesma gera
+**Plano:** Avançado · **Família:** Rentabilidade · **Bom para:** saber quanto a empresa pode crescer só com o que ela mesma gera
 
 - **O que é:** O crescimento máximo que a empresa consegue financiar usando apenas o lucro que retém — sem emitir dívida nova e sem diluir acionistas com ações novas. É o retorno sobre o patrimônio vezes a fatia do lucro que fica na empresa.
 - **Na vida real:** Seu salário permite poupar 30% e você reinveste essa poupança. Sua taxa de crescimento sustentável é 30% — crescer mais que isso exige empréstimo.
@@ -636,7 +636,7 @@ pagamento em si e as que medem a confiança de que ele se repita.
 - **Pegadinha:** Payout alto nem sempre é mau — **FII é obrigado por lei a distribuir 95%** do resultado caixa, então o "alvo" muda completamente de tipo de ativo. E payout **muito baixo** também é um sinal: a empresa está guardando tudo, o que atrai quem busca crescimento mas frustra quem busca renda. Não existe "menor é melhor" nem "maior é melhor" absoluto — existe a faixa certa **para o tipo de ativo**, e a régua setorial é o que define essa faixa.
 
 ### Momentum de Dividendos
-**Plano:** Profissional · **Família:** Dividendos · **Bom para:** ver se os dividendos estão acelerando, caindo ou estagnando nos últimos períodos
+**Plano:** Avançado · **Família:** Dividendos · **Bom para:** ver se os dividendos estão acelerando, caindo ou estagnando nos últimos períodos
 
 - **O que é:** A variação percentual do dividendo pago por ação entre o trimestre atual e o mesmo trimestre do ano anterior. Mede a **inércia** do pagamento — para onde ele está indo.
 - **Na vida real:**
@@ -646,7 +646,7 @@ pagamento em si e as que medem a confiança de que ele se repita.
 - **Pegadinha:** Momentum é **relativo ao mesmo trimestre do ano anterior**, não à média dos últimos doze meses. Isso isola o efeito sazonal (dividendos extras de fim de ano) e mostra a tendência de verdade. Um momentum alto pode vir de um pagamento extraordinário único — verifique se é **recorrente** antes de celebrar.
 
 ### Crescimento Anual Composto de Dividendos (CAGR) — 1 ano
-**Plano:** Profissional · **Família:** Dividendos · **Bom para:** a leitura mais curta do ritmo — se o dividendo cresceu no ano que passou
+**Plano:** Avançado · **Família:** Dividendos · **Bom para:** a leitura mais curta do ritmo — se o dividendo cresceu no ano que passou
 
 - **O que é:** O ritmo anual constante que levaria o dividendo por ação de onde estava há 1 ano até onde está hoje (média geométrica sobre a janela de 1 ano). É a janela mais curta da família: sensível, reage rápido, mas é a mais distorcida por eventos únicos.
 - **Na vida real:**
@@ -656,15 +656,15 @@ pagamento em si e as que medem a confiança de que ele se repita.
 - **Pegadinha:** A janela de 1 ano é a mais **volátil** das três: um pagamento extraordinário único (janeiro, fim de ano) explode a média de 1 ano sem dizer nada sobre a tendência. Use a 1a para **reagir** a mudanças recentes; use a 3a e a 5a para **julgar** a tendência de fundo.
 
 ### Crescimento Anual Composto de Dividendos (CAGR) — 3 anos
-**Plano:** Profissional · **Família:** Dividendos · **Bom para:** o ritmo médio de curto prazo — a janela que separa evento único de tendência
+**Plano:** Avançado · **Família:** Dividendos · **Bom para:** o ritmo médio de curto prazo — a janela que separa evento único de tendência
 
 > ⚠️ **Tier em aberto (D28 · P23, decisão do Ivan em 08/12/2026: manter em aberto).** O verbete
-> fica em **Profissional** até a decisão; a ficha rápida abaixo mantém **C** porque é o que o
+> fica em **Avançado** até a decisão; a ficha rápida abaixo mantém **C** porque é o que o
 > código faz hoje (`"dividend_cagr_3a": Plano.COMPLETO` em `plano.py`). Os dois estão em desacordo
 > **de propósito**. Para o *vídeo* da série vale o plano que o app libera hoje — Completo — porque
 > é o que o assinante encontra na tela; o vídeo está na onda 3 do backlog e sobe para a onda 2 se o
 > tier for rebaixado (muda `plano.py` + front + docs + este verbete). O CAGR de 1 ano é
-> Profissional em todas as fontes.
+> Avançado em todas as fontes.
 
 - **O que é:** O ritmo anual constante que levaria o dividendo por ação de onde estava há 3 anos até onde está hoje. É a janela intermediária: filtra o ruído de um pico único, mas ainda é curta o suficiente para capturar mudança de política.
 - **Na vida real:**
@@ -750,7 +750,7 @@ melhor. Essa inversão é o que confunde quem vem de Rentabilidade.
 - **Pegadinha:** P/VP baixo pode ser **o mercado dizendo que o patrimônio vai derreter**. Um banco a P/VP de 0,6 talvez esteja barata — ou talvez o mercado saiba que o lucro (e portanto o patrimônio futuro) vai cair. E P/VP só tem força para **empresa com patrimônio sólido e estável**; para empresa de tecnologia com pouco patrimônio, o P/VP perde relevância. Não é "menor é melhor" — é "menor *que o justo* é melhor", e o justo é definido pela régua.
 
 ### Valor da Empresa sobre EBITDA (EV/EBITDA)
-**Plano:** Profissional · **Família:** Valuation · **Bom para:** comparar empresas com dívida e regime tributário diferentes — o múltiplo de fusões e aquisições
+**Plano:** Avançado · **Família:** Valuation · **Bom para:** comparar empresas com dívida e regime tributário diferentes — o múltiplo de fusões e aquisições
 
 - **O que é:** O valor da empresa *total* (ações + dívida líquida, o "Enterprise Value") dividido pelo EBITDA. É o múltiplo que um comprador de empresa usaria: ele assume a dívida junto, então paga pelo negócio inteiro, não só pela cota.
 - **Na vida real:**
@@ -760,7 +760,7 @@ melhor. Essa inversão é o que confunde quem vem de Rentabilidade.
 - **Pegadinha:** EV/EBITDA é o múltiplo **mais comparável** entre empresas e países porque neutraliza duas distorções: estrutura de dívida e regime tributário. Mas ele **quebra com EBITDA negativo ou zero** — aí, como o P/L, o indicador se abstém. E "baixo" é sempre *relativo ao grupo*: um EV/EBITDA de 6x pode ser barato para uma utility (que roda em 3x) e caro para uma tecnologia (que roda em 15x).
 
 ### Valor da Empresa sobre Receita (EV/Receita)
-**Plano:** Profissional · **Família:** Valuation · **Bom para:** avaliar empresas que ainda não lucram — o único múltiplo que funciona quando o lucro é negativo
+**Plano:** Avançado · **Família:** Valuation · **Bom para:** avaliar empresas que ainda não lucram — o único múltiplo que funciona quando o lucro é negativo
 
 - **O que é:** O valor da empresa (Enterprise Value) dividido pela receita. É o múltiplo que **sempre existe**, porque receita positiva é a única coisa que uma empresa em prejuízo ou em ciclo de investimento pesado ainda tem para mostrar.
 - **Na vida real:**
@@ -780,7 +780,7 @@ melhor. Essa inversão é o que confunde quem vem de Rentabilidade.
 - **Pegadinha:** EV/FCF e EV/EBITDA convivem porque a **diferença entre os dois é o peso do capex**. EV/EBITDA baixo com EV/FCF alto é o diagnóstico de que quase todo o EBITDA vira investimento de manutenção e não sobra caixa para o dono — empresa intensiva em capital se fazendo de barata. E com FCF no denominador, **FCF ≤ 0 não é "ruim", é sem significado** — por isso a família se abstém, diferente do FCF Yield (aqui, o FCF está no numerador e um valor negativo é resultado válido).
 
 ### Rendimento de Fluxo de Caixa Livre (FCF Yield)
-**Plano:** Profissional · **Família:** Valuation · **Bom para:** ver quanto de caixa livre a empresa gera por real de valor de mercado — comparável direto com a Selic
+**Plano:** Avançado · **Família:** Valuation · **Bom para:** ver quanto de caixa livre a empresa gera por real de valor de mercado — comparável direto com a Selic
 
 - **O que é:** O Fluxo de Caixa Livre dividido pelo valor de mercado. É o "rendimento" do caixa que sobra, expresso como taxa — dá para comparar com a Selic, com o dividend yield e com qualquer outra alocação.
 - **Na vida real:**
@@ -800,7 +800,7 @@ melhor. Essa inversão é o que confunde quem vem de Rentabilidade.
 - **Pegadinha:** O DCF é **projeto, não fato** — ele depende de premissas de crescimento, taxa de desconto e perpetuidade, e cada premissa muda o número. O app usa **tendência absoluta** (não CAGR percentual) justamente para não inventar crescimento quando o FCF é negativo ou cruza zero: se o histórico sobe, a projeção sobe; se cai, cai. Não é "valor certo" — é a leitura **mais completa e mais sensível a premissa** do catálogo. Use para comparar ativos entre si, não para cravar um número.
 
 ### Valor de Graham
-**Plano:** Profissional · **Família:** Valuation · **Bom para:** a leitura mais conservadora de preço justo — o teto que a fórmula de Graham impõe
+**Plano:** Avançado · **Família:** Valuation · **Bom para:** a leitura mais conservadora de preço justo — o teto que a fórmula de Graham impõe
 
 - **O que é:** A fórmula clássica de Benjamin Graham: raiz quadrada de (22,5 × lucro por ação × valor patrimonial por ação). É o preço **máximo** que satisfaz ao mesmo tempo os dois critérios que ele exigia de uma ação defensiva (P/L ≤ 15 e P/VP ≤ 1,5). Acima dele, a ação viola pelo menos um dos dois.
 - **Na vida real:**
@@ -810,7 +810,7 @@ melhor. Essa inversão é o que confunde quem vem de Rentabilidade.
 - **Pegadinha:** O Graham é a perspectiva com **menos grau de liberdade** do catálogo: ele só olha o que já está no balanço (lucro e patrimônio) e não projeta nada. Por isso ele **convive** com o DCF sem redundância — quando os dois divergem, a divergência é a informação (o DCF aposta em crescimento futuro; o Graham, não). E o ponto neutro da escala **não é o preço igual ao valor justo**, é 1,25× o preço: o modelo exige margem de segurança *antes* de considerar o ativo neutro. É o viés conservador de Graham feito de propósito.
 
 ### PEG Ratio
-**Plano:** Profissional · **Família:** Valuation · **Bom para:** checar se um P/L alto é caro de verdade ou justificado pelo crescimento
+**Plano:** Avançado · **Família:** Valuation · **Bom para:** checar se um P/L alto é caro de verdade ou justificado pelo crescimento
 
 - **O que é:** O P/L dividido pelo crescimento do lucro (em pontos percentuais). Responde à pergunta que o P/L sozinho não responde: "esse P/L alto é porque a empresa é cara, ou porque ela está crescendo rápido?" PEG ≈ 1 é a referência clássica de "justo, ajustado a crescimento".
 - **Na vida real:**
@@ -840,7 +840,7 @@ fazer o negócio crescer ou se manter**, em vez de ir para o acionista ou para o
 banco? É a leitura do **investimento em capital** — capex e o que financia.
 
 ### CAPEX sobre Receita
-**Plano:** Profissional · **Família:** Caixa e Investimento · **Bom para:** medir a intensidade de capital em relação ao que a empresa fatura
+**Plano:** Avançado · **Família:** Caixa e Investimento · **Bom para:** medir a intensidade de capital em relação ao que a empresa fatura
 
 - **O que é:** O quanto a empresa investe em ativos fixos (maquinários, galpões, tecnologia) para cada real de receita. Mede o "peso" do negócio: é capital-light (pouco ativo por real faturado) ou capital-intensivo (muita máquina por real vendido).
 - **Na vida real:**
@@ -850,7 +850,7 @@ banco? É a leitura do **investimento em capital** — capex e o que financia.
 - **Pegadinha:** "Menor é melhor" vale como **eficiência**, não como virtude: uma empresa com capex quase zero pode estar **subinvestindo** e perdendo espaço para quem investe. E a régua setorial é decisiva: capex de 2% é absurdo para indústria e normal para software.
 
 ### CAPEX sobre Fluxo de Caixa Operacional
-**Plano:** Profissional · **Família:** Caixa e Investimento · **Bom para:** ver se o próprio caixa da operação paga o investimento — a pergunta de sustentabilidade
+**Plano:** Avançado · **Família:** Caixa e Investimento · **Bom para:** ver se o próprio caixa da operação paga o investimento — a pergunta de sustentabilidade
 
 - **O que é:** O quanto do caixa gerado pela operação (FLOP) a empresa destina a investimentos em capital. É a pergunta de **autonomia**: o negócio paga suas próprias máquinas, ou precisa de fora para se manter?
 - **Na vida real:**
@@ -860,7 +860,7 @@ banco? É a leitura do **investimento em capital** — capex e o que financia.
 - **Pegadinha:** O oposto desta família: aqui **maior é pior** (inverso). E o denominador (FLOP) pode ser zero ou negativo — aí o indicador se abstém, porque dividir por caixa negativo não produz número legível.
 
 ### Perfil de Financiamento
-**Plano:** Profissional · **Família:** Caixa e Investimento · **Bom para:** checar se a empresa está pagando dívida ou captando capital — a direção do caixa com terceiros
+**Plano:** Avançado · **Família:** Caixa e Investimento · **Bom para:** checar se a empresa está pagando dívida ou captando capital — a direção do caixa com terceiros
 
 - **O que é:** O fluxo de caixa com financiamento (dívida e capital) normalizado pelo patrimônio. Negativo = está **pagando** dívida; positivo = está **captando** capital (emitindo dívida ou ações).
 - **Na vida real:**
@@ -880,7 +880,7 @@ governo (impostos e contribuições), e a fatia que fica na empresa para
 reinvestir. É a leitura de **eficiência fiscal** e de **autofinanciamento**.
 
 ### Alíquota Efetiva de IR
-**Plano:** Profissional · **Família:** Tributos e Retenção · **Bom para:** checar o percentual *real* de IR pago — que pode ser bem menor que a alíquota nominal por benefícios e incentivos
+**Plano:** Avançado · **Família:** Tributos e Retenção · **Bom para:** checar o percentual *real* de IR pago — que pode ser bem menor que a alíquota nominal por benefícios e incentivos
 
 - **O que é:** O imposto de renda efetivamente pago, dividido pelo lucro antes dos impostos. É a alíquota *de verdade* que sai do bolso, que pode diferir muito da alíquota nominal (34% no Brasil) por incentivos, regimes e créditos.
 - **Na vida real:**
@@ -931,7 +931,7 @@ e como isso se comporta".
 - **Pegadinha:** Tijolo e papel **não são bons nem maus** — são **exposições diferentes**. Tijolo: risco de vacância, inadimplência de locatário e iliquidez do imóvel. Papel: risco de crédito do emissor do título (sem cobertura do Fundo Garantidor de Créditos) e marcação a mercado mais volátil. O indicador só classifica; a escolha de perfil é sua.
 
 ### Diversificação de Imóveis
-**Plano:** Profissional · **Família:** FII — Portfólio · **Bom para:** medir o quanto a receita do fundo depende de poucos imóveis — concentração é risco
+**Plano:** Avançado · **Família:** FII — Portfólio · **Bom para:** medir o quanto a receita do fundo depende de poucos imóveis — concentração é risco
 
 - **O que é:** A concentração da receita do fundo em poucos imóveis, medida pelo Índice Herfindahl-Hirschman. Quanto mais a receita vem de um único imóvel-âncora, maior o risco de **um evento** (vacância súbita, sinistro, rescisão do locatário principal) derrubar a distribuição inteira.
 - **Na vida real:**
@@ -941,7 +941,7 @@ e como isso se comporta".
 - **Pegadinha:** Diversificação tem **teto**: fundo com centenas de imóveis minúsculos pode ser **excessivamente** fragmentado (imóveis pequenos, aluguel baixo, gestão cara). E concentração alta **nem sempre é ruim** — um âncora-âncora bem localizado e com contrato longo pode ser ativo, não passivo. O índice mede concentração; o julgamento de "boa" ou "ruim" depende do que está concentrado.
 
 ### Cap Rate (Retorno sobre Patrimônio)
-**Plano:** Profissional · **Família:** FII — Portfólio · **Bom para:** checar se o fundo rende bem **em relação ao que possui** — e não só em relação ao que o mercado está cobrando
+**Plano:** Avançado · **Família:** FII — Portfólio · **Bom para:** checar se o fundo rende bem **em relação ao que possui** — e não só em relação ao que o mercado está cobrando
 
 - **O que é:** A taxa de capitalização: o retorno de renda do fundo **relativo ao seu valor patrimonial**, e não ao preço de mercado. Reconstruído como dividend yield dividido pelo P/VP — a fórmula cancela o preço e sobra "renda anual por real de patrimônio".
 - **Na vida real:**
@@ -1037,18 +1037,18 @@ conseguiram calcular com qualidade.
 | 2 · Entrar e sair | Liquidez · Giro de Negociação · Beta · Amplitude Anual · Liberdade de Negociação · Volume Financeiro · Movimentação Financeira | B · B · B · P · C · C · C |
 | 3 · Negócio bom | ROE · ROIC · Margem Operacional · Margem Bruta · Margem Líquida · Margem EBITDA · ROA · Giro do Ativo · Lucro por Ação · Qualidade do Lucro · Previsibilidade de Lucro · Crescimento do Lucro · Crescimento da Receita · Crescimento do EBITDA · Crescimento do Patrimônio · Crescimento Sustentável · Capital Humano | B · C · B · B · B · B · P · P · B · P · P · P · P · P · P · P · C |
 | 4 · Renda recorrente | Dividend Yield · Payout Ratio · Momentum de Dividendos · CAGR 1 ano · CAGR 3 anos · CAGR 5 anos · Intervalo entre Dividendos · Regularidade no Intervalo · Regularidade no Valor | B · B · P · P · C · C · C · C · C |
-| 5 · Preço justo | P/L · P/VP · EV/EBITDA · EV/Receita · EV/FCF · FCF Yield · DCF · Graham · PEG · Capitalização | B · B · P · P · C · P · C · P · P · B |
-| 6 · Investimento | CAPEX/Receita · CAPEX/Fluxo Operacional · Perfil de Financiamento | P · P · P |
-| 7 · Governo | Alíquota Efetiva de IR · Carga Tributária · Taxa de Retenção | P · C · C |
-| 8 · FII | Tijolo vs Papel · Diversificação de Imóveis · Cap Rate · Vacância | B · P · P · C |
+| 5 · Preço justo | P/L · P/VP · EV/EBITDA · EV/Receita · EV/FCF · FCF Yield · DCF · Graham · PEG · Capitalização | B · B · A · A · C · A · C · A · A · B |
+| 6 · Investimento | CAPEX/Receita · CAPEX/Fluxo Operacional · Perfil de Financiamento | A · A · A |
+| 7 · Governo | Alíquota Efetiva de IR · Carga Tributária · Taxa de Retenção | A · C · C |
+| 8 · FII | Tijolo vs Papel · Diversificação de Imóveis · Cap Rate · Vacância | B · A · A · C |
 | 9 · Notas | Qualidade · Saúde Financeira · Dividendos · Futuro · Valuation | C · C · C · C · C |
 
-**Legenda:** B = Básico · P = Profissional · C = Completo.
+**Legenda:** B = Básico · A = Avançado · C = Completo.
 
-**Totais desta ficha: Básico 17 · Profissional 28 · Completo 21** — iguais a
+**Totais desta ficha: Básico 17 · Avançado 28 · Completo 21** — iguais a
 `PLANO_MINIMO_POR_INDICADOR_FUNDAMENTALISTA` (`plano.py`). É também a divisão das 3 ondas do
 backlog. A única linha em desacordo com o verbete correspondente é **CAGR 3 anos** (a ficha diz
-`C`, o verbete diz Profissional): desacordo deliberado, registrado em D28 · P23.
+`C`, o verbete diz Avançado): desacordo deliberado, registrado em D28 · P23.
 
 > Esta ficha é o **mapa de onde cada indicador mora**, não a definição. A
 > definição, os exemplos de "Na vida real" e a "Pegadinha" estão nas seções acima.
