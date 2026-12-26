@@ -156,7 +156,7 @@ um de Valuation ou de Endividamento. A sessão do canal (`Escolha de Carteira �
 
 ## Pendências abertas (a escrita do primeiro roteiro não as resolve)
 
-- [ ] `[A CONFIRMAR]` **nome exato dos planos na tela** (Básico / Avançado / Completo) e o
+- [x] **nome exato dos planos na tela** (Básico / Avançado / Completo) e o
       tier de CAGR de 3 anos e os apelidos de liquidez — aberto em D27/D28. Sem isso, o campo
       "Plano" da ficha fica `[a definir]` em 66 roteiros.
 - [ ] `[A CONFIRMAR]` se a tela do app já tem o **link do vídeo por indicador** (premissa da

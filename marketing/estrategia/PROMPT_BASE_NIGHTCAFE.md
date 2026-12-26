@@ -5,7 +5,7 @@ Usar em **todos** os vídeos da série dos indicadores.
 ## Estilo visual
 
 ```
-minimalist flat cartoon illustration, thick uniform navy outlines (#1F2A37), flat solid fills, no gradients, no texture, single flat offset shadow, limited palette of five colors max (off-white #F5F3EE, navy #1F2A37, gold #D4AF37, blue #2563EB, warm grey #D8D5CE), simple geometric shapes with rounded corners, one clear focal object, generous empty space, centered composition, 4:5 portrait, no text.
+minimalist flat cartoon illustration, thick uniform navy outlines (#1F2A37), flat solid fills, no gradients, no texture, single flat offset shadow, limited palette of five colors max (off-white #F5F3EE, navy #1F2A37, gold #D4AF37, blue #2563EB, warm grey #D8D5CE), simple geometric shapes with rounded corners, one clear focal object, generous empty space, centered composition, no text.
 ```
 
 ## Regras

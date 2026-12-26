@@ -35,7 +35,7 @@ Vamos abrir o capô desse indicador.
 
 | Áudio | Vídeo |
 |---|---|
-| "Ficha dele: Retorno sobre Patrimônio Líquido. Conhecido como ROE." | `card-ficha-branco.png` — nome por cima |
+| "Ficha dele: Retorno sobre Patrimônio Líquido." | `card-ficha-branco.png` — nome por cima |
 | "Indicador Fundamentalista | Lettering `FUNDAMENTALISTA` |
 | "Família Rentabilidade. Plano Básico do Veredito Invest." | Lettering `RENTABILIDADE · BÁSICO` |
 | "A conta é essa: lucro do ano dividido pelo patrimônio líquido." | **Infográfico grande `LUCRO DO ANO ÷ PATRIMÔNIO LÍQUIDO`** · **pausa 3 s** |
@@ -62,7 +62,7 @@ Por exemplo, impressão de peças personalizadas:
 | "Catarina teve lucro de 1400. Trinta e cinco por cento." | lado Catarina · infográfico `1.400 ÷ 4.000 = 35%` · **pausa 3 s** |
 | "Bruno teve lucro de 200. Cinco por cento." | lado Bruno · infográfico `200 ÷ 4.000 = 5%` · **pausa 3 s** |
 | "Mesma máquina, mesmo capital." | Lettering `MESMA MÁQUINA · MESMO CAPITAL` · **pausa 2 s** |
-| "O ROE mede o retorno. O motivo desse retorno pode estar nas notícias." | Lettering `MEDE O RETORNO · NÃO O MOTIVO` |
+| "O indicador mede o retorno. Não o motivo desse retorno." | Lettering `MEDE O RETORNO · NÃO O MOTIVO` |
 
 **Tempo:** 30 s · 2 takes · 44 palavras
 
@@ -79,8 +79,8 @@ Quando ele engana.
 |---|---|
 | "Vamos supor a mesma Catarina, mas agora ela pegou emprestado 3000 reais do banco." | `alavanca-pesar.png` · **pausa 2 s** |
 | "Lucro: 1000, porque pagou 400 de juros. Dinheiro dos donos: 1000." | Lettering `LUCRO R$ 1.000 · DONOS R$ 1.000` |
-| "ROE: cem por cento." | `moeda-dobrar.png` · `ROE: 100%` · **pausa 3 s** |
-| "Ela ganhou menos, e o ROE subiu." | Lettering `ALTO ≠ RENTÁVEL` · **pausa 2 s** |
+| "O indicador bate cem por cento." | `moeda-dobrar.png` · `ROE: 100%` · **pausa 3 s** |
+| "Ela ganhou menos, e o valor do indicador disparou." | Lettering `ALTO ≠ RENTÁVEL` · **pausa 2 s** |
 | "Antes de comemorar um número alto questione quanto dele é dinheiro emprestado!" | Lettering `QUANTO É EMPRESTADO?` |
 
 **Tempo:** 30 s · 2 takes · 38 palavras
@@ -131,7 +131,7 @@ Medição: `py tools/count_indicator_words.py marketing/VIDEOS/IND-F3-01-ROE/ROT
 
 **Título (50 car.):** `ROE: quanto o seu dinheiro rendeu dentro do negócio`
 
-**Thumbnail:** `O QUE É ROE` (11 car.) · layout da família Rentabilidade
+**Thumbnail:** `O QUE É ROE` (11 car.) · layout da família Rentabilidade · arquivo: `thumbnail.png` (1008×1792, padrão do Veredito Invest)
 
 **Descrição:**
 

@@ -375,3 +375,110 @@ doc de integração **e o guia de rituais de conteúdo**. Quem trabalha em conte
 **Valor:** alinha o backend com as premissas do negócio: o CAGR de 5 anos é um filtro de qualidade de dividendos, e não um indicador de "classe A" para análise de valuations. A diferença entre 3 e 5 anos é de **horizonte temporal**, não de complexidade técnica.
 
 **Não fazer:** colocar CAGR 5a no Básico ou Completo - o Avançado tem o conjunto completo de análise fundamentalista de dividendos.
+
+---
+
+## Produção de vídeo (roteiro, overlays, carrossel)
+
+### A tabela de Timing copia os números do tool, inclusive os feios
+
+**Prática:** as colunas **Derivado** e **ppm** da tabela são a saída do
+`count_indicator_words.py` (`derivado = arredonda(palavras ÷ 120 ppm ÷ 5 s) × 5`;
+`ppm = palavras ÷ derivado × 60`), nunca uma conta manual por slot. **Tela sem voz** =
+slot − derivado; quando dá negativo, escrever o overflow explícito (`−5 s (overflow)`) e
+deixar na tabela. Flag de bloco acima de 130 ppm em slot curto (15–20 s) é **artifact do
+arredondamento de 5 s**, não fala comprida: o que vale é o total na banda e o derivado
+caber no slot. Toda linha `**Tempo:** N palavras` do bloco é parte do roteiro e mentiu se
+não bate com o tool.
+
+**Valor:** tabela estimada "a olho" sai com 120 ppm em toda linha — parece compliance e a
+montagem não fecha. Na reescrita dos 6 roteiros IFR (25/12/2026) as 30 linhas da tabela
+foram sincronizadas com o tool, e o overflow honesto do B4 do Connors informou a edição em
+vez de escondê-la.
+
+**Não fazer:** "corrigir" flag de bloco mudando contagem ou escondendo overflow; editar
+texto dos blocos sem re-rodar o tool antes de declarar a tabela fechada.
+
+---
+
+### Corte 2:00 tem banda de 190–210 palavras — o FORA DA BANDA do tool é ruído esperado
+
+**Prática:** no formato curto de 5 blocos (1 caso que funciona + 1 que engana), a banda
+combinada é **190–210 palavras faladas** (≈90–100 s de fala a ~120 ppm, sobrando 20–30 s de
+cartela/tela sem voz dentro dos 2:00). A banda "140–180" que o tool imprime para o formato
+curto está desatualizada: o flag `FORA DA BANDA` num roteiro de 190–198 não é defeito, e
+não se corta conteúdo para satisfazê-lo.
+
+**Valor:** os 6 roteiros IFR (190–198) fecharam dentro da banda real com os dois exemplos
+intactos. Sem registrar a banda combinada, a sessão seguinte "conserta" um flag que já foi
+julgado e amputa função de bloco.
+
+**Não fazer:** tratar o flag da banda antiga como blocker; nem medir o corte pela banda dos
+5:00 (520–640) — são formatos com bandas próprias.
+
+---
+
+### Reescrita com menos casos varre referências, órfãos e docs dependentes na mesma passada
+
+**Prática:** ao reduzir o número de exemplos de um roteiro (2→1), três varreduras fecham o
+trabalho: (1) `grep` das referências `overlays/*.png` no ROTEIRO **contra os arquivos em
+disco** — deletar só depois de confirmação do usuário, e conferir também o **órfão
+inverso** (T2-04 usava `falha-2` e deixava `falha-1` órfã; o slot usado não segue convenção);
+(2) docs dependentes da estrutura antiga (CHECKLIST, NOTAS_EDICAO, metadados) são
+**sinalizados na entrega**, não reescritos em silêncio; (3) re-contagem pelo tool depois de
+cada leva de edição.
+
+**Valor:** 11 overlays viraram órfãos na redução para 1 caso por vídeo; sem a varredura
+referência-vs-disco, órfão vira "asset que alguém acha que o roteiro usa". Doc de instrução
+descrevendo estrutura antiga é a porta pela qual ela volta (mesmo mecanismo da cartela
+aposentada).
+
+**Não fazer:** assumir que o caso ativo é sempre `-1`; apagar órfão sem perguntar; reescrever
+CHECKLIST por conta própria enquanto a decisão do formato não está batida.
+
+---
+
+### Texto do carrossel vem do roteiro, block por block; overflow se confere por bbox
+
+**Prática:** o JSON do `gerar_carrossel` preenche `kicker/titulo/subs` lendo o ROTEIRO:
+01-gancho = pergunta do B1, 02-ficha = ficha do B2, 03-medicao = faixas/limites do B2,
+04-funciona = o caso do B3, 05-falha = o caso do B4, 06-destino = o aviso do B5; as 6
+`saidas` da legenda espelham os blocos. O painel de texto **cresce para caber** — a
+verificação de overflow é o **bbox da camada alfa do `NN-*-texto.png`** (inferior ≤ 1331
+num card de 1350), não inspeção visual card a card.
+
+**Valor:** o carrossel deixa de ser conteúdo novo a escrever e vira a mesma fala em seis
+tela — coerente com o vídeo e conferível por script numa passada.
+
+**Não fazer:** inventar texto de card fora dos blocos do roteiro; nem revisar visualmente 36
+cards quando o bbox responde a pergunta.
+
+---
+
+### Asset perdido se reconstrói por pixels a partir do irmão de layout, com verificação por bbox
+
+**Prática:** regenerar um overlay cujo crop/script gerador se perdeu (o `generate_falha` da
+skill ficou inutilizável) parte do arquivo **irmão que compartilha o layout do card**
+(T2-07 `falha-1` foi feita a partir da `falha-1` do T2-06): limpar o retângulo do cartão e a
+banda de lettering, redesenhar só o que muda (baseline/spike, limiar, texto), e **verificar
+as bboxes da balança e das velas idênticas às da fonte**.
+
+**Valor:** preserva a identidade visual da família quando o gerador não roda; a bbox idêntica
+prova que o que mudou foi só o gráfico, não a arte-base.
+
+**Não fazer:** gerar do zero quando existe irmão de layout no repositório — não casa com o
+resto da família.
+
+---
+
+### Scripts de produção rodam em Python específico — conferir antes de assumir
+
+**Prática:** `impl.py` (skill `criar-roteiro-video-indicador`, overlays e carrossel) precisa
+de Pillow e roda com `D:\Tools\Python314\python.exe` (PIL resolvido de
+`C:\Users\iguim\AppData\Local\Temp\opencode\pylibs`); `count_indicator_words.py` roda com o
+python do venv do `veredito-api` e recebe **um** `ROTEIRO.md` por chamada, não uma pasta.
+
+**Valor:** o python do venv não tem PIL, e `python`/`python3` no PATH são stubs da MS Store —
+a tentativa errada custa os primeiros minutos de toda sessão de geração e parece bug do script.
+
+**Não fazer:** rodar os dois scripts com o mesmo binário, nem passar diretório ao contador.

@@ -40,7 +40,7 @@ Vamos abrir o capô desse índice.
 | Áudio | Vídeo |
 |---|---|
 | "Ficha: IFR - Índice de Força Relativa (ou RSI) Clássico. Indicador técnico" | `overlays/ficha.png` — nome por cima |
-| "Família Osciladores e Momentum. Plano Avançado do Veredito Invest." | `overlays/ficha.png` |
+| "Família Osciladores  e Momentum. Plano Avançado do Veredito Invest." | `overlays/ficha.png` |
 | "Ele funciona como um termômetro de fôlego: mede quando o negócio ficou exagerado de um lado." | `overlays/ficha.png` · **pausa 3 s** |
 | "varia de 0 a 100. 30 é baixo = preço caiu demais. 70 é alto = excesso de otimismo." | `escala-rsi.png` **pausa 2 s** |
 | "Ele não diz se o negócio é bom." | Lettering `NÃO MEDE O NEGÓCIO` · **pausa 2 s** |
@@ -111,9 +111,9 @@ Quando ele engana.
 
 ## Texto corrido para decorar
 
-As vendas de um negócio caíram vários dias seguidos. Já acabou o perrengue ou segue desgastado? Essa é a pergunta do IFR Clássico.
+As vendas de um negócio caíram vários dias seguidos. Já acabou o perrengue ou segue ladeira abaixo? Essa é a pergunta do IFR Clássico.
 
-Vamos abrir o capô desse índice. Ficha: IFR - Índice de Força Relativa (ou RSI) Clássico. Indicador técnico. Família Osciladores e Momentum. Plano Avançado do Veredito Invest. Ele funciona como um termômetro de fôlego: mede quando o negócio ficou exagerado de um lado. Varia de 0 a 100. 30 é baixo = preço caiu demais. 70 é alto = excesso de otimismo. Ele não diz se o negócio é bom.
+Vamos abrir o capô desse índice. Ficha: IFR - Índice de Força Relativa (ou RSI) Método Clássico. Indicador técnico. Família Osciladores e Momentum. Plano Avançado do Veredito Invest. Ele funciona como um termômetro de fôlego: mede quando o negócio ficou exagerado de um lado. Varia de 0 a 100. 30 é baixo = preço caiu demais. 70 é alto = excesso de otimismo. Ele não diz se o negócio é bom.
 
 **QUANDO FUNCIONA — exemplos absurdos:**
 O motoboy teve 3 dias de chuva: índice caiu para 28. No 4º dia, a chuva acabou. Subiu para 32, com tendência de subir mais. O quiosque vendeu 40% menos celulares antigos: índice em 35 por 10 dias. No dia 15, virou: subiu para 42.
@@ -129,12 +129,12 @@ O marido de aluguel perdeu um cliente no último minuto (R$ 400). Índice caiu p
 
 **Título (58 car.):** `IFR Clássico: quando o micro-negócio esgota o cansaço`
 
-**Thumbnail:** `ESGOTAÇÃO ≠ OPORTUNIDADE` (21 car.) · layout da família Osciladores e Momentum
+**Thumbnail:** `ESGOTADO ≠ OPORTUNIDADE` (21 car.) · layout da família Osciladores e Momentum · arquivo: `capa_ifr.png` (capa premium GIMP, 1008×1792)
 
 **Descrição:**
 
 ```
-O IFR Clássico funciona como um termômetro de fôlego: mostra quando o micro-negócio ficou exagerado de um lado — e avisa quando o cansaço começa a aliviar.
+O IFR Clássico funciona como um termômetro de fôlego: mostra quando o negócio ficou exagerado de um lado — e avisa quando a tendência começa a aliviar.
 
 Funciona bem quando: movimento sustentado por vários dias, com tempo suficiente para o indicador reagir (motoboy com chuva, quiosque com nova geração de celular)
 Falha quando: reação a evento único ou padrão sazonal conhecido (cancelamento de cliente, dia das mães)

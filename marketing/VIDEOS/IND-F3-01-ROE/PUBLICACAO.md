@@ -121,7 +121,7 @@ oferta.
 - [ ] Ficha conferida contra o app (✅ 20/12/2026): nome `Retorno sobre Patrimônio Líquido (ROE)`
       (`nomesIndicadores.ts`), família **Rentabilidade**, plano **Básico**
 - [ ] Contagem de palavras: `py tools/count_indicator_words.py marketing/VIDEOS/IND-F3-01-ROE/ROTEIRO.md`
-      → 167 palavras, banda 140–180 ✅ (20/12/2026)
+      → 165 palavras, banda 140–180 ✅ (24/12/2026, após a revisão do roteiro)
 - [ ] Playlist do vídeo: **Escolha de Carteira — fundamentalistas** (criar antes, ver o guia do canal)
 - [ ] Atribuição da música BenSound na descrição
 

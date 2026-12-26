@@ -231,7 +231,7 @@ Regra da série: perde B2, B6 e detalha B4/B7. Nunca corta B1, B3 (ficha + fórm
 
 **Título (55 car.):** `Margem Operacional: o que sobra antes de juros e impostos`
 
-**Thumbnail:** `O QUE SOBRA` (11 car.) · layout da família Rentabilidade.
+**Thumbnail:** `O QUE SOBRA` (11 car.) · layout da família Rentabilidade · arquivo: `thumbnail.png` (1008×1792, gerada pela skill)
 
 **Descrição:**
 

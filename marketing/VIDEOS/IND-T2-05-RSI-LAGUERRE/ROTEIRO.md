@@ -6,13 +6,13 @@
 | **Formato** | **2:00** (feed vertical / busca) · tolerável 1:40–2:05 |
 | **Trilha** | A (canal aberto) · aquisição |
 | **Palavra-chave** | `IFR de Laguerre` (início do título) |
-| **Analogia** | **Filtro que corta o atraso** — reage rápido como um termômetro sem memória longa |
+| **Analogia** | **Filtro de reatividade** — usa quatro estágios para reagir antes do IFR comum |
 | **Prompt base** | `../../estrategia/PROMPT_BASE_NIGHTCAFE.md` |
 | **Referência de formato** | `../IND-F3-01-ROE/ROTEIRO.md` (ritual de 5 blocos, D36) |
-| **Fonte técnica** | `veredito-api/.../indicadores/tecnicos/rsi.py` (`RsiLaguerre`, `periodo=14`, `gamma=0.5`, **código corrigido em 09/08/2026: saída de 30 / 70**) |
+| **Fonte técnica** | `veredito-api/.../indicadores/tecnicos/rsi.py` (`RsiLaguerre`, filtro de 4 estágios gamma 0.5, escala 0–100, saída `30`/`70`) |
 | **Sessão do canal** | `Reversão e Momento — indicadores técnicos` (planejada — D37) |
-| **Personalidade na família** | O **mais sensível** da família: reage rápido, mas pode gerar mais sinais falsos. |
-| **Exemplos (bloco 3/4)** | Personal trainer de condomínio (D) · sorvete na praia / milho verde na orla (F) — BANCO_EXEMPLOS_MICRONEGOCIOS.md |
+| **Personalidade na família** | O **acelerado**: antecipa os sinais, mas traz ruído de curto prazo. |
+| **Exemplos (bloco 3/4)** | Personal trainer (D) — funciona; domingo de vento (F) — falha — `BANCO_EXEMPLOS_MICRONEGOCIOS.md` |
 
 ---
 
@@ -26,10 +26,10 @@ Ver `NOTAS_EDICAO.md` nesta pasta.
 
 | Áudio | Vídeo |
 |---|---|
-| "E se o IFR Clássico demorasse tanto para acompanhar o preço?" | `overlays/ficha.png` entra por baixo |
+| "E se o IFR reagisse mais rápido para acompanhar o preço?" | `overlays/ficha.png` entra por baixo |
 | "Essa é a proposta do Laguerre." | Lettering `LAGUERRE · MENOS ATRASO` · **pausa 3 s** |
 
-**Tempo:** 15 s · 2 takes · 20 palavras
+**Tempo:** 15 s · 2 takes · 17 palavras
 
 ---
 
@@ -41,11 +41,11 @@ Desvirando a pedra pra ver o que tem embaixo.
 |---|---|
 | "Ficha: IFR (ou RSI) de Laguerre. Indicador técnico." | `overlays/ficha.png` — nome por cima |
 | "Família Osciladores e Momentum. Plano Avançado do Veredito Invest." | Lettering `AVANÇADO` |
-| "Usa um filtro de 4 estágios (Laguerre) para reagir bem rápido." | Infográfico `FILTRO L0 → L1 → L2 → L3 (γ = 0,5)` · **pausa 3 s** |
-| "A escala continua de zero a cem pontos, saída em 30/70." | `escala-rsi.png` · lettering `0–100 · 30/70` · **pausa 2 s** |
+| "Usa um filtro de 4 estágios para reagir rápido." | Infográfico `FILTRO L0 → L1 → L2 → L3 (γ = 0,5)` · **pausa 3 s** |
+| "A escala é zero a cem, saída em 30 e 70." | `escala-rsi.png` · lettering `0–100 · 30/70` |
 | "Ele não diz se o negócio é bom." | Lettering `NÃO MEDE O NEGÓCIO` |
 
-**Tempo:** 30 s · 2 takes · 46 palavras
+**Tempo:** 30 s · 2 takes · 45 palavras
 
 ---
 
@@ -56,12 +56,13 @@ Quando ele funciona:
 
 | Áudio | Vídeo |
 |---|---|
-| "O personal trainer de condomínio viu a agenda esvaziar em 3 dias." | Gráfico de agenda → curva caindo |
-| "Clássico ficou 15 dias no mesmo patamar. Laguerre viu a queda logo no dia 3." | Gráfico comparando IFR Clássico vs Laguerre · **pausa 2 s** |
-| "Na volta dos alunos, Laguerre sinalizou com 3 dias de antecedência: dias 4 e 5 em vez de 7 e 8." | Setas mostrando diferença de timing · **pausa 2 s** |
-| "Ele enxuga o atraso entre o movimento começar e o aviso sair." | Texto `MENOS ATRASO = SINAL MAIS CEDO` |
+| "O personal trainer viu a agenda esvaziar em 3 dias." | `overlays/sucesso-1.png` |
+| "Clássico ficou 15 dias parado. Laguerre sentiu a queda no dia 3." | `overlays/sucesso-1.png` · **pausa 2 s** |
+| "Na volta, Laguerre sinalizou com 3 dias de antecedência." | `overlays/sucesso-1.png` · **pausa 2 s** |
+| "Ele enxuga o atraso entre o movimento começar e o aviso sair." | Texto `MENOS ATRASO = SINAL CEDO` |
+| "Para o personal trainer, sentir antes é salvar a agenda e virar o dia." | `overlays/sucesso-1.png` |
 
-**Tempo:** 30 s · 2 takes · 39 palavras
+**Tempo:** 30 s · 2 takes · 57 palavras
 
 ---
 
@@ -72,15 +73,13 @@ Quando ele engana.
 
 | Áudio | Vídeo |
 |---|---|
-| "O vendedor de milho na orla teve um domingo de vento e quase não vendeu. Laguerre tocou 35 na segunda." | Gráfico com queda abrupta |
-| "Mas foi um dia isolado, não tendência. Sinal foi falso." | Lettering `SUSTO ≠ MUDANÇA` |
-| "E na primeira semana quente de janeiro, a linha subiu de repente: parecia virada de tendência, era só começo de temporada." | Gráfico com salto no início do verão |
-| "A linha pode ir de zero a cem em 1 ou 2 pregões." | Curva subindo abrupta |
-| "Pode confundir movimento normal com virada real." | Texto `RUÍDO = SINAIS FALSOS` |
-| "Para calcular, precisa de janela suficiente:" | Lettering `MÍN. 15 PREGÕES (14 + 1)` |
-| "Sem histórico, o indicador não aparece." | Lettering `SEM HISTÓRICO → SEM SINAL` |
+| "O vendedor de milho na orla teve um domingo de vento e não vendeu." | `overlays/falha-1.png` |
+| "Laguerre tocou 35 na segunda, mas foi só um dia de vento, não tendência." | `overlays/falha-1.png` · **pausa 2 s** |
+| "A linha reage tão rápido que confunde ruído com virada real." | Lettering `SUSTO ≠ MUDANÇA` |
+| "Na orla, o barulho de um domingo virou sinal falso, sem virada real." | `overlays/falha-1.png` |
+| "Sem 15 pregões de histórico, ele não aparece." | Lettering `MÍN. 15 PREGÕES` · **pausa 2 s** |
 
-**Tempo:** 30 s · 2 takes · 43 palavras
+**Tempo:** 30 s · 2 takes · 60 palavras
 
 ---
 
@@ -89,9 +88,9 @@ Quando ele engana.
 | Áudio | Vídeo |
 |---|---|
 | — | Cartela `EDUCAÇÃO · NÃO RECOMENDAÇÃO` · **6 s sem voz** |
-| "Laguerre é para quem quer reagir rápido. Mas fique atento ao barulho." | Lettering `MAIS REATIVO = MAIS RUÍDO` |
+| "Laguerre é para quem quer reagir rápido. Mas atenção ao barulho." | Lettering `MAIS REATIVO = MAIS RUÍDO` |
 
-**Tempo:** 15 s · 1 take · 7 palavras
+**Tempo:** 15 s · 1 take · 11 palavras
 
 ---
 
@@ -99,28 +98,28 @@ Quando ele engana.
 
 | Bloco | Início | Duração | Palavras | Derivado (120 ppm) | ppm | Tela sem voz |
 |---|---|---|---|---|---|---|
-| B1 | 0:00 | 0:15 | 20 | 10 s | 120 | 3 s |
-| B2 | 0:15 | 0:30 | 46 | 25 s | 110 | 7 s |
-| B3 | 0:45 | 0:30 | 39 | 20 s | 117 | 8 s |
-| B4 | 1:15 | 0:30 | 43 | 20 s | 129 | 7 s |
-| B5 | 1:45 | 0:15 | 7 | 5 s | 84 | 6 s |
-| | **Total** | **2:00** | **155** | **~78 s fala** | **~78 ppm** | **~31 s** |
+| B1 | 0:00 | 0:15 | 17 | 10 s | 102 | 5 s |
+| B2 | 0:15 | 0:30 | 45 | 20 s | 135 | 10 s |
+| B3 | 0:45 | 0:30 | 57 | 30 s | 114 | 0 s |
+| B4 | 1:15 | 0:30 | 60 | 30 s | 120 | 0 s |
+| B5 | 1:45 | 0:15 | 11 | 5 s | 132 | 10 s |
+| | **Total** | **2:00** | **190** | **~95 s fala** | **~120 ppm** | **~25 s** |
 
 ---
 
 ## Texto corrido para decorar
 
-E se o IFR Clássico demorasse tanto para acompanhar o preço? Essa é a proposta do Laguerre.
+E se o IFR reagisse mais rápido para acompanhar o preço? Essa é a proposta do Laguerre.
 
-Ficha: IFR (ou RSI) de Laguerre. Indicador técnico. Família Osciladores e Momentum. Plano Avançado do Veredito Invest. Usa um filtro de 4 estágios (Laguerre) para reagir bem rápido. A escala continua de zero a cem pontos, saída em 30/70. Ele não diz se o negócio é bom.
+Ficha: IFR (ou RSI) de Laguerre. Indicador técnico. Família Osciladores e Momentum. Plano Avançado do Veredito Invest. Usa um filtro de 4 estágios para reagir rápido. A escala é zero a cem, saída em 30 e 70. Ele não diz se o negócio é bom.
 
 **QUANDO FUNCIONA:**
-O personal trainer de condomínio viu a agenda esvaziar em 3 dias. Clássico ficou 15 dias no mesmo patamar. Laguerre viu a queda logo no dia 3. Na volta dos alunos, Laguerre sinalizou com 3 dias de antecedência: dias 4 e 5 em vez de 7 e 8. Ele enxuga o atraso entre o movimento começar e o aviso sair.
+O personal trainer viu a agenda esvaziar em 3 dias. Clássico ficou 15 dias parado. Laguerre sentiu a queda no dia 3. Na volta, Laguerre sinalizou com 3 dias de antecedência. Ele enxuga o atraso entre o movimento começar e o aviso sair. Para o personal trainer, sentir antes é salvar a agenda e virar o dia.
 
 **QUANDO FALHA:**
-O vendedor de milho na orla teve um domingo de vento e quase não vendeu. Laguerre tocou 35 na segunda. Mas foi um dia isolado, não tendência. Sinal foi falso. E na primeira semana quente de janeiro, a linha subiu de repente: parecia virada de tendência, era só começo de temporada. A linha pode ir de zero a cem em 1 ou 2 pregões. Pode confundir movimento normal com virada real. Para calcular, precisa de janela suficiente: 15 pregões (14 + 1). Sem histórico, o indicador não aparece.
+O vendedor de milho na orla teve um domingo de vento e não vendeu. Laguerre tocou 35 na segunda, mas foi só um dia de vento, não tendência. A linha reage tão rápido que confunde ruído com virada real. Na orla, o barulho de um domingo virou sinal falso, sem virada real. Sem 15 pregões de histórico, ele não aparece.
 
-Laguerre é para quem quer reagir rápido. Mas fique atento ao barulho.
+Laguerre é para quem quer reagir rápido. Mas atenção ao barulho.
 
 ---
 
@@ -136,7 +135,7 @@ Laguerre é para quem quer reagir rápido. Mas fique atento ao barulho.
 
 **Título (58 car.):** `IFR de Laguerre: o filtro que corta o atraso`
 
-**Thumbnail:** `MENOS ATRASO = MAIS RUÍDO` (21 car.) · layout da família Osciladores e Momentum
+**Thumbnail:** `MENOS ATRASO = MAIS RUÍDO` (21 car.) · layout da família Osciladores e Momentum · arquivo: `thumbnail.png` (1008×1792, gerada pela skill)
 
 **Descrição:**
 
@@ -144,11 +143,11 @@ Laguerre é para quem quer reagir rápido. Mas fique atento ao barulho.
 O IFR de Laguerre usa um filtro de 4 estágios para reagir mais rápido que o Clássico — mas isso traz mais sinais falsos.
 
 Funciona bem quando: o movimento muda rápido e antecipar dias faz diferença (personal trainer com agenda esvaziando, virada de alunos)
-Falha quando: um dia isolado ou a virada de temporada geram sinais falsos (domingo de vento na orla, primeira semana quente)
+Falha quando: um dia isolado gera sinal falso (domingo de vento na orla) ou histórico curto impede o cálculo
 
 00:00 A pergunta
 00:15 Ficha e filtro de 4 camadas
-00:45 Memória curta vs longa
+00:45 Reação rápida vs IFR clássico
 01:15 O preço da velocidade
 01:45 Educação · Não recomendação
 

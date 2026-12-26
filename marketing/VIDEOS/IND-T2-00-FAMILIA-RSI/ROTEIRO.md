@@ -129,7 +129,7 @@ O indicador certo é o que combina com o ritmo dos seus ativos.
 
 **Título (58 car.):** `IFR: escolha o alarme certo para o seu ativo`
 
-**Thumbnail:** `7 TIPOS = 7 RITMOS` (16 car.) · layout da família Osciladores e Momentum
+**Thumbnail:** `7 TIPOS = 7 RITMOS` (16 car.) · layout da família Osciladores e Momentum · arquivo: `thumbnail.png` (1008×1792, gerada pela skill)
 
 **Descrição:**
 

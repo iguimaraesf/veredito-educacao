@@ -1,0 +1,312 @@
+<?xml version="1.0" standalone="no"?>
+<mlt LC_NUMERIC="C" version="7.41.0" title="Shotcut version 26.9.27" producer="main_bin">
+  <profile description="automatic" width="1080" height="1920" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="9" display_aspect_den="16" frame_rate_num="30" frame_rate_den="1" colorspace="709"/>
+  <playlist id="main_bin">
+    <property name="shotcut:colorTransfer"></property>
+    <property name="xml_retain">1</property>
+  </playlist>
+  <producer id="black" in="00:00:00.000" out="00:01:58.033">
+    <property name="length">00:01:58.067</property>
+    <property name="eof">pause</property>
+    <property name="resource">0</property>
+    <property name="aspect_ratio">1</property>
+    <property name="mlt_service">color</property>
+    <property name="mlt_image_format">rgba</property>
+    <property name="set.test_audio">0</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="00:00:00.000" out="00:01:58.033"/>
+  </playlist>
+  <chain id="chain0" out="00:01:58.033">
+    <property name="length">00:01:58.067</property>
+    <property name="eof">pause</property>
+    <property name="resource">tratado/cortado.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">1080</property>
+    <property name="meta.media.0.codec.height">1920</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">8978702</property>
+    <property name="meta.attr.0.stream.handler_name.markup">VideoHandler</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">aac</property>
+    <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
+    <property name="meta.media.1.codec.bit_rate">324735</property>
+    <property name="meta.attr.1.stream.handler_name.markup">SoundHandler</property>
+    <property name="meta.attr.major_brand.markup">isom</property>
+    <property name="meta.attr.minor_version.markup">512</property>
+    <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+    <property name="meta.attr.encoder.markup">Lavf63.1.102</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-22T02:42:09</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">1080</property>
+    <property name="meta.media.height">1920</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="shotcut:hash">9c051878a5076418f3dfb747ee59d65f</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:caption">cortado.mp4</property>
+  </chain>
+  <playlist id="playlist0">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1</property>
+    <entry producer="chain0" in="00:00:00.000" out="00:01:58.033"/>
+    <filter id="filter0">
+      <property name="iec_scale">1</property>
+      <property name="prefix">meta.audio.track.1.audio_level.</property>
+      <property name="mlt_service">audiolevel</property>
+      <property name="shotcut:filter">audioLevel</property>
+      <property name="shotcut:hidden">1</property>
+      <property name="shotcut:hiddenPosition">post</property>
+    </filter>
+  </playlist>
+  <tractor id="tractor0" title="Shotcut version 26.9.27" in="00:00:00.000" out="00:01:58.033">
+    <property name="shotcut:colorTransfer"></property>
+    <property name="shotcut">1</property>
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:projectFolder">0</property>
+    <property name="shotcut:processingMode">Native8Cpu</property>
+    <track producer="background"/>
+    <track producer="playlist0"/>
+    <transition id="transition0">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="threads">0</property>
+      <property name="disable">1</property>
+    </transition>
+    <transition id="transition1">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="duck_threshold">0</property>
+      <property name="duck_attenuation">-12</property>
+      <property name="duck_level">0</property>
+      <property name="duck_fade_in">1500</property>
+      <property name="duck_fade_out">250</property>
+      <property name="prefix">meta.audio.track.1.</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <filter id="filter1">
+      <property name="feed">Faixa de legendas 1</property>
+      <property name="lang">por</property>
+      <property name="mlt_service">subtitle_feed</property>
+      <property name="shotcut:hidden">1</property>
+      <property name="text">1
+00:00:00,000 --&gt; 00:00:02,800
+As vendas de um negócio, cairam,
+
+2
+00:00:02,800 --&gt; 00:00:05,020
+vários dias seguidos.
+
+3
+00:00:05,020 --&gt; 00:00:08,060
+Já esgotou o cansaço ou segue 
+
+4
+00:00:08,060 --&gt; 00:00:09,680
+desgastrado?
+
+5
+00:00:09,680 --&gt; 00:00:11,560
+Essa é a pergunta que o EFR
+
+6
+00:00:11,560 --&gt; 00:00:13,320
+clássico responde.
+
+7
+00:00:13,320 --&gt; 00:00:17,490
+Fichador EFR, ou RAC clássico,
+
+8
+00:00:17,490 --&gt; 00:00:20,540
+é indicador técnico da
+
+9
+00:00:20,540 --&gt; 00:00:22,820
+família, ou seladores e
+
+10
+00:00:22,820 --&gt; 00:00:23,760
+momento,
+
+11
+00:00:23,760 --&gt; 00:00:25,990
+está no plano avançado do
+
+12
+00:00:25,990 --&gt; 00:00:27,840
+veridito investe.
+
+13
+00:00:27,840 --&gt; 00:00:30,340
+Se funciona como um termômetro
+
+14
+00:00:30,340 --&gt; 00:00:32,860
+de folgul, mede tanto, um
+
+15
+00:00:32,860 --&gt; 00:00:34,680
+negócio ficou exagerado de
+
+16
+00:00:34,680 --&gt; 00:00:35,680
+um lado.
+
+17
+00:00:35,680 --&gt; 00:00:38,870
+30 é baixo, significa preço
+
+18
+00:00:38,870 --&gt; 00:00:41,630
+caiu demais, 70 é alto,
+
+19
+00:00:41,630 --&gt; 00:00:44,600
+significa excesso de otimismo.
+
+20
+00:00:44,600 --&gt; 00:00:46,880
+Ele não diz se o negócio é
+
+21
+00:00:46,880 --&gt; 00:00:47,500
+bom.
+
+22
+00:00:47,500 --&gt; 00:00:48,500
+Exemplos.
+
+23
+00:00:48,500 --&gt; 00:00:52,090
+O motorbói teve três dias de
+
+24
+00:00:52,090 --&gt; 00:00:55,660
+chuva, aí o índice cai pra
+
+25
+00:00:55,660 --&gt; 00:00:57,120
+28.
+
+26
+00:00:57,120 --&gt; 00:01:00,210
+No quarto dia, a chuva acabou,
+
+27
+00:01:00,210 --&gt; 00:01:02,440
+ele sobe pra 32.
+
+28
+00:01:02,440 --&gt; 00:01:05,530
+Outro, o que eu acho que vendeu
+
+29
+00:01:05,530 --&gt; 00:01:09,540
+40% o menos celulares antígicos,
+
+30
+00:01:09,540 --&gt; 00:01:12,600
+índice em 35 por 10
+
+31
+00:01:12,600 --&gt; 00:01:13,600
+dias.
+
+32
+00:01:13,600 --&gt; 00:01:17,540
+No dia 15, virou, aí eu subi
+
+33
+00:01:17,540 --&gt; 00:01:21,760
+pra 42, e quando que ele falha,
+
+34
+00:01:21,760 --&gt; 00:01:24,760
+um mil, mais de aluguel,
+
+35
+00:01:24,760 --&gt; 00:01:27,330
+perdeu um cliente no último
+
+36
+00:01:27,330 --&gt; 00:01:31,220
+minuto, 40% reais, vamos dizer.
+
+37
+00:01:31,220 --&gt; 00:01:33,760
+O índice caiu pra 30 no mesmo
+
+38
+00:01:33,760 --&gt; 00:01:34,360
+dia.
+
+39
+00:01:34,360 --&gt; 00:01:36,660
+Cancei alamento isolado, não
+
+40
+00:01:36,660 --&gt; 00:01:38,890
+é tendência, ele fica três
+
+41
+00:01:38,890 --&gt; 00:01:41,840
+dias em 30, outro, na locatória
+
+42
+00:01:41,840 --&gt; 00:01:45,430
+de kit de festa, o dia das mães
+
+43
+00:01:45,430 --&gt; 00:01:49,290
+rendeu menos, parecia queda,
+
+44
+00:01:49,290 --&gt; 00:01:52,240
+mas aí voltou ao normal,
+
+45
+00:01:52,240 --&gt; 00:01:54,830
+caso que é assim, engana, sem
+
+46
+00:01:54,830 --&gt; 00:01:57,720
+histórico, ele não aparece.
+
+</property>
+    </filter>
+  </tractor>
+</mlt>

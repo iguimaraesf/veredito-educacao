@@ -40,4 +40,16 @@ B5  →  lettering fixo `EDUCAÇGIÃO · NÃO RECOMENDAÇÃO` (sem imagem)
 ```bash
 cd marketing/VIDEOS/IND-F3-01-ROE/data
 # Manter apenas PNGs; JPGs e CSV já foram removidos
+
+## Overlays (skill atual)
+
+| Arquivo | Descrição | Bloco do roteiro |
+|---------|-----------|------------------|
+| `ficha.png` | Ficha do indicador ROE (2 colunas) | **B2** |
+| `lettering-roe.png` | Lettering do indicador ROE | **B1, B2** |
+| `escala-roe.png` | Escala do indicador ROE | **B3** |
+
+```bash
+cd marketing/VIDEOS/IND-F3-01-ROE/data
+# Manter apenas PNGs; JPGs e CSV já foram removidos
 ```

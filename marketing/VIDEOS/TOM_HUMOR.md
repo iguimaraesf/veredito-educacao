@@ -6,7 +6,8 @@ lettering e exemplos.
 ## Ideia-mestre
 
 **Eu não sou economista.** Não devo nada a jargão — isso é vantagem: explico o indicador
-sem tradutor, com exemplo de rua. A autodeclaração pode aparecer no gancho ou no fecho
+sem tradutor, com exemplo de rua, para que ninguém tenha que saber todos os detalhes sórdidos
+de macro-economia, matemática ou estatística. A autodeclaração pode aparecer no gancho ou no fecho
 (variantes abaixo), nunca como desculpa: é o crédito do método.
 
 ## Formato fixo dos blocos
@@ -27,9 +28,8 @@ arquivo — o roteiro não replica o menu.
 ## B1 — Gancho: autodeclaração ("não sou economista")
 
 - "Eu não sou economista. Então vou te explicar um indicador financeiro como se fosse o motor da minha moto."
-- "Nenhum economista vai aprovar os exemplos deste vídeo. O indicador vai."
-- "Eu não sei o que é 'côncavo' em economia. Mas sei quando meu fôlego acabou — é isso que esse indicador mede."
-- "Montaram esse indicador em 1978 com a sofisticação de um medidor de pneu. E ele ainda derruba muito 'especialista'."
+- "Nenhum economista vai pensar nos exemplos deste vídeo. O indicador vai."
+- "Você não tem que aprender todos os detalhes sórdidos da composição do indicador, só o que ele mede."
 - "Não sou economista, sou pior: sou curioso."
 
 ## B2 — Ficha: metáfora de abertura

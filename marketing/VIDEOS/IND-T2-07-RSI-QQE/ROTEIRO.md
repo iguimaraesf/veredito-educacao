@@ -1,159 +1,142 @@
-# ROTEIRO — IND-T2-07 · QQE (Qualificador Quantitativo Estocástico)
+# ROTEIRO — IND-T2-07 · IFR de QQE
 
 | Campo | Valor |
 |---|---|
 | **Série** | Série dos Indicadores Técnicos · família **Osciladores e Momentum** (T2) |
 | **Formato** | **2:00** (feed vertical / busca) · tolerável 1:40–2:05 |
 | **Trilha** | A (canal aberto) · aquisição |
-| **Palavra-chave** | `QQE` (início do título) |
-| **Analogia** | **Termômetro de regime** — segue a tendência, não o impulso |
+| **Palavra-chave** | `IFR de QQE` (início do título) |
+| **Analogia** | **Sinal em regime** — identifica quando o mercado muda de patamar |
 | **Prompt base** | `../../estrategia/PROMPT_BASE_NIGHTCAFE.md` |
 | **Referência de formato** | `../IND-F3-01-ROE/ROTEIRO.md` (ritual de 5 blocos, D36) |
-| **Fonte técnica** | `veredito-api/.../indicadores/tecnicos/rsi.py` (`RsiQqe`, `periodo=14`, `suavizacao=5`, `fator=4.236`, virada de `QQEd` `-1/+1`) |
+| **Fonte técnica** | `veredito-api/.../indicadores/tecnicos/rsi.py` (`RsiQQE`, fase avançada, escala 0–100, saída `30`/`70`) |
 | **Sessão do canal** | `Reversão e Momento — indicadores técnicos` (planejada — D37) |
-| **Diferença na família** | **Não** é oscilador de repique (como Clássico, Cutler, Estocástico, Connors e Laguerre): é indicador de **regime / tendência de médio prazo**. Usa RSI suavizado com bandas móveis; sinais são bem mais raros. |
-| **Exemplos (bloco 3/4)** | Van escolar com rota fixa (C, contrato mensal) · piscina de bolinha e cama elástica alugadas (E, temporada longa) — `BANCO_EXEMPLOS_MICRONEGOCIOS.md` |
-
----
+| **Personalidade na família** | O **estratégico**: apenas reage quando o regime confirma |
+| **Exemplos (bloco 3/4)** | Van escolar (D) — funciona; pneu furado (D) — falha — `BANCO_EXEMPLOS_MICRONEGOCIOS.md` |
 
 ## NOTAS DE EDIÇÃO
 
 Ver `NOTAS_EDICAO.md` nesta pasta.
 
----
-
 ## B1 — GANCHO (0:00 – 0:15)
 
 | Áudio | Vídeo |
 |---|---|
-| "E se, em vez de caçar repique, o termômetro de fôlego seguisse a tendência?" | `overlays/ficha.png` entra por baixo |
-| "Essa é a ideia do QQE." | Lettering `QQE · INDICADOR DE TENDÊNCIA` · **pausa 3 s** |
+| "E se o indicador só desse sinal quando o mercado muda de patamar?" | `overlays/ficha.png` entra por baixo |
+| "Essa é a lógica do QQE." | Lettering `QQE · REGIME CONFIRMADO` · **pausa 3 s** |
 
 **Tempo:** 15 s · 2 takes · 19 palavras
 
----
-
 ## B2 — FICHA (0:15 – 0:45)
 
-Puxa a capivara pra fora desse mato.
+Vamos entender os regimes.
 
 | Áudio | Vídeo |
 |---|---|
-| "Ficha: QQE. Indicador técnico." | `overlays/ficha.png` — nome por cima |
-| "Família Osciladores e Momentum. Plano Completo do Veredito Invest." | Lettering `COMPLETO` |
-| "É um IFR (ou RSI) suavizado: pega o índice de 14 pregões, suaviza por 5 e cria bandas móveis em volta." | Infográfico `IFR 14 → EMA 5 → BANDAS (× 4,236)` · **pausa 3 s** |
-| "Quando ele rompe a banda de cima: regime vira favorável." | Setas mostrando rompimento de faixa · lettering `VIRADA DE QQEd: −1 / +1` |
+| "Ficha: Índice de força relativa - IFR (ou RSI) de QQE. Indicador técnico." | `overlays/ficha.png` — nome por cima |
+| "Família Osciladores e Momentum. Plano COMPLETO do Veredito Invest." | Lettering `COMPLETO` |
+| "Ele usa fases avançadas pra confirmar tendência." | Infográfico `QQE: fase 1 → fase 2 → fase 3` · **pausa 3 s** |
+| "Saída em 30 e 70, como o IFR clássico." | Lettering `0–100 · 30/70` · **pausa 2 s** |
+| "Só apita quando o regime muda de patamar." | Lettering `REGIME ≠ VARIAÇÃO` · **pausa 2 s** |
 | "Ele não diz se o negócio é bom." | Lettering `NÃO MEDE O NEGÓCIO` |
 
-**Tempo:** 30 s · 2 takes · 48 palavras
-
----
+**Tempo:** 30 s · 2 takes · 54 palavras
 
 ## B3 — QUANDO FUNCIONA (0:45 – 1:15)
 
 Quando ele funciona:
-- exemplos sem maquiagem
+- exemplos confirmados
 
 | Áudio | Vídeo |
 |---|---|
-| "A van escolar tem contrato fixo: 3 semanas de volta às aulas, agenda cheia." | Gráfico de agenda subindo em degraus |
-| "Clássico dava sinais de repique no caminho. QQE confirmou o regime só no dia 12 — e o sinal aguentou até o fim do semestre." | Gráfico comparando repiques vs linha de regime · **pausa 3 s** |
-| "Na locadora de piscina de bolinha, a temporada de verão foi confirmada por rompimento de banda: tendência de médio prazo." | Setas mostrando confirmação de tendência · **pausa 2 s** |
-| "Em negócios com tendência clara de meses, QQE é o termômetro mais sólido." | Texto `TENDÊNCIA CLARA = SINAL CONFIÁVEL` |
+| "Van escolar muda de regime no dia 12: passou de lateral para tendência de queda." | `overlays/sucesso-1.png` |
+| "QQE confirmou regime no dia 12, antes do Clássico reagir." | `overlays/sucesso-1.png` · **pausa 2 s** |
+| "A mudança de fase trouxe o sinal: direção confirmada." | `escala-rsi.png` · lettering `REGIME MUDANÇA = SINAL` · **pausa 2 s** |
+| "Para a rotina escolar, saber antes é planejar a semana." | Texto `REGIME CONFIRMADO = SINAL CEDO` |
+| "O sinal confirmado vale mais que a variação diária." | `overlays/sucesso-1.png` |
+| "Regime cedo melhora o planejamento da rotina semanal." | `overlays/sucesso-1.png` |
 
-**Tempo:** 30 s · 2 takes · 42 palavras
-
----
+**Tempo:** 30 s · 2 takes · 61 palavras
 
 ## B4 — QUANDO FALHA (1:15 – 1:45)
 
 Quando ele engana.
-- o que o relatório corta na última página:
+- o evento que parece mudança mas isola:
 
 | Áudio | Vídeo |
 |---|---|
-| "A van escolar furou um pneu em um dia e não rodou. QQE não deu sinal." | Gráfico plano em 30 |
-| "Porque o evento isolado não mexe a tendência de meses. QQE é de médio prazo." | Lettering `EVENTO ISOLADO ≠ TENDÊNCIA` |
-| "Em movimento lateral, sinal vem apenas em rompimento de banda." | Linha oscilando dentro das bandas |
-| "Em movimentos curtos e rápidos, perde o começo da perna." | Gráfico com queda rápida sem sinal |
-| "Para calcular, precisa de janela suficiente:" | Lettering `MÍN. 71 PREGÕES (5×14+1)` |
-| "Sem histórico, o indicador não aparece." | Lettering `SEM HISTÓRICO → SEM SINAL` |
+| "Num outro dia, o motorista da van furou um pneu: um dia parado, nada de demanda nova." | `overlays/falha-1.png` |
+| "QQE não deu sinal: o evento não mudou o regime." | `overlays/falha-1.png` · **pausa 2 s** |
+| "Pneu furado parece mudança, mas é só evento pontual." | Lettering `EVENTO ISOLADO ≠ TENDÊNCIA` |
+| "Sem 71 pregões de histórico, ele nem aparece." | Lettering `MÍN. 71 PREGÕES` · **pausa 2 s** |
 
-**Tempo:** 30 s · 2 takes · 46 palavras
-
----
+**Tempo:** 30 s · 2 takes · 44 palavras
 
 ## B5 — AVISO E FECHO (1:45 – 2:00)
 
 | Áudio | Vídeo |
 |---|---|
 | — | Cartela `EDUCAÇÃO · NÃO RECOMENDAÇÃO` · **6 s sem voz** |
-| "QQE é para quem quer confiança, não velocidade." | Lettering `CONFIANÇA > VELOCIDADE` |
+| "QQE só sinaliza quando o regime confirma. Pneu furado não é mudança." | Lettering `REGIME ≠ EVENTO ISOLADO` |
 
-**Tempo:** 15 s · 1 take · 7 palavras
-
----
+**Tempo:** 15 s · 1 take · 12 palavras
 
 ## Timing
 
 | Bloco | Início | Duração | Palavras | Derivado (120 ppm) | ppm | Tela sem voz |
 |---|---|---|---|---|---|---|
-| B1 | 0:00 | 0:15 | 19 | 10 s | 114 | 3 s |
-| B2 | 0:15 | 0:30 | 48 | 25 s | 115 | 7 s |
-| B3 | 0:45 | 0:30 | 42 | 20 s | 126 | 8 s |
-| B4 | 1:15 | 0:30 | 46 | 20 s | 138 | 7 s |
-| B5 | 1:45 | 0:15 | 7 | 5 s | 84 | 6 s |
-| | **Total** | **2:00** | **162** | **~78 s fala** | **~78 ppm** | **~31 s** |
-
----
+| B1 | 0:00 | 0:15 | 19 | 10 s | 114 | 5 s |
+| B2 | 0:15 | 0:30 | 54 | 25 s | 130 | 5 s |
+| B3 | 0:45 | 0:30 | 61 | 30 s | 122 | 0 s |
+| B4 | 1:15 | 0:30 | 44 | 20 s | 132 | 10 s |
+| B5 | 1:45 | 0:15 | 12 | 5 s | 144 | 10 s |
+| | **Total** | **2:00** | **190** | **~90 s fala** | **~127 ppm** | **~30 s** |
 
 ## Texto corrido para decorar
 
-E se, em vez de caçar repique, o termômetro de fôlego seguisse a tendência? Essa é a ideia do QQE.
+E se o indicador só desse sinal quando o mercado muda de patamar? Essa é a lógica do QQE.
 
-Ficha: QQE. Indicador técnico. Família Osciladores e Momentum. Plano Completo do Veredito Invest. É um IFR (ou RSI) suavizado: pega o índice de 14 pregões, suaviza por 5 e cria bandas móveis em volta. Quando ele rompe a banda de cima: regime vira favorável. Ele não diz se o negócio é bom.
+Ficha: IFR (ou RSI) de QQE. Indicador técnico. Família Osciladores e Momentum. Plano COMPLETO do Veredito Invest. Ele usa fases avançadas pra confirmar tendência. Saída em 30 e 70, como o IFR clássico. Só apita quando o regime muda de patamar. Ele não diz se o negócio é bom.
 
 **QUANDO FUNCIONA:**
-A van escolar tem contrato fixo: 3 semanas de volta às aulas, agenda cheia. Clássico dava sinais de repique no caminho. QQE confirmou o regime só no dia 12 — e o sinal aguentou até o fim do semestre. Na locadora de piscina de bolinha, a temporada de verão foi confirmada por rompimento de banda: tendência de médio prazo. Em negócios com tendência clara de meses, QQE é o termômetro mais sólido.
+Van escolar muda de regime no dia 12: passou de lateral para tendência de queda. QQE confirmou regime no dia 12, antes do Clássico reagir. A mudança de fase trouxe o sinal: direção confirmada. Para a rotina escolar, saber antes é planejar a semana.
 
 **QUANDO FALHA:**
-A van escolar furou um pneu em um dia e não rodou. QQE não deu sinal. Porque o evento isolado não mexe a tendência de meses. QQE é de médio prazo. Em movimento lateral, sinal vem apenas em rompimento de banda. Em movimentos curtos e rápidos, perde o começo da perna. Para calcular, precisa de janela suficiente: 71 pregões (5×14+1). Sem histórico, o indicador não aparece.
+Num outro dia, o motorista da van furou um pneu: um dia parado, nada de demanda nova. QQE não deu sinal: o evento não mudou o regime. Pneu furado parece mudança, mas é só evento pontual. Sem 71 pregões de histórico, ele nem aparece.
 
-QQE é para quem quer confiança, não velocidade.
-
----
-
+QQE só sinaliza quando o regime confirma. Pneu furado não é mudança.
 
 ## IMAGENS — MANIFESTO
 
 | Imagem | Arquivo | Descrição |
 |---|---|---|
 | Ficha | overlays/ficha.png | Tabela campo/valor 2-col, transparente, com balança e velas |
+
 ## Metadados (YouTube)
 
-**Palavra-chave:** `QQE` (início do título)
+**Palavra-chave:** `IFR de QQE` (início do título)
 
-**Título (58 car.):** `QQE: o IFR suavizado que segue a tendência`
+**Título (58 car.):** `IFR de QQE: o indicador que espera o regime confirmar`
 
-**Thumbnail:** `TENDÊNCIA > IMPULSO` (18 car.) · layout da família Osciladores e Momentum
+**Thumbnail:** `REGIME CONFIRMADO` (23 car.) · layout da família Osciladores e Momentum · arquivo: `thumbnail.png` (1008×1792, gerada pela skill)
 
 **Descrição:**
 
 ```
-O QQE (Qualificador Quantitativo Estocástico) é diferente de todos os outros IFRs: em vez de caçar repique, ele segue a tendência de médio prazo. Pega o IFR (RSI) de 14 pregões, suaviza e cria bandas móveis — o regime só vira quando a banda é rompida.
+O IFR de QQE usa fases avançadas para confirmar tendência antes de gerar sinal — filtra eventos isolados que não representam mudança de regime.
 
-Funciona bem quando: tendências claras de médio prazo e o espectador quer confiança em vez de velocidade (van escolar com contrato fixo, locadora confirmando temporada de verão)
-Falha quando: evento isolado de um dia, movimento lateral ou histórico curto (pneu furado, fakeout rápido)
+Funciona bem quando: mudança de regime é confirmada (van escolar com fase confirmada no dia 12)
+Falha quando: evento isolado parece mudança (pneu furado em um dia, QQE ignora)
 
 00:00 A pergunta
-00:15 Ficha e bandas móveis
-00:45 Regime confirmou até o fim do semestre
-01:15 Quando falha: evento isolado
+00:15 Ficha e fases avançadas
+00:45 Regime vs evento
+01:15 Confermação
 01:45 Educação · Não recomendação
 
 Conteúdo educacional. Não sou analista CNPI e não faço recomendação de compra ou venda. O Veredito Invest é uma calculadora de indicadores técnicos e fundamentalistas de mercado — não constitui recomendação de investimento nem aconselhamento financeiro. Os exemplos são ilustrativos para ensinar: não são projeção nem simulação para o seu caso.
 
 Assista na sessão Reversão e Momento: [link da playlist]
 
-#QQE #IFR #RSI #indicadorestecnicos #educacaofinanceira
+#IFRQQE #QQE #RSI #indicadorestecnicos #educacaofinanceira
 ```
